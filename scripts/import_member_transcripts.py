@@ -10,6 +10,7 @@ from datetime import datetime
 from pathlib import Path
 
 from export_public_corpus import display_timestamp, front_matter, parse_timed_transcript, sanitize_first_party_text
+import outdated_statements
 from enrich_provenance import read_markdown, write_markdown
 from rights import LICENSE_TEXTS, REFERENCE_USE
 
@@ -168,6 +169,8 @@ def prepare(archive: Path, policy: dict, root: Path = ROOT) -> tuple[dict, list[
         if solo:
             body = f"<!-- member-access:start -->\n> **会员视频** · 字幕文字已获授权开放；[观看会员完整视频]({url})需频道会员。\n<!-- member-access:end -->\n\n" + body
             meta["source_context"] = "Channel member video with an already approved solo-Yuzheng transcript; third-party quotations retain their speakers."
+        # A member transcript carries the same markers whether it is new or kept from an earlier run.
+        body = outdated_statements.published(str(target.relative_to(root)), body, root)
         row = {**old, **meta, "video_id": identity, "url": url, "corpus_path": str(target.relative_to(root)),
                "transcript_available": True, "transcript_included": True,
                "guest_names": old.get("guest_names") or approved.get("guest_names", []),

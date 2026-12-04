@@ -45,7 +45,7 @@
   },
   "counts": {
     "structured_public_dialogues": 493,
-    "structured_dialogue_cues": 322538,
+    "structured_dialogue_cues": 322526,
     "guest_entities": 158,
     "guest_sources": 422,
     "guest_appearances": 442,
@@ -70,6 +70,7 @@
     "video_catalog": 949,
     "video_transcripts": 437,
     "video_dialogue_transcripts": 461,
+    "outdated_statement_markers": 16,
     "video_metadata_only": 60,
     "member_video_transcripts": 218,
     "member_video_solo_reviewed": 45,
@@ -88,7 +89,7 @@
     },
     "CC0-1.0": {
       "text": "LICENSES/CC0-1.0.txt",
-      "files": 53
+      "files": 54
     },
     "LicenseRef-Lizheng-Reference-Use-1.0": {
       "text": "LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md",
@@ -100,7 +101,7 @@
     },
     "MIT": {
       "text": "LICENSES/MIT.txt",
-      "files": 70
+      "files": 72
     }
   },
   "files": [
@@ -118,8 +119,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 32219,
-      "sha256": "54ec346095072d3191061e13556ea9f8b204b33d3163810aa8a8d5bbbbb38554",
+      "bytes": 34711,
+      "sha256": "aa15d51ac2fa196afdb3f9d292fa02cd0296a7b5defd8e97c376f667e731cb72",
       "license": "MIT"
     },
     {
@@ -190,8 +191,8 @@
     },
     {
       "path": "REUSE.toml",
-      "bytes": 49784,
-      "sha256": "4da8fcabbeff1a39adcc907a9efec6b89dccabe6641f969c7f2bf44b9884e131",
+      "bytes": 49828,
+      "sha256": "c67b09ee287088e8129ab83fd13d9f7f808d22cc5c94cdd6a7dfa90434db59ca",
       "license": null
     },
     {
@@ -251,7 +252,7 @@
     {
       "path": "catalog/english-translations.jsonl",
       "bytes": 141098,
-      "sha256": "0a8b28e1b365ffa6f2bfebcaec552bfb5f84c1b6ed6ed057c8d108cf407e28c5",
+      "sha256": "6be1063fed8660102438653a3d1c86f17340aa7263013321a114b705b710322b",
       "license": "CC0-1.0"
     },
     {
@@ -293,7 +294,7 @@
     {
       "path": "catalog/videos.jsonl",
       "bytes": 1414725,
-      "sha256": "20e5b5d9879f476438d1ea2cc1b42abb041a62c73b94398f80df563183b47f3a",
+      "sha256": "bdb14c2ecc0e2c992cd30bfa84d98f66db0efd36fa634326558e026de06c7bd4",
       "license": "CC0-1.0"
     },
     {
@@ -305,7 +306,7 @@
     {
       "path": "config/audio-speaker-policy.json",
       "bytes": 140356,
-      "sha256": "a597ba8da8176989b1a2098182d48f52d662b4f0461a71d136e4b2e701eab535",
+      "sha256": "2c2df40cb848c66c21fd621313fba99c9b5f35c4a0295fb355c38bf1914122d8",
       "license": "CC0-1.0"
     },
     {
@@ -369,6 +370,12 @@
       "license": "CC0-1.0"
     },
     {
+      "path": "config/outdated-statements-policy.json",
+      "bytes": 16162,
+      "sha256": "bac6c0d8ed536da72cd14a312ed310fe21e3b5eebfbb623bdbbe7ae61da1dd58",
+      "license": "CC0-1.0"
+    },
+    {
       "path": "config/public-career-snapshot.json",
       "bytes": 1103,
       "sha256": "2222faed83440260c9f384ae6e5bc99ce08642b0254481e68ba99862d446c666",
@@ -376,8 +383,8 @@
     },
     {
       "path": "config/public-dialogue-policy.json",
-      "bytes": 6812796,
-      "sha256": "2343e58e33739e16914574bcce1d348168b4f7f9d32db9e1d3932ed4c4ca9dd2",
+      "bytes": 6810420,
+      "sha256": "f955b69b422dc0fcbd3f3281c5b2d3397754c3f99594902bea1343915f26494f",
       "license": "CC0-1.0"
     },
     {
@@ -5038,8 +5045,8 @@
     },
     {
       "path": "corpus/dialogues/dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2.json",
-      "bytes": 599913,
-      "sha256": "1e72af56a809316c6f3fcf0ae737fcbb1c79d78364dc5331bce6ddc4d6d97e29",
+      "bytes": 598298,
+      "sha256": "99018e0e37f27ecc4d97ac148255edc440a844a0505c047d95cbfb22176eca2f",
       "license": "LicenseRef-Original-Rights-Retained"
     },
     {
@@ -5056,8 +5063,8 @@
     },
     {
       "path": "corpus/dialogues/dialogue-xiaoyuzhou-69af96999e77d8f89f26350d.json",
-      "bytes": 711806,
-      "sha256": "3ce817c2c2a4468b0227b1ec3576ba6db8019fc4d5cf967772a6e87510e4377b",
+      "bytes": 711559,
+      "sha256": "e2e43ab274da903d80572d1059496ec502dbb30e509f9f080453e16f2696131c",
       "license": "LicenseRef-Original-Rights-Retained"
     },
     {
@@ -6478,8 +6485,8 @@
     },
     {
       "path": "corpus/dialogues/youtube-UU-VfbWbvV0.json",
-      "bytes": 337474,
-      "sha256": "e91ac31df03bc5b37c11d9d4168084edc3a5804f04492739346b4051aa6dd384",
+      "bytes": 337196,
+      "sha256": "62e37096e15c42126860def3c502ee22cede5311758d5c4246838c10eed33d84",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -7408,8 +7415,8 @@
     },
     {
       "path": "corpus/dialogues/youtube-omAUYRo3Fvc.json",
-      "bytes": 147384,
-      "sha256": "269263e7a631d74c03fcac2759353fa13ed40dfdc2f17b720b55ee76437ee19b",
+      "bytes": 145921,
+      "sha256": "965d158b9b2a1ea25b7f054b87ece175980b04144b08d5e01f8a197a624e2948",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -8320,8 +8327,8 @@
     },
     {
       "path": "corpus/english-translations/20240811-qazg9OZDp6o-en.md",
-      "bytes": 26090,
-      "sha256": "b87843d01d9b99a8c1efd842fe02231b17cb64788e6309dbfe52744a37bc5c19",
+      "bytes": 25554,
+      "sha256": "734f16ba4fbe87da9e912fd1dd537b2b561dc78e50c269c46eac41dbac25a0cd",
       "license": "CC-BY-4.0"
     },
     {
@@ -8362,8 +8369,8 @@
     },
     {
       "path": "corpus/english-translations/20241217-OHrVsgsaq9o-en.md",
-      "bytes": 38476,
-      "sha256": "10434576be8f94de1bebb4c323740f7c8e8212759338d49f5c94adb9e0af8cf8",
+      "bytes": 37355,
+      "sha256": "f20bd0c24175895483390eb5c41419434b0081771956926a418ad98d0be200d4",
       "license": "CC-BY-4.0"
     },
     {
@@ -9928,8 +9935,8 @@
     },
     {
       "path": "corpus/videos/20240512-_Z-hHbGI3pg.md",
-      "bytes": 45344,
-      "sha256": "a2429aef076f26037cb8ffd18fd0f11e3f88560ae0cd61f70665a3f53a8ecfcf",
+      "bytes": 45111,
+      "sha256": "a78b0616c9472dcb7b942542158856a99f305413de6e912aa86f5ef1b1c18aa1",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -10090,8 +10097,8 @@
     },
     {
       "path": "corpus/videos/20240811-qazg9OZDp6o.md",
-      "bytes": 24395,
-      "sha256": "4010fe7fe8e13e5167e3f023b98f4cd466a5a54feef83e6bc840d99cab1e6777",
+      "bytes": 23804,
+      "sha256": "b373d3cf38209bc6e8954df9ddf52aa8054de6c3a345bbb847065e29d8b098d7",
       "license": "CC-BY-4.0"
     },
     {
@@ -10234,8 +10241,8 @@
     },
     {
       "path": "corpus/videos/20241217-OHrVsgsaq9o.md",
-      "bytes": 37147,
-      "sha256": "028b1271ad82321662c0ec634a3c3c422d6b49fc1fbe5dbf7a10d5e7228ee194",
+      "bytes": 35983,
+      "sha256": "1a9297ef4413d79c2d2ddc5d4d695011972c66deceeeb0ce17b62acfc183b7ec",
       "license": "CC-BY-4.0"
     },
     {
@@ -11074,8 +11081,8 @@
     },
     {
       "path": "corpus/videos/20260702-3RgQdcQWOJc.md",
-      "bytes": 45623,
-      "sha256": "3d72c8b07b84091f98437c90e22df3fe26f98462fbe2f4f841008521ba0f356b",
+      "bytes": 45701,
+      "sha256": "a4ed2c6a2da6ccb64a25b5800fa89dfc1fe4dfb450c1e3a5c4a1e6e312f95fbf",
       "license": "CC-BY-4.0"
     },
     {
@@ -11092,8 +11099,8 @@
     },
     {
       "path": "corpus/videos/20260718-OVDAZUGr8RI.md",
-      "bytes": 29060,
-      "sha256": "531052e16f768bce106f24df10553a22e193390527e33c85426ad0517445f23a",
+      "bytes": 28525,
+      "sha256": "7c0df6a082d4873f4466505d0e36c4d0a2602820f0c56af8d37fec919358d5bd",
       "license": "CC-BY-4.0"
     },
     {
@@ -11314,8 +11321,8 @@
     },
     {
       "path": "docs/guest-podcasts-2026-10-audit.md",
-      "bytes": 7903,
-      "sha256": "b2a402fb44cb877a0c60aed5e915a7492d69de593ade63fd4368ee18e504024c",
+      "bytes": 8216,
+      "sha256": "2be14f5c9df743baee35f45c85e2d1f6af0c4d00b0acf2161bda5057d01aadbb",
       "license": "MIT"
     },
     {
@@ -11338,8 +11345,8 @@
     },
     {
       "path": "docs/source-model.md",
-      "bytes": 9546,
-      "sha256": "2c320be1bc3ef3ae32cd12d2f5a7434abaf28b055e11cacd3fc901e0285a1cb8",
+      "bytes": 10744,
+      "sha256": "57df876deca7c57756c99d4948d8942182167265181325d70681b11f3312bd42",
       "license": "MIT"
     },
     {
@@ -11470,8 +11477,8 @@
     },
     {
       "path": "scripts/export_public_corpus.py",
-      "bytes": 59640,
-      "sha256": "ac54de1b90a1c7825a97597cdf198a8949656174538ae66d05453d5cf8f319f0",
+      "bytes": 59804,
+      "sha256": "b255e82a13dbb806502785ff69cb66d74436f2115ac7dae680ced7751363d115",
       "license": "MIT"
     },
     {
@@ -11494,8 +11501,8 @@
     },
     {
       "path": "scripts/import_english_translations.py",
-      "bytes": 6136,
-      "sha256": "c3a9a4fbb65447f94e85a106f085c273a61fcecb1849cfdb94a0c278babd4494",
+      "bytes": 6343,
+      "sha256": "85e1763918169716725d18772d7eed9f39232ecb68c2fcba9560cfa7a0e7d7f4",
       "license": "MIT"
     },
     {
@@ -11506,8 +11513,8 @@
     },
     {
       "path": "scripts/import_member_transcripts.py",
-      "bytes": 12920,
-      "sha256": "f17fa1f9d07a6eb43ffda09b59788cc27476a44090b3d3988c97021650bbeb4a",
+      "bytes": 13137,
+      "sha256": "6e41cb465d5e90df20455831e2d718c22cb90a8052e4e493974f338fd4927e32",
       "license": "MIT"
     },
     {
@@ -11526,6 +11533,12 @@
       "path": "scripts/ingest_published_captions.py",
       "bytes": 7854,
       "sha256": "776b02a4e64beb0d4c19af18882d0b78f692793c219bbf8baec6df02dadc80b7",
+      "license": "MIT"
+    },
+    {
+      "path": "scripts/outdated_statements.py",
+      "bytes": 14026,
+      "sha256": "542d567167b6e4c5fa878bda5a7bdd58bee823fb4d9263dbe5bbc4e6ca1d7bcc",
       "license": "MIT"
     },
     {
@@ -11548,8 +11561,8 @@
     },
     {
       "path": "scripts/refresh_video_transcripts.py",
-      "bytes": 6427,
-      "sha256": "a5219d7d13068ce67c84c86b6b40d0a6a6baf6cc6cada8f9b922f387e3d77a45",
+      "bytes": 6642,
+      "sha256": "94c4197d1b33358eda3ec56cbd68c0cbfc525a32d737f1df8f3a2af5bbc767a2",
       "license": "MIT"
     },
     {
@@ -11584,8 +11597,8 @@
     },
     {
       "path": "scripts/validate_release.py",
-      "bytes": 72266,
-      "sha256": "1becb7574dc836d2e8dcae008653b4fa4d64b7f10f0277daef853dbb00c54425",
+      "bytes": 72415,
+      "sha256": "9b398fa4f70976f4ed0a39c5b3e7c9427f147dae56351b3286f2552c8811286f",
       "license": "MIT"
     },
     {
@@ -11694,6 +11707,12 @@
       "path": "tests/test_member_transcripts.py",
       "bytes": 9768,
       "sha256": "46acaa18b6737e35536ff749e13582da0e5883f15ce085f998405361778c532f",
+      "license": "MIT"
+    },
+    {
+      "path": "tests/test_outdated_statements.py",
+      "bytes": 7739,
+      "sha256": "1d64480c96bba5180b62487f0c70b9021e457b600fde9b597b7d20a36c01e1d0",
       "license": "MIT"
     },
     {

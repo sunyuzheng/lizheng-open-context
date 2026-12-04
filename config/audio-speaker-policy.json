@@ -1844,13 +1844,13 @@
     },
     {
       "video_id": "UU-VfbWbvV0",
-      "unknown_units_sha256": "052abfaab4b7a61564531efea5c1f43242b48d6e276bb53103feab70a17a583f",
-      "labels_sha256": "21f09ae95577f766900cc3b0f3ced78ccccde4a242c7485bccb281573aa63258",
+      "unknown_units_sha256": "3824db1c1143a4890f850903c7ba18d071e263f3d6ca7820821a53789f084c27",
+      "labels_sha256": "b8f879747e46887bf79af52312b24b5264a4778c3ccc6b538e648b946256a0bb",
       "audio_sha256": "64242def77395d6ff44a56ebb4a3d46e1035a723077a1e8a8c4666b18cc320ea",
       "counts": {
-        "yuzheng": 870,
+        "yuzheng": 868,
         "guest": 0,
-        "unresolved": 267
+        "unresolved": 268
       },
       "maintainer_check": null
     },
@@ -3116,13 +3116,13 @@
     },
     {
       "video_id": "omAUYRo3Fvc",
-      "unknown_units_sha256": "dde6ae7d657a778e2c51092ecd24f53e16e3f09ef40b03e7f7d2f80615e00ddd",
-      "labels_sha256": "1553297fe269da7d4e6b7844153a6a7b79cda4282476cb71ffc4935278823a39",
+      "unknown_units_sha256": "a2ff12bcb24bab7c112151b2393c7058db1a27ad65410e01dd6ac99040554370",
+      "labels_sha256": "bbd8d95028336a1af0ad637e0da3f59519990ad1f50ca236b7afca500ee0da0e",
       "audio_sha256": "c75bb5ca195e217b979088729ada9e91b0a1baffe070bd9b05f62d0b8e811d40",
       "counts": {
-        "yuzheng": 144,
+        "yuzheng": 138,
         "guest": 270,
-        "unresolved": 50
+        "unresolved": 51
       },
       "maintainer_check": null
     },

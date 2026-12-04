@@ -778,7 +778,7 @@ source_context: "Public presentation; quoted or discussed community material is 
 
 [00:10:38](https://www.youtube.com/watch?v=3RgQdcQWOJc&t=638s) 看到有很多同学做了那么多有益的project
 
-[00:10:42](https://www.youtube.com/watch?v=3RgQdcQWOJc&t=642s) by the way我们这个社区现在是限时免费开放的
+[00:10:42](https://www.youtube.com/watch?v=3RgQdcQWOJc&t=642s) [这里讲的是2026年7月加入社区的办法，现在已经不同，已省略；现在怎么加入以超线性学院会员页为准]
 
 [00:10:44](https://www.youtube.com/watch?v=3RgQdcQWOJc&t=644s) 在那里边
 

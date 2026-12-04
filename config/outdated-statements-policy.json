@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "purpose": "replace-statements-about-how-things-worked-at-the-time-with-a-marker",
+  "rule": "A transcript is published as it was said, except for the passages listed here. Each is a passage in which the speaker tells the audience how to join, what it costs or what is on offer, and that arrangement is no longer the one in force. The published copy carries one marker cue in its place: it starts where the passage started, and in a dialogue it keeps the first unit's id, runs to the last unit's end and has no speaker. words_sha256 is the SHA-256 of the passage's words, one cue to a line; the words themselves are not kept in the release. Reasoning about why something was arranged that way, dated recollections and other people's accounts of their own experience are not listed. A translation carries a record for every statement its original has dropped. The original video or episode is not changed.",
+  "authorization": "立正 2026-12-04 说：讲现状的事实性内容都按最新的来，包括这份公开资料库；有没有门槛、限时注册这类说法没有必要留。2026-12-05 维护资料库的 AI 把这份清单（9 期节目 13 处、英文译稿 3 处）给他看，问是否按清单推，他回「推」。逐条的依据见各条 basis。",
+  "superseded_bindings_note": "What pinned each dialogue file before its first passage was replaced. The voice match and the text review were made from the transcript these hashes name; the bindings in config/public-dialogue-policy.json and config/audio-speaker-policy.json now name the published copy.",
+  "superseded_bindings": [
+    {
+      "path": "corpus/dialogues/youtube-omAUYRo3Fvc.json",
+      "sha256": "269263e7a631d74c03fcac2759353fa13ed40dfdc2f17b720b55ee76437ee19b",
+      "cue_count": 464,
+      "unknown_units_sha256": "dde6ae7d657a778e2c51092ecd24f53e16e3f09ef40b03e7f7d2f80615e00ddd",
+      "labels_sha256": "1553297fe269da7d4e6b7844153a6a7b79cda4282476cb71ffc4935278823a39",
+      "counts": {
+        "yuzheng": 144,
+        "guest": 270,
+        "unresolved": 50
+      }
+    },
+    {
+      "path": "corpus/dialogues/dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2.json",
+      "sha256": "1e72af56a809316c6f3fcf0ae737fcbb1c79d78364dc5331bce6ddc4d6d97e29",
+      "cue_count": 1777,
+      "review_units": 1006
+    },
+    {
+      "path": "corpus/dialogues/dialogue-xiaoyuzhou-69af96999e77d8f89f26350d.json",
+      "sha256": "3ce817c2c2a4468b0227b1ec3576ba6db8019fc4d5cf967772a6e87510e4377b",
+      "cue_count": 2050,
+      "review_units": 1381
+    },
+    {
+      "path": "corpus/dialogues/youtube-UU-VfbWbvV0.json",
+      "sha256": "e91ac31df03bc5b37c11d9d4168084edc3a5804f04492739346b4051aa6dd384",
+      "cue_count": 1137,
+      "unknown_units_sha256": "052abfaab4b7a61564531efea5c1f43242b48d6e276bb53103feab70a17a583f",
+      "labels_sha256": "21f09ae95577f766900cc3b0f3ced78ccccde4a242c7485bccb281573aa63258",
+      "counts": {
+        "yuzheng": 870,
+        "guest": 0,
+        "unresolved": 267
+      }
+    }
+  ],
+  "records": [
+    {
+      "statement": "community-launch-how-to-join-2024-08",
+      "source_id": "youtube-qazg9OZDp6o",
+      "path": "corpus/videos/20240811-qazg9OZDp6o.md",
+      "start": "00:05:01",
+      "end": "00:05:14",
+      "cues": 6,
+      "words_sha256": "90eedb912f7921495123cc9253947ae42a8df366a3c3f42f20e1d7afcd43cdbd",
+      "marker": "[这里讲的是2024年8月加入社区的办法，现在已经不同，已省略；现在怎么加入以超线性学院会员页为准]",
+      "decided": "2026-12-04",
+      "basis": "社区上线那期节目里对观众说的加入办法：对外按月收费的门槛，频道会员终身免费。2026-12-04 的会员页写的是免费社区“免费进”，页面上没有门槛、邀请码或限时的说法。为什么设门槛的那几段是他的想法，没有动。"
+    },
+    {
+      "statement": "community-launch-how-to-join-2024-08",
+      "source_id": "youtube-qazg9OZDp6o",
+      "path": "corpus/english-translations/20240811-qazg9OZDp6o-en.md",
+      "start": "00:05:01",
+      "end": "00:05:14",
+      "cues": 6,
+      "words_sha256": "15189cfcb8068262deb3b7c68a788ccc451f76c32d3698bc3c813b96680f7458",
+      "marker": "[This passage described how to join the community as of August 2024. That has since changed and the passage is omitted; see the Superlinear Academy membership page for how to join now.]",
+      "decided": "2026-12-04",
+      "basis": "同一段话的英文译稿，跟中文稿一起处理。"
+    },
+    {
+      "statement": "community-launch-member-once-2024-08",
+      "source_id": "youtube-qazg9OZDp6o",
+      "path": "corpus/videos/20240811-qazg9OZDp6o.md",
+      "start": "00:07:16",
+      "end": "00:07:23",
+      "cues": 4,
+      "words_sha256": "14c59e24bd774379e39c767f6033ff92a6febd0fa9d04f69698889878951ec7d",
+      "marker": "[这里讲的是2024年8月加入社区的办法，现在已经不同，已省略；现在怎么加入以超线性学院会员页为准]",
+      "decided": "2026-12-04",
+      "basis": "同一期节目后面又说了一遍加入的要求（当过一次频道会员就终身免费）。2026-12-04 的会员页写的是免费社区“免费进”，页面上没有门槛、邀请码或限时的说法。紧接着讲他为什么对会员内容有信心的那几句没有动。"
+    },
+    {
+      "statement": "community-launch-member-once-2024-08",
+      "source_id": "youtube-qazg9OZDp6o",
+      "path": "corpus/english-translations/20240811-qazg9OZDp6o-en.md",
+      "start": "00:07:16",
+      "end": "00:07:23",
+      "cues": 4,
+      "words_sha256": "f276261497b81572012845d402124e3c20a00866e3d0b65debf33a67b947449f",
+      "marker": "[This passage described how to join the community as of August 2024. That has since changed and the passage is omitted; see the Superlinear Academy membership page for how to join now.]",
+      "decided": "2026-12-04",
+      "basis": "同一段话的英文译稿，跟中文稿一起处理。"
+    },
+    {
+      "statement": "member-wechat-group-2024-05",
+      "source_id": "youtube-_Z-hHbGI3pg",
+      "path": "corpus/videos/20240512-_Z-hHbGI3pg.md",
+      "start": "00:03:46",
+      "end": "00:03:50",
+      "cues": 4,
+      "words_sha256": "36c9e94cea153c819f09db30af5d69c63b99b93807cf81a56c8f5016b25d19d5",
+      "marker": "[这里讲的是2024年5月的会员微信群，后来由社区接替，已省略]",
+      "decided": "2026-12-04",
+      "basis": "请观众加入会员微信群讨论。2024年8月社区上线后微信群不再是讨论的地方（见 20240811-qazg9OZDp6o 开头）。"
+    },
+    {
+      "statement": "course-price-rise-2024-12",
+      "source_id": "youtube-OHrVsgsaq9o",
+      "path": "corpus/videos/20241217-OHrVsgsaq9o.md",
+      "start": "00:10:44",
+      "end": "00:11:08",
+      "cues": 14,
+      "words_sha256": "3c39bd0328c47b855ad721f6a09e5605036352d8e4623b4e2bf1bc33effbc12f",
+      "marker": "[这里讲的是2024年12月的课程价格和优惠，现在已经不同，已省略；现在的价格以课程页为准]",
+      "decided": "2026-12-04",
+      "basis": "课程更新后要涨到的价格、会员社区里的折扣码和折后价，是当时的报价。2026-12-04 的课程页写的是 $1,048（或 ¥6,999），含 12 个月会员，2027-01-01 起 $1,299。前面讲老学员免费得到更新的几句没有动。"
+    },
+    {
+      "statement": "course-price-rise-2024-12",
+      "source_id": "youtube-OHrVsgsaq9o",
+      "path": "corpus/english-translations/20241217-OHrVsgsaq9o-en.md",
+      "start": "00:10:44",
+      "end": "00:11:08",
+      "cues": 14,
+      "words_sha256": "42465c20f4fc62932242917d79197949aea42b1459afb7f00b51831abf4a6896",
+      "marker": "[This passage described the course price and discounts as of December 2024. They have since changed and the passage is omitted; see the course page for the current price.]",
+      "decided": "2026-12-04",
+      "basis": "同一段话的英文译稿，跟中文稿一起处理。"
+    },
+    {
+      "statement": "community-limited-free-2026-07",
+      "source_id": "youtube-3RgQdcQWOJc",
+      "path": "corpus/videos/20260702-3RgQdcQWOJc.md",
+      "start": "00:10:42",
+      "end": "00:10:42",
+      "cues": 1,
+      "words_sha256": "7006073d168e3e1b5599feec637b45c1d71c5a9dae6fe55228dd5431aa948d4f",
+      "marker": "[这里讲的是2026年7月加入社区的办法，现在已经不同，已省略；现在怎么加入以超线性学院会员页为准]",
+      "decided": "2026-12-04",
+      "basis": "顺口说的一句社区限时免费开放。2026-12-04 的会员页写的是免费社区“免费进”，页面上没有门槛、邀请码或限时的说法。"
+    },
+    {
+      "statement": "course-price-rise-and-membership-term-2026-07",
+      "source_id": "youtube-OVDAZUGr8RI",
+      "path": "corpus/videos/20260718-OVDAZUGr8RI.md",
+      "start": "00:08:10",
+      "end": "00:08:19",
+      "cues": 5,
+      "words_sha256": "2652de4b56b6eda6df49400fbb60a064636d8da43a1cd4fd4a6eb882314f3a40",
+      "marker": "[这里讲的是2026年7月的课程价格和优惠，现在已经不同，已省略；现在的价格以课程页为准]",
+      "decided": "2026-12-04",
+      "basis": "预告会员上线后课程从 $1,048 涨到 $1,199、随课送的社区从一年半改成一年。2026-12-04 的课程页写的是 $1,048（或 ¥6,999），含 12 个月会员，2027-01-01 起 $1,299。前面讲老学员退款窗口的几句自己带着日期，没有动；紧接着讲为什么这样定价的一句是他的想法，没有动。"
+    },
+    {
+      "statement": "course-buy-before-price-rise-2026-07",
+      "source_id": "youtube-OVDAZUGr8RI",
+      "path": "corpus/videos/20260718-OVDAZUGr8RI.md",
+      "start": "00:08:28",
+      "end": "00:08:34",
+      "cues": 3,
+      "words_sha256": "27a7e3f607161584afa8c28bc4bebdedab76e3d5f93d457dcb1775bdac698563",
+      "marker": "[这里讲的是2026年7月的课程价格和优惠，现在已经不同，已省略；现在的价格以课程页为准]",
+      "decided": "2026-12-04",
+      "basis": "说现在买是涨价前的价格、还能拿一年半的社区。2026-12-04 的课程页写的是 $1,048（或 ¥6,999），含 12 个月会员，2027-01-01 起 $1,299。字幕是按固定长度切的，这一段的最后一条带着下一句的开头五个字，一起省略了。"
+    },
+    {
+      "statement": "community-threshold-voter-gift-2024-08",
+      "source_id": "youtube-omAUYRo3Fvc",
+      "path": "corpus/dialogues/youtube-omAUYRo3Fvc.json",
+      "start": "00:13:28",
+      "end": "00:13:39",
+      "cues": 6,
+      "first_unit": "youtube-omAUYRo3Fvc#cue-415",
+      "last_unit": "youtube-omAUYRo3Fvc#cue-420",
+      "words_sha256": "27207f00a77927a94030e457069c6ac30d3bc4937c3ca778743b930d48b6d5f9",
+      "marker": "[这里讲的是2024年8月加入社区的办法，现在已经不同，已省略；现在怎么加入以超线性学院会员页为准]",
+      "decided": "2026-12-04",
+      "basis": "立正在访谈结尾说社区有门槛，给投票的观众送三个月会员，是当时的活动。2026-12-04 的会员页写的是免费社区“免费进”，页面上没有门槛、邀请码或限时的说法。"
+    },
+    {
+      "statement": "community-invite-code-2025-11",
+      "source_id": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2",
+      "path": "corpus/dialogues/dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2.json",
+      "start": "00:33:55",
+      "end": "00:33:59",
+      "cues": 2,
+      "first_unit": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-913",
+      "last_unit": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-914",
+      "words_sha256": "83af9de354479f83bad7be85a50bab73fabccebb9b9b4c9f4ad329d77e29c711",
+      "marker": "[这里讲的是2025年11月加入社区的办法，现在已经不同，已省略；现在怎么加入以超线性学院会员页为准]",
+      "decided": "2026-12-04",
+      "basis": "立正在节目插播里说给这档播客的听众准备了免费进社群的邀请码。2026-12-04 的会员页写的是免费社区“免费进”，页面上没有门槛、邀请码或限时的说法。前面讲课程折扣码的几句等折扣码的事定了再说，没有动。"
+    },
+    {
+      "statement": "community-three-dollar-once-2025-11",
+      "source_id": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2",
+      "path": "corpus/dialogues/dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2.json",
+      "start": "00:53:49",
+      "end": "00:53:51",
+      "cues": 2,
+      "first_unit": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-1422",
+      "last_unit": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-1423",
+      "words_sha256": "d136f4472d656f7bac473d82bfc3e9095a3c56a9e0c92d201bcd73dfb554b49e",
+      "marker": "[这里讲的是2025年11月加入社区的办法，现在已经不同，已省略；现在怎么加入以超线性学院会员页为准]",
+      "decided": "2026-12-04",
+      "basis": "立正说花三美元买一次频道会员、给截图就能进社群并终身免费。2026-12-04 的会员页写的是免费社区“免费进”，页面上没有门槛、邀请码或限时的说法。前后讲他为什么这样设计的话是他的想法，没有动。"
+    },
+    {
+      "statement": "community-reply-to-join-2025-11",
+      "source_id": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2",
+      "path": "corpus/dialogues/dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2.json",
+      "start": "01:02:02",
+      "end": "01:02:12",
+      "cues": 4,
+      "first_unit": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-1638",
+      "last_unit": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-1641",
+      "words_sha256": "a22ab83e24965686053cb949880a7a76941bb23d1f869f722ede175589ccb871",
+      "marker": "[这里讲的是2025年11月加入社区的办法，现在已经不同，已省略；现在怎么加入以超线性学院会员页为准]",
+      "decided": "2026-12-04",
+      "basis": "立正说进社区的门槛是在分享区回一个帖。问答服务曾把这句当成现在的办法回答。2026-12-04 的会员页写的是免费社区“免费进”，页面上没有门槛、邀请码或限时的说法。前一句「我们社区也是免费加入的」今天仍然对，没有动。"
+    },
+    {
+      "statement": "community-threshold-invite-2026-03",
+      "source_id": "dialogue-xiaoyuzhou-69af96999e77d8f89f26350d",
+      "path": "corpus/dialogues/dialogue-xiaoyuzhou-69af96999e77d8f89f26350d.json",
+      "start": "01:35:31",
+      "end": "01:35:34",
+      "cues": 2,
+      "first_unit": "dialogue-xiaoyuzhou-69af96999e77d8f89f26350d#cue-2008",
+      "last_unit": "dialogue-xiaoyuzhou-69af96999e77d8f89f26350d#cue-2009",
+      "words_sha256": "9c0218d909d1109010526cc8466a6ac91da1305cdc0fe3c0d6c6b73a300c7fff",
+      "marker": "[这里讲的是2026年3月加入社区的办法，现在已经不同，已省略；现在怎么加入以超线性学院会员页为准]",
+      "decided": "2026-12-04",
+      "basis": "立正说社群有门槛，邀请这档播客的听众免费加入。2026-12-04 的会员页写的是免费社区“免费进”，页面上没有门槛、邀请码或限时的说法。后面讲课程折扣码和价格的几句等折扣码的事定了再说，没有动。"
+    },
+    {
+      "statement": "community-course-buyers-only-2026-06",
+      "source_id": "youtube-UU-VfbWbvV0",
+      "path": "corpus/dialogues/youtube-UU-VfbWbvV0.json",
+      "start": "00:23:14",
+      "end": "00:23:17",
+      "cues": 2,
+      "first_unit": "youtube-UU-VfbWbvV0#cue-821",
+      "last_unit": "youtube-UU-VfbWbvV0#cue-822",
+      "words_sha256": "5812fe6ac5fd86aa9f15a357c267e8f33d1f7a53f4585d3fca4069eff8ccc791",
+      "marker": "[这里讲的是2026年6月加入社区的办法，现在已经不同，已省略；现在怎么加入以超线性学院会员页为准]",
+      "decided": "2026-12-04",
+      "basis": "立正在分享结尾说买课才能进社区，另有一个限时免费加入的链接。2026-12-04 的会员页写的是免费社区“免费进”，页面上没有门槛、邀请码或限时的说法。"
+    }
+  ]
+}

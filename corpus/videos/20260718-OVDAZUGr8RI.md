@@ -434,15 +434,7 @@ source_context: "Public presentation; quoted or discussed community material is 
 
 [00:08:08](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=488s) 一下我们就会帮你退款八月份和九月份我们
 
-[00:08:10](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=490s) Stay Superlinear 的会员
-
-[00:08:12](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=492s) launch 完之后，
-
-[00:08:13](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=493s) 我们的课程也会从一千零四十八美元涨到
-
-[00:08:16](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=496s) 一千一百九十九美元而且在那之后购买的话
-
-[00:08:19](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=499s) 我们就送一年的社区而不是一年半的社区
+[00:08:10](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=490s) [这里讲的是2026年7月的课程价格和优惠，现在已经不同，已省略；现在的价格以课程页为准]
 
 [00:08:21](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=501s) 在我看来啊这也是对我们课程和社区价值的更
 
@@ -450,11 +442,7 @@ source_context: "Public presentation; quoted or discussed community material is 
 
 [00:08:25](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=505s) 帮助我们用更长期主义的心态去做这些事情
 
-[00:08:28](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=508s) 所以说你对我们课程感兴趣的话现在就是最好
-
-[00:08:31](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=511s) 的入手时间因为现在不光是涨价前的价格而且
-
-[00:08:34](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=514s) 你还能获得一年半的免费社区如果你想了解
+[00:08:28](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=508s) [这里讲的是2026年7月的课程价格和优惠，现在已经不同，已省略；现在的价格以课程页为准]
 
 [00:08:37](https://www.youtube.com/watch?v=OVDAZUGr8RI&t=517s) 我们课程的具体内容尤其是我们往期学员对
 

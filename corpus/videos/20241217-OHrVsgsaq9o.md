@@ -748,33 +748,7 @@ source_context: "Public presentation; quoted or discussed community material is 
 
 [00:10:42](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=642s) 都会得到未来所有的更新
 
-[00:10:44](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=644s) 但是我们更新完了以后
-
-[00:10:46](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=646s) 这个课程就会涨价了
-
-[00:10:47](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=647s) 我们selfpaste的版本会涨价到600块钱
-
-[00:10:50](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=650s) 然后我们的co-host base的课
-
-[00:10:53](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=653s) 也会涨价到1100块钱
-
-[00:10:54](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=654s) 所以说你对我们课程感兴趣的话
-
-[00:10:56](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=656s) 现在确实是一个入手的很好的时间点
-
-[00:10:58](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=658s) 如果你是我频道会员的话
-
-[00:11:00](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=660s) 你也可以在会员社区里边找到
-
-[00:11:03](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=663s) 50块钱的折扣码
-
-[00:11:04](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=664s) 就是你如果是selfpaste的话
-
-[00:11:06](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=666s) 而且你是会员
-
-[00:11:07](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=667s) 只要450块钱就可以买
-
-[00:11:08](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=668s) 还是非常划算的
+[00:10:44](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=644s) [这里讲的是2024年12月的课程价格和优惠，现在已经不同，已省略；现在的价格以课程页为准]
 
 [00:11:10](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=670s) 这里边就是我们教完了一年AI课程以后
 

@@ -17,6 +17,7 @@ import build_index
 import derive_catalogs
 import current_facts
 import guest_profiles
+import outdated_statements
 from dialogue_policy import validate_dialogues
 from validate_guest_catalog import programme_participants, validate_guest_catalog
 import rights
@@ -839,6 +840,7 @@ def validate_rights(errors: list[str], *, verify_existing_manifest: bool = True)
     public_conversations = validate_values_conversations(video_rows, excerpt_rows, values_policy, member_ids, errors,
                                                          participant_name_keys)
     dialogue_stats = validate_dialogues(ROOT, member_ids, errors)
+    outdated_markers = outdated_statements.validate(ROOT, errors)
     dialogue_path = ROOT / "config/public-dialogue-policy.json"
     dialogue_policy = read_json_object_without_duplicate_keys(dialogue_path) if dialogue_path.is_file() else {}
     dialogue_ids = {record["video_id"] for record in dialogue_policy.get("records", []) if record.get("video_id")}
@@ -1048,6 +1050,7 @@ def validate_rights(errors: list[str], *, verify_existing_manifest: bool = True)
         "video_catalog": len(video_rows),
         "video_transcripts": sum(bool(row.get("transcript_included")) for row in video_rows),
         "video_dialogue_transcripts": sum(bool(row.get("dialogue_path")) for row in video_rows),
+        "outdated_statement_markers": outdated_markers,
         "video_metadata_only": sum(not (row.get("transcript_included") or row.get("dialogue_path")) for row in video_rows),
         "member_video_transcripts": len(member_ids),
         "member_video_solo_reviewed": len(solo_ids),

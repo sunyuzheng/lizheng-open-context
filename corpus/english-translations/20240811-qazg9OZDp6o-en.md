@@ -337,17 +337,7 @@ attribution_note: "AI-translated English, NOT Yuzheng's original English wording
 
 [00:04:57](https://www.youtube.com/watch?v=qazg9OZDp6o&t=297s) That’s the introduction to this community.
 
-[00:05:01](https://www.youtube.com/watch?v=qazg9OZDp6o&t=301s) How to join:
-
-[00:05:01](https://www.youtube.com/watch?v=qazg9OZDp6o&t=301s) Just open our website, Superlinear.Academy.
-
-[00:05:07](https://www.youtube.com/watch?v=qazg9OZDp6o&t=307s) For the public, there’s a $3-per-month entry fee,
-
-[00:05:10](https://www.youtube.com/watch?v=qazg9OZDp6o&t=310s) but if you’re a YouTube member of mine
-
-[00:05:12](https://www.youtube.com/watch?v=qazg9OZDp6o&t=312s) or a Bilibili exclusive-tier member,
-
-[00:05:14](https://www.youtube.com/watch?v=qazg9OZDp6o&t=314s) you can join for free for life.
+[00:05:01](https://www.youtube.com/watch?v=qazg9OZDp6o&t=301s) [This passage described how to join the community as of August 2024. That has since changed and the passage is omitted; see the Superlinear Academy membership page for how to join now.]
 
 [00:05:15](https://www.youtube.com/watch?v=qazg9OZDp6o&t=315s) If you’re not a member,
 
@@ -459,13 +449,7 @@ attribution_note: "AI-translated English, NOT Yuzheng's original English wording
 
 [00:07:15](https://www.youtube.com/watch?v=qazg9OZDp6o&t=435s) that the money was so worth it
 
-[00:07:16](https://www.youtube.com/watch?v=qazg9OZDp6o&t=436s) So my community
-
-[00:07:18](https://www.youtube.com/watch?v=qazg9OZDp6o&t=438s) actually, the requirement is also
-
-[00:07:20](https://www.youtube.com/watch?v=qazg9OZDp6o&t=440s) as long as you become a member once, you get lifetime access for free
-
-[00:07:23](https://www.youtube.com/watch?v=qazg9OZDp6o&t=443s) I don’t require you to maintain that membership status
+[00:07:16](https://www.youtube.com/watch?v=qazg9OZDp6o&t=436s) [This passage described how to join the community as of August 2024. That has since changed and the passage is omitted; see the Superlinear Academy membership page for how to join now.]
 
 [00:07:25](https://www.youtube.com/watch?v=qazg9OZDp6o&t=445s) because I’m very confident in the value of the membership
 

@@ -1,7 +1,7 @@
 {
   "audio_attribution_policy": {
     "path": "config/audio-speaker-policy.json",
-    "sha256": "a597ba8da8176989b1a2098182d48f52d662b4f0461a71d136e4b2e701eab535"
+    "sha256": "2c2df40cb848c66c21fd621313fba99c9b5f35c4a0295fb355c38bf1914122d8"
   },
   "authorization": "maintainer-request-2026-10-10-dialogue-transcripts",
   "authorization_scope": "Maintainer requested dialogue retrieval on 2026-10-10. Publication approval is recorded separately for the exact reviewed release; guests retain their own rights.",
@@ -2507,8 +2507,8 @@
         "video_id": "UU-VfbWbvV0"
       },
       "corpus_path": "corpus/dialogues/youtube-UU-VfbWbvV0.json",
-      "cue_count": 1137,
-      "sha256": "e91ac31df03bc5b37c11d9d4168084edc3a5804f04492739346b4051aa6dd384",
+      "cue_count": 1136,
+      "sha256": "62e37096e15c42126860def3c502ee22cede5311758d5c4246838c10eed33d84",
       "video_id": "UU-VfbWbvV0"
     },
     {
@@ -4247,8 +4247,8 @@
         "video_id": "omAUYRo3Fvc"
       },
       "corpus_path": "corpus/dialogues/youtube-omAUYRo3Fvc.json",
-      "cue_count": 464,
-      "sha256": "269263e7a631d74c03fcac2759353fa13ed40dfdc2f17b720b55ee76437ee19b",
+      "cue_count": 459,
+      "sha256": "965d158b9b2a1ea25b7f054b87ece175980b04144b08d5e01f8a197a624e2948",
       "video_id": "omAUYRo3Fvc"
     },
     {
@@ -28355,7 +28355,7 @@
         "verified_at": "2026-10-16T14:10:00.749049+00:00"
       },
       "corpus_path": "corpus/dialogues/dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2.json",
-      "cue_count": 1777,
+      "cue_count": 1772,
       "review_units": [
         {
           "content_sha256": "35f32d9ef7aac9ee58650e0e38098f7fb970a5e01aa049508447e8646dee7f98",
@@ -33951,20 +33951,6 @@
           "speech_act": "statement"
         },
         {
-          "content_sha256": "70c58566fb0dc304277da3577cf85a6932c6906f6b1ebe58ee1db0dc63d10dab",
-          "id": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-1422",
-          "speaker_id": "yuzheng",
-          "speaker_name": "立正",
-          "speech_act": "statement"
-        },
-        {
-          "content_sha256": "1f18e720502d1624c42e7eb1dcbbcdf84e7e0867f98ec5b9b76bb619fa894b08",
-          "id": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-1423",
-          "speaker_id": "yuzheng",
-          "speaker_name": "立正",
-          "speech_act": "statement"
-        },
-        {
           "content_sha256": "fd72cd400021063550d7ec6ac53b898590829b41bc8e083724927dc6d13341c2",
           "id": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-1424",
           "speaker_id": "yuzheng",
@@ -34854,34 +34840,6 @@
           "speech_act": "statement"
         },
         {
-          "content_sha256": "d3de8cedbce4894334a951a0d465374f9f870c319a8723f584717f1e20184e88",
-          "id": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-1638",
-          "speaker_id": "yuzheng",
-          "speaker_name": "立正",
-          "speech_act": "statement"
-        },
-        {
-          "content_sha256": "5c9326776b240500e5092fd80cea881a615ce84d7c2638cf566a4626558539a0",
-          "id": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-1639",
-          "speaker_id": "yuzheng",
-          "speaker_name": "立正",
-          "speech_act": "statement"
-        },
-        {
-          "content_sha256": "c2027fc1973c30a10ce31bc8e2c7ebde59d6b49774ae2820888d4d0c58dea103",
-          "id": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-1640",
-          "speaker_id": "yuzheng",
-          "speaker_name": "立正",
-          "speech_act": "statement"
-        },
-        {
-          "content_sha256": "0081afa770dd7adaee72124d6b2d9fe0e6c582b12df89744313bbf8c06f16d3c",
-          "id": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-1641",
-          "speaker_id": "yuzheng",
-          "speaker_name": "立正",
-          "speech_act": "statement"
-        },
-        {
           "content_sha256": "4415a74ee225cfdffd0e4d2bbdc314cd3d6efaa134570b19cb5d029a708a9311",
           "id": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2#cue-1642",
           "speaker_id": "yuzheng",
@@ -35400,7 +35358,7 @@
           "speech_act": "statement"
         }
       ],
-      "sha256": "1e72af56a809316c6f3fcf0ae737fcbb1c79d78364dc5331bce6ddc4d6d97e29",
+      "sha256": "99018e0e37f27ecc4d97ac148255edc440a844a0505c047d95cbfb22176eca2f",
       "source_id": "dialogue-xiaoyuzhou-691a7452d9014ae7a20f20d2",
       "source_url": "https://www.xiaoyuzhoufm.com/episode/691a7452d9014ae7a20f20d2"
     },
@@ -112753,7 +112711,7 @@
         "verified_at": "2026-10-16T14:09:24.324872+00:00"
       },
       "corpus_path": "corpus/dialogues/dialogue-xiaoyuzhou-69af96999e77d8f89f26350d.json",
-      "cue_count": 2050,
+      "cue_count": 2049,
       "review_units": [
         {
           "content_sha256": "2108c57bc8647cb6e5226f03d12854680ea866caa0224692731f94b090513eb3",
@@ -122241,20 +122199,6 @@
           "speech_act": "statement"
         },
         {
-          "content_sha256": "e7dd02c1a0b7e16ee1b9d09ded79336e0e46f14bf317cd7b834381ae66499556",
-          "id": "dialogue-xiaoyuzhou-69af96999e77d8f89f26350d#cue-2008",
-          "speaker_id": "yuzheng",
-          "speaker_name": "立正",
-          "speech_act": "statement"
-        },
-        {
-          "content_sha256": "1653b22d5a0a0946aead65ce637ecb3c8a03706e0c3f1b4e875d91c2e091cf75",
-          "id": "dialogue-xiaoyuzhou-69af96999e77d8f89f26350d#cue-2009",
-          "speaker_id": "yuzheng",
-          "speaker_name": "立正",
-          "speech_act": "statement"
-        },
-        {
           "content_sha256": "e4b78327475ef3532301a6cdb2e40ec56bd49f0725fe54431b4641d5792509ff",
           "id": "dialogue-xiaoyuzhou-69af96999e77d8f89f26350d#cue-2010",
           "speaker_id": "yuzheng",
@@ -122423,7 +122367,7 @@
           "speech_act": "statement"
         }
       ],
-      "sha256": "3ce817c2c2a4468b0227b1ec3576ba6db8019fc4d5cf967772a6e87510e4377b",
+      "sha256": "e2e43ab274da903d80572d1059496ec502dbb30e509f9f080453e16f2696131c",
       "source_id": "dialogue-xiaoyuzhou-69af96999e77d8f89f26350d",
       "source_url": "https://www.xiaoyuzhoufm.com/episode/69af96999e77d8f89f26350d"
     },

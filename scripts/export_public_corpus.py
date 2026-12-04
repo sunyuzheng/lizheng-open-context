@@ -22,6 +22,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any, Iterable
 
+import outdated_statements
+
 
 ROOT = Path(__file__).resolve().parents[1]
 YUZHENG_NAME = "YZ｜立正"
@@ -1174,8 +1176,10 @@ def export_videos(
                 for seconds, cue in cues:
                     time_url = f"{url}&t={seconds}s"
                     lines.append(f"[{display_timestamp(seconds)}]({time_url}) {cue}\n")
-                target.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
                 corpus_path = str(target.relative_to(ROOT))
+                text = outdated_statements.published(corpus_path, "\n".join(lines).rstrip() + "\n")
+                target.write_text(text, encoding="utf-8")
+                cue_count = outdated_statements.cue_count(text)
                 transcript_included += 1
         catalog_rows.append(
             {

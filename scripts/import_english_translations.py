@@ -10,6 +10,7 @@ import json
 import re
 from pathlib import Path
 
+import outdated_statements
 from enrich_provenance import read_markdown, write_markdown
 from export_public_corpus import parse_timed_transcript, display_timestamp
 
@@ -76,8 +77,10 @@ def import_translations(manifest: Path, channel_root: Path, library_root: Path) 
             raise ValueError(f"Empty translated transcript: {identity}")
         path = directory / f"{video['published_at'][:10].replace('-', '')}-{identity}-en.md"
         body = f"# {record['title']}\n\n" + "\n".join(f"[{display_timestamp(seconds)}]({url}&t={seconds}s) {text}\n" for seconds, text in cues)
+        # A translation never keeps a statement its original has dropped.
+        body = outdated_statements.published(str(path.relative_to(ROOT)), body)
         write_markdown(path, meta, body)
-        rows.append({**meta, "url": url, "full_text_included": True, "corpus_path": str(path.relative_to(ROOT)), "cue_count": len(cues)})
+        rows.append({**meta, "url": url, "full_text_included": True, "corpus_path": str(path.relative_to(ROOT)), "cue_count": outdated_statements.cue_count(body)})
         seen.add(identity)
     expected = {r["corpus_path"] for r in rows}
     actual = {str(p.relative_to(ROOT)) for p in directory.glob("*.md")}

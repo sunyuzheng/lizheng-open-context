@@ -8,6 +8,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+import outdated_statements
 from enrich_provenance import PROVENANCE_KEYS, default_provenance, read_markdown, write_markdown
 from export_public_corpus import (choose_transcript_path, classify_video_rights,
                                  display_timestamp, eligible_video, load_guests,
@@ -69,13 +70,15 @@ def prepare(channel: Path, identities: list[str]) -> tuple[list[dict], list[tupl
         meta["snapshot_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         body = f"# {source['title']}\n\n> [观看原视频]({url}) · 字幕状态：`{source['transcript_status']}`。字幕文字已复核；未逐字听校，请以原视频为准。许可不覆盖发言中引用的第三方材料。\n\n"
         body += "\n".join(f"[{display_timestamp(second)}]({url}&t={second}s) {sanitize_first_party_text(text)}\n" for second, text in cues)
+        # A refreshed transcript carries the same markers as the one it replaces.
+        body = outdated_statements.published(str(path.relative_to(ROOT)), body)
         meta.update(default_provenance(meta, body))
         row = dict(old) if old else dict(id=f"youtube-{identity}", video_id=identity, title=source["title"], url=url,
                                        published_at=published_at, rights_scope="first-party",
                                        speaker_classification="solo-yuzheng", review_status="approved",
                                        rights_reason="explicit reviewed solo transcript allowlist", guest_names=names.get(identity, []))
         row.update(quality, transcript_available=True, transcript_included=True,
-                   cue_count=len(cues), corpus_path=str(path.relative_to(ROOT)))
+                   cue_count=outdated_statements.cue_count(body), corpus_path=str(path.relative_to(ROOT)))
         row.update({key: meta[key] for key in PROVENANCE_KEYS if key in meta})
         if old:
             rows[rows.index(old)] = row

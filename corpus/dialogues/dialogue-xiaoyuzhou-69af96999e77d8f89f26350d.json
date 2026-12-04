@@ -39,7 +39,7 @@
     "root_output_sha256": "ba75d343197a20dc6efcca10a444a10a9493ea30f278348321fdc9719b447d01",
     "root_receipt_sha256": "6fe0f5225faea627762ffeeffbae64d40a5bd8263d9cf0b4bdd0f52a336fb337",
     "source_pts_mapped_windows": 0,
-    "speaker_unresolved_cues": 669,
+    "speaker_unresolved_cues": 670,
     "timing_repairs": 1,
     "timing_review_status": "unresolved",
     "unresolved_count": 10,
@@ -51,7 +51,7 @@
   },
   "rights_scope": "third-party-reference",
   "schema_version": 1,
-  "source_context": "Exact publisher-edited audio version. Local ASR, root full text review, explicit corrections, reviewed removal of overlapping ASR windows and forced word alignment. Not a human audio certification. Uncertain words remain marked. Selected source-text-identifiable Yuzheng speech is attributed; other speech remains unknown. Timecodes apply only to this audio version. Character timing is interpolated from word alignment; narrow numeric repairs and zero-duration anchors are recorded locally. Dated recollections, hypotheses, reported speech, prices and offers are retained as historical speech. Other speakers retain rights in their words. Unresolved cross-window timing overlaps retain original intervals and are separately marked in quality metadata.",
+  "source_context": "Exact publisher-edited audio version. Local ASR, root full text review, explicit corrections, reviewed removal of overlapping ASR windows and forced word alignment. Not a human audio certification. Uncertain words remain marked. Selected source-text-identifiable Yuzheng speech is attributed; other speech remains unknown. Timecodes apply only to this audio version. Character timing is interpolated from word alignment; narrow numeric repairs and zero-duration anchors are recorded locally. Dated recollections, hypotheses, reported speech, prices and offers are retained as historical speech. The passages config/outdated-statements-policy.json lists are replaced by a marker. Other speakers retain rights in their words. Unresolved cross-window timing overlaps retain original intervals and are separately marked in quality metadata.",
   "source_family": "https://www.xiaoyuzhoufm.com/episode/69af96999e77d8f89f26350d",
   "source_type": "audio-transcript",
   "source_url": "https://www.xiaoyuzhoufm.com/episode/69af96999e77d8f89f26350d",
@@ -19482,24 +19482,13 @@
       "text": "就是买付费课程有有优惠，"
     },
     {
-      "end_seconds": 5734.44,
-      "id": "dialogue-xiaoyuzhou-69af96999e77d8f89f26350d#cue-2008",
-      "speaker_id": "yuzheng",
-      "speaker_name": "立正",
-      "speaker_status": "reviewed-source-attribution",
-      "speech_act": "statement",
-      "start_seconds": 5731.64,
-      "text": "而且那个社群是有门槛的嘛，"
-    },
-    {
       "end_seconds": 5737.0,
-      "id": "dialogue-xiaoyuzhou-69af96999e77d8f89f26350d#cue-2009",
-      "speaker_id": "yuzheng",
-      "speaker_name": "立正",
-      "speaker_status": "reviewed-source-attribution",
-      "speech_act": "statement",
-      "start_seconds": 5734.52,
-      "text": "我就邀请你的观众们可以免费加入那个社群，"
+      "id": "dialogue-xiaoyuzhou-69af96999e77d8f89f26350d#cue-2008",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5731.64,
+      "text": "[这里讲的是2026年3月加入社区的办法，现在已经不同，已省略；现在怎么加入以超线性学院会员页为准]"
     },
     {
       "end_seconds": 5740.36,

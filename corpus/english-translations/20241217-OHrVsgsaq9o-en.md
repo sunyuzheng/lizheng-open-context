@@ -751,33 +751,7 @@ attribution_note: "AI-translated English, NOT Yuzheng's original English wording
 
 [00:10:42](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=642s) will get all future updates.
 
-[00:10:44](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=644s) But after we finish rolling out the update,
-
-[00:10:46](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=646s) the course will be more expensive.
-
-[00:10:47](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=647s) Our self-paced version will go up to 600 RMB,
-
-[00:10:50](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=650s) and our cohort-based course
-
-[00:10:53](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=653s) will go up to 1,100 RMB.
-
-[00:10:54](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=654s) So if you're interested in our course,
-
-[00:10:56](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=656s) now really is a great time to jump in.
-
-[00:10:58](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=658s) If you're a channel member,
-
-[00:11:00](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=660s) you can also find
-
-[00:11:03](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=663s) a 50 RMB discount code in the member community.
-
-[00:11:04](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=664s) So if you're buying self-paced,
-
-[00:11:06](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=666s) and you're a member,
-
-[00:11:07](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=667s) you can get it for just 450 RMB.
-
-[00:11:08](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=668s) It's a really good deal.
+[00:10:44](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=644s) [This passage described the course price and discounts as of December 2024. They have since changed and the passage is omitted; see the course page for the current price.]
 
 [00:11:10](https://www.youtube.com/watch?v=OHrVsgsaq9o&t=670s) After teaching AI for a year,
 
