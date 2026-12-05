@@ -119,8 +119,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 34711,
-      "sha256": "aa15d51ac2fa196afdb3f9d292fa02cd0296a7b5defd8e97c376f667e731cb72",
+      "bytes": 35501,
+      "sha256": "875137ac06495da4087803b249cb55e3cf123395cbb4e7fc821ea68203e2a581",
       "license": "MIT"
     },
     {
@@ -239,8 +239,8 @@
     },
     {
       "path": "catalog/current-facts.json",
-      "bytes": 15480,
-      "sha256": "e7533d8cc8d1afbce01e777ec527c555826d725117a90513b5c887e0d2ed4ea3",
+      "bytes": 15987,
+      "sha256": "f3acaf3f132b841514273988789e5ba014222d5a26115c4469f40129825830b4",
       "license": "LicenseRef-Original-Rights-Retained"
     },
     {
@@ -341,8 +341,8 @@
     },
     {
       "path": "config/current-fact-routes.json",
-      "bytes": 10507,
-      "sha256": "8791deb33d56f89d13e7c409a5b6d2a90e0105e76714e23e036c72f53ce6a6d5",
+      "bytes": 11014,
+      "sha256": "c97dfb2c5a70e6e53b3aa5b899ab9df8711d05b8297612f4c16f8a2e0f6b4378",
       "license": "CC0-1.0"
     },
     {
@@ -11621,8 +11621,8 @@
     },
     {
       "path": "tests/test_current_facts.py",
-      "bytes": 4926,
-      "sha256": "f4aa66fb365705380c50bb667fa4356cb2eba02f471886ab45d169e1eba36a94",
+      "bytes": 5329,
+      "sha256": "f4a9af5abda5dfbf25a99d330f306aab13405d71b5ed193e4ff646b5b6becae3",
       "license": "MIT"
     },
     {

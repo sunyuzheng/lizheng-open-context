@@ -35,6 +35,10 @@ class CurrentFactTests(unittest.TestCase):
         # A bare 加入 or 社区 would answer 加入课代表社区有什么好处 or 怎么加入付费社区 with this one line.
         self.assertFalse({"加入", "注册", "在哪", "链接", "地址"} & set(entry["match_terms"]))
         self.assertNotIn("社区", entry["aliases"])
+        # 社区 on its own is his community only where nothing claims it: the answer service decides where that is.
+        # Questions call it 你们社区 or superlinear 社区 as often as by its names (measured 2026-12-05).
+        self.assertEqual(entry["standalone_names"], ["社区", "社群"])
+        self.assertTrue({"你们社区", "这个社区", "superlinear ai"} <= set(entry["aliases"]))
         # 超线性学院 names the whole school, courses included: as a name of this fact it answered
         # 「超线性学院的课程怎么加入」 with the free community's line alone (measured 2026-12-04).
         self.assertNotIn("超线性学院", entry["aliases"])
