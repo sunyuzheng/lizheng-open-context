@@ -1,0 +1,306 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-jBBQPBtvhBQ",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-11T18:22:25.250503+00:00",
+  "published_at": "2026-12-04",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "8d8446b3bc19b8ba1447e4caa2be05f5dd2c1d700816ea0674bd18dda5a22dae",
+    "caption_units_sha256": "fec452869c883d38fb54d799f6b63729c78c61deb385a96cd2c0fef10d3b21c0",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "8d8446b3bc19b8ba1447e4caa2be05f5dd2c1d700816ea0674bd18dda5a22dae",
+    "shorts_receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+    "unresolved_count": 29
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 52,
+  "source_family": "https://www.youtube.com/watch?v=jBBQPBtvhBQ",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=jBBQPBtvhBQ",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "上班已经忙不过来，先别急着做个人品牌",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.03,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.08,
+      "text": "如果上班觉得很忙"
+    },
+    {
+      "end_seconds": 2.39,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.04,
+      "text": "没有时间做个人品牌的话"
+    },
+    {
+      "end_seconds": 4.05,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.4,
+      "text": "那我劝你千万不要做个人品牌"
+    },
+    {
+      "end_seconds": 7.33,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.32,
+      "text": "因为做个人品牌比上班难多了"
+    },
+    {
+      "end_seconds": 10.43,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.58,
+      "text": "如果说你上班觉得就是行有余力"
+    },
+    {
+      "end_seconds": 11.73,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.86,
+      "text": "只是你不想上了"
+    },
+    {
+      "end_seconds": 12.61,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.74,
+      "text": "或者是懒得伺候了"
+    },
+    {
+      "end_seconds": 14.11,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.62,
+      "text": "那你可以试试做个人品牌"
+    },
+    {
+      "end_seconds": 15.25,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.38,
+      "text": "如果说是在美国的话"
+    },
+    {
+      "end_seconds": 17.15,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.26,
+      "text": "基本上就是发 LinkedIn 发 X"
+    },
+    {
+      "end_seconds": 19.01,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.34,
+      "text": "然后想方设法的去涨粉，对吧"
+    },
+    {
+      "end_seconds": 21.15,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.02,
+      "text": "然后想方设法的让\n你的行业认可度增加"
+    },
+    {
+      "end_seconds": 22.901,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.791,
+      "text": "就肯定不是让你发擦边了"
+    },
+    {
+      "end_seconds": 24.901,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.911,
+      "text": "就是让你去发一些真正的"
+    },
+    {
+      "end_seconds": 26.581,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.911,
+      "text": "就是你的行业知识的东西"
+    },
+    {
+      "end_seconds": 28.901,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 26.591,
+      "text": "或者说你的个人故事\n你的见解这些东西"
+    },
+    {
+      "end_seconds": 30.481,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.911,
+      "text": "通过你的知识去涨粉"
+    },
+    {
+      "end_seconds": 32.341,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.831,
+      "text": "然后你可以去想方设法的"
+    },
+    {
+      "end_seconds": 34.261,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.351,
+      "text": "通过公司的渠道去上各种会议"
+    },
+    {
+      "end_seconds": 37.061,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.271,
+      "text": "或者说你自己有办法\n写博客、写 newsletter"
+    },
+    {
+      "end_seconds": 38.981,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.071,
+      "text": "然后去留评论也好"
+    },
+    {
+      "end_seconds": 40.261,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.991,
+      "text": "总之就是打出名号来"
+    },
+    {
+      "end_seconds": 41.168,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.271,
+      "text": "然后让别人觉得你是"
+    },
+    {
+      "end_seconds": 42.428,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.178,
+      "text": "一个非常有 insight 的人"
+    },
+    {
+      "end_seconds": 43.289,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.579,
+      "text": "上各种会议"
+    },
+    {
+      "end_seconds": 44.969,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.299,
+      "text": "然后如果说各种会议上好了以后"
+    },
+    {
+      "end_seconds": 46.309,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.979,
+      "text": "你就可以去上 podcast"
+    },
+    {
+      "end_seconds": 48.629,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.419,
+      "text": "然后去把自己的名声给做起来"
+    },
+    {
+      "end_seconds": 51.509,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.379,
+      "text": "你要注意，就是这比上班难多了"
+    }
+  ],
+  "video_id": "jBBQPBtvhBQ",
+  "yuzheng_stance_weight": "not-evidence"
+}

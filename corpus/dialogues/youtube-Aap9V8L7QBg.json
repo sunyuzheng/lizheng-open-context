@@ -1,0 +1,693 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-Aap9V8L7QBg",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-11T18:22:25.250503+00:00",
+  "published_at": "2026-12-09",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "b03ed00e79c481b63fe036f21481ab90184570822415b246bb8c68a7d2153ac9",
+    "caption_units_sha256": "bd9cf8f0920797357a8fa4320952681312c9a7d5dca423aa2c1da12945b35b99",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "b03ed00e79c481b63fe036f21481ab90184570822415b246bb8c68a7d2153ac9",
+    "shorts_receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+    "unresolved_count": 72
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 102,
+  "source_family": "https://www.youtube.com/watch?v=Aap9V8L7QBg",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=Aap9V8L7QBg",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "别忘了这周五：屠龙来讲“营销的物理规律”｜超线性学院大师课",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.87,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.06,
+      "text": "咱们超线性学院的会员同学"
+    },
+    {
+      "end_seconds": 3.4699999999999998,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.9,
+      "text": "别忘了这个周五"
+    },
+    {
+      "end_seconds": 4.75,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.5,
+      "text": "我们请了屠龙老师"
+    },
+    {
+      "end_seconds": 7.44,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.78,
+      "text": "来给我们讲营销的物理规律"
+    },
+    {
+      "end_seconds": 8.405,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.655,
+      "text": "大概是这样的"
+    },
+    {
+      "end_seconds": 10.015,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.445,
+      "text": "你到左边这个活动区"
+    },
+    {
+      "end_seconds": 12.265,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.045,
+      "text": "或者上面这个，点这个活动"
+    },
+    {
+      "end_seconds": 13.27,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.42,
+      "text": "你就可以看到"
+    },
+    {
+      "end_seconds": 14.31,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.3,
+      "text": "记得过来"
+    },
+    {
+      "end_seconds": 15.67,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.34,
+      "text": "你是可以直接看直播的"
+    },
+    {
+      "end_seconds": 16.76,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.7,
+      "text": "而且我们专门留了"
+    },
+    {
+      "end_seconds": 18.15,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.85,
+      "text": "直播答疑的环节"
+    },
+    {
+      "end_seconds": 20.15,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.5,
+      "text": "如果很多同学还不知道"
+    },
+    {
+      "end_seconds": 20.87,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.18,
+      "text": "我们大师课的话"
+    },
+    {
+      "end_seconds": 22.63,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.9,
+      "text": "我们大师课的回放都在这里"
+    },
+    {
+      "end_seconds": 23.72,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.66,
+      "text": "已经上了四节了"
+    },
+    {
+      "end_seconds": 25.72,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.86,
+      "text": "硅谷徐老师、Daliana、陈唱"
+    },
+    {
+      "end_seconds": 26.68,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.86,
+      "text": "然后董有超"
+    },
+    {
+      "end_seconds": 28.59,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 26.82,
+      "text": "我在社区里边也给大家"
+    },
+    {
+      "end_seconds": 29.658,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.62,
+      "text": "在这儿，社区公告"
+    },
+    {
+      "end_seconds": 31.308,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 29.688,
+      "text": "介绍了一下大师课"
+    },
+    {
+      "end_seconds": 32.468,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.368,
+      "text": "屠龙老师是讲什么的"
+    },
+    {
+      "end_seconds": 33.978,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.648,
+      "text": "屠龙老师，如果大家记得"
+    },
+    {
+      "end_seconds": 34.988,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.008,
+      "text": "她的采访里边"
+    },
+    {
+      "end_seconds": 36.778,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.368,
+      "text": "一脸血一脸泥的时候"
+    },
+    {
+      "end_seconds": 37.978,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.808,
+      "text": "记住兵书上讲什么"
+    },
+    {
+      "end_seconds": 39.548,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.008,
+      "text": "应该大家都印象很深刻"
+    },
+    {
+      "end_seconds": 40.748,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.688,
+      "text": "她这里边就是讲"
+    },
+    {
+      "end_seconds": 42.046,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.876,
+      "text": "自己读了几百篇文献"
+    },
+    {
+      "end_seconds": 43.646,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.076,
+      "text": "加上自己的两年实践"
+    },
+    {
+      "end_seconds": 44.846,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.676,
+      "text": "屠老师已经把她的业务"
+    },
+    {
+      "end_seconds": 46.176,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.876,
+      "text": "做到了上亿规模了"
+    },
+    {
+      "end_seconds": 48.446,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.316,
+      "text": "讲的是营销和销售的"
+    },
+    {
+      "end_seconds": 49.226,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.476,
+      "text": "物理规律"
+    },
+    {
+      "end_seconds": 51.936,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.276,
+      "text": "所以大家想知道怎么卖东西"
+    },
+    {
+      "end_seconds": 52.926,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.076,
+      "text": "或者说想知道"
+    },
+    {
+      "end_seconds": 53.966,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.956,
+      "text": "这个世界的营销本质"
+    },
+    {
+      "end_seconds": 55.086,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 53.996,
+      "text": "因为我们看到的绝大多数东西"
+    },
+    {
+      "end_seconds": 56.656,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 55.116,
+      "text": "其实都是跟营销相关的"
+    },
+    {
+      "end_seconds": 57.776,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 56.796,
+      "text": "就是非常值得来"
+    },
+    {
+      "end_seconds": 58.906,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 57.925,
+      "text": "上一个大师课呢"
+    },
+    {
+      "end_seconds": 60.37,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 59.415,
+      "text": "是有超"
+    },
+    {
+      "end_seconds": 61.52,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 60.43,
+      "text": "我觉得在这个时候"
+    },
+    {
+      "end_seconds": 62.61,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 61.55,
+      "text": "你如果想找工作"
+    },
+    {
+      "end_seconds": 64.24,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 62.67,
+      "text": "想知道 AI native 的公司"
+    },
+    {
+      "end_seconds": 65.04,
+      "id": "cue-46",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 64.27,
+      "text": "长什么样子"
+    },
+    {
+      "end_seconds": 66.0,
+      "id": "cue-47",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 65.07,
+      "text": "怎么样选工作"
+    },
+    {
+      "end_seconds": 67.52,
+      "id": "cue-48",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 66.03,
+      "text": "你应该去练什么东西"
+    },
+    {
+      "end_seconds": 68.88,
+      "id": "cue-49",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 67.55,
+      "text": "提升自己的竞争力"
+    },
+    {
+      "end_seconds": 70.8,
+      "id": "cue-50",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 68.91,
+      "text": "然后你怎么去打造一个"
+    },
+    {
+      "end_seconds": 71.68,
+      "id": "cue-51",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 70.83,
+      "text": "AI native 公司"
+    },
+    {
+      "end_seconds": 72.77,
+      "id": "cue-52",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 71.71,
+      "text": "能看得上的简历"
+    },
+    {
+      "end_seconds": 73.75,
+      "id": "cue-53",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 72.84,
+      "text": "都是非常值得来的"
+    },
+    {
+      "end_seconds": 74.92,
+      "id": "cue-54",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 73.78,
+      "text": "我在这里边也给大家"
+    },
+    {
+      "end_seconds": 76.145,
+      "id": "cue-55",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 74.98,
+      "text": "做了一些选段"
+    },
+    {
+      "end_seconds": 77.185,
+      "id": "cue-56",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 76.175,
+      "text": "大家如果感兴趣的话"
+    },
+    {
+      "end_seconds": 78.275,
+      "id": "cue-57",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 77.215,
+      "text": "欢迎上来看"
+    },
+    {
+      "end_seconds": 80.817,
+      "id": "cue-58",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 78.465,
+      "text": "总之，你如果买了我们"
+    },
+    {
+      "end_seconds": 81.937,
+      "id": "cue-59",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 80.847,
+      "text": "AI Builders 的课程"
+    },
+    {
+      "end_seconds": 83.555,
+      "id": "cue-60",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 81.967,
+      "text": "就直接送一年的"
+    },
+    {
+      "end_seconds": 84.832,
+      "id": "cue-61",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 83.585,
+      "text": "Stay Superlinear 的会员"
+    },
+    {
+      "end_seconds": 86.007,
+      "id": "cue-62",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 85.04,
+      "text": "如果你买了会员"
+    },
+    {
+      "end_seconds": 87.447,
+      "id": "cue-63",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 86.037,
+      "text": "你当然也就知道这些了"
+    },
+    {
+      "end_seconds": 88.487,
+      "id": "cue-64",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 87.477,
+      "text": "记得你可以来看"
+    },
+    {
+      "end_seconds": 89.657,
+      "id": "cue-65",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 88.517,
+      "text": "大师课的回放"
+    },
+    {
+      "end_seconds": 91.407,
+      "id": "cue-66",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 89.797,
+      "text": "然后你可以来"
+    },
+    {
+      "end_seconds": 93.007,
+      "id": "cue-67",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 91.437,
+      "text": "在线参加这场大师课"
+    },
+    {
+      "end_seconds": 94.737,
+      "id": "cue-68",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 93.037,
+      "text": "并且有专门的提问环节"
+    },
+    {
+      "end_seconds": 97.257,
+      "id": "cue-69",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 94.967,
+      "text": "我们其他的一些社区课程"
+    },
+    {
+      "end_seconds": 99.067,
+      "id": "cue-70",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 97.287,
+      "text": "比如 AI Coding 这个课程"
+    },
+    {
+      "end_seconds": 100.387,
+      "id": "cue-71",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 99.207,
+      "text": "也是开放给会员的"
+    },
+    {
+      "end_seconds": 101.97,
+      "id": "cue-72",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 100.487,
+      "text": "大家记得使用自己的权益"
+    }
+  ],
+  "video_id": "Aap9V8L7QBg",
+  "yuzheng_stance_weight": "not-evidence"
+}

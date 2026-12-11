@@ -1,0 +1,693 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-HhB0CXCcsxw",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-11T18:22:25.250503+00:00",
+  "published_at": "2026-12-05",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "1cc4d90b371dd15e0de1a66ebe230c5d20760298d83b3a58ad9642294bb057c0",
+    "caption_units_sha256": "a8dbe8ba896a9862fb415285b8b49b1fdcb8378fc0339dc954245ac031316756",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "1cc4d90b371dd15e0de1a66ebe230c5d20760298d83b3a58ad9642294bb057c0",
+    "shorts_receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+    "unresolved_count": 72
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 154,
+  "source_family": "https://www.youtube.com/watch?v=HhB0CXCcsxw",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=HhB0CXCcsxw",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "AI为什么不能替你赚钱？关键在“水下知识”",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 0.737,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.107,
+      "text": "我来挑战一下"
+    },
+    {
+      "end_seconds": 5.357,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.747,
+      "text": "用三分钟把“AI为什么\n不能给你赚到钱”这个问题讲清楚"
+    },
+    {
+      "end_seconds": 9.117,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.787,
+      "text": "因为我们的知识分\n水上知识和水下知识"
+    },
+    {
+      "end_seconds": 10.897,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.307,
+      "text": "AI它是一个大语言模型"
+    },
+    {
+      "end_seconds": 12.717,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.907,
+      "text": "或者说它是一个大文字模型"
+    },
+    {
+      "end_seconds": 14.038,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.868,
+      "text": "这个大文字模型"
+    },
+    {
+      "end_seconds": 16.758,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.068,
+      "text": "它能吸收世界上所有的文字知识"
+    },
+    {
+      "end_seconds": 18.758,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.028,
+      "text": "但是如果我们去看赚钱的话"
+    },
+    {
+      "end_seconds": 21.638,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.028,
+      "text": "文字知识只占了很少的一部分"
+    },
+    {
+      "end_seconds": 23.638,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.988,
+      "text": "文字知识都是水上的东西"
+    },
+    {
+      "end_seconds": 25.078,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.828,
+      "text": "水下的东西是什么呢"
+    },
+    {
+      "end_seconds": 28.358,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.268,
+      "text": "水下东西我们可以先把它叫做直觉"
+    },
+    {
+      "end_seconds": 30.198,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.548000000000002,
+      "text": "把它叫做判断力"
+    },
+    {
+      "end_seconds": 32.118,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.388,
+      "text": "把它叫做 taste、审美"
+    },
+    {
+      "end_seconds": 33.798,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.388,
+      "text": "这些东西是怎么形成的呢"
+    },
+    {
+      "end_seconds": 37.245,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.988,
+      "text": "是在下面的世界模型和我们的手艺"
+    },
+    {
+      "end_seconds": 39.965,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.435,
+      "text": "我们的世界模型就是\n我们对这个世界的理解"
+    },
+    {
+      "end_seconds": 41.585,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.995,
+      "text": "我如果做了A会发生什么"
+    },
+    {
+      "end_seconds": 43.165,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.595,
+      "text": "我如果做了B会发生什么"
+    },
+    {
+      "end_seconds": 46.089,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.355,
+      "text": "然后我们从现实中得到反馈"
+    },
+    {
+      "end_seconds": 48.029,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.279,
+      "text": "去 update 我们的这世界模型"
+    },
+    {
+      "end_seconds": 49.449,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.039,
+      "text": "去更新我们的世界模型"
+    },
+    {
+      "end_seconds": 51.689,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.639,
+      "text": "从而让我们对现实有更多的预判"
+    },
+    {
+      "end_seconds": 54.009,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.799,
+      "text": "让我们可以不断的去做好每一步"
+    },
+    {
+      "end_seconds": 58.089,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 54.359,
+      "text": "然后，我们的手艺\n是我们的具体的体感"
+    },
+    {
+      "end_seconds": 60.489,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 58.199,
+      "text": "就比如说一个人打高尔夫球打得好"
+    },
+    {
+      "end_seconds": 62.349,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 60.759,
+      "text": "他是没有办法用语言表达的"
+    },
+    {
+      "end_seconds": 64.029,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 62.359,
+      "text": "他没有办法通过跟你说话"
+    },
+    {
+      "end_seconds": 65.529,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 64.039,
+      "text": "然后让你高尔夫球打得好"
+    },
+    {
+      "end_seconds": 67.769,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 65.639,
+      "text": "你必须在打高尔夫的过程中"
+    },
+    {
+      "end_seconds": 69.309,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 67.879,
+      "text": "然后去体会这个感觉"
+    },
+    {
+      "end_seconds": 71.229,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 69.319,
+      "text": "然后他根据你做的这件事情"
+    },
+    {
+      "end_seconds": 72.729,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 71.239,
+      "text": "去教你怎么样去做得更好"
+    },
+    {
+      "end_seconds": 74.894,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 72.919,
+      "text": "才可以提高你的手艺"
+    },
+    {
+      "end_seconds": 75.874,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 75.084,
+      "text": "我们现实生活中"
+    },
+    {
+      "end_seconds": 77.374,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 75.884,
+      "text": "我们会看到，除了炒股"
+    },
+    {
+      "end_seconds": 78.654,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 77.484,
+      "text": "炒股也许是可以的"
+    },
+    {
+      "end_seconds": 81.534,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 78.844,
+      "text": "这种完全虚拟世界\n的虚拟经济是可以的"
+    },
+    {
+      "end_seconds": 83.294,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 81.804,
+      "text": "只要跟实体经济有关"
+    },
+    {
+      "end_seconds": 84.594,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 83.484,
+      "text": "你就必须有手艺"
+    },
+    {
+      "end_seconds": 86.094,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 84.604,
+      "text": "然后必须有这个世界模型"
+    },
+    {
+      "end_seconds": 89.434,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 86.284,
+      "text": "才有可能去不断地迭代\n不断地反馈"
+    },
+    {
+      "end_seconds": 90.935,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 90.019,
+      "text": "然后不断的提高"
+    },
+    {
+      "end_seconds": 92.195,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 90.945,
+      "text": "做成更好的东西"
+    },
+    {
+      "end_seconds": 95.335,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 92.705,
+      "text": "没有一个生意\n是一上来一下子就做好的"
+    },
+    {
+      "end_seconds": 97.735,
+      "id": "cue-46",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 95.345,
+      "text": "它一定是在这个现实的生活中\n不断地纠正"
+    },
+    {
+      "end_seconds": 100.035,
+      "id": "cue-47",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 97.745,
+      "text": "然后慢慢的去把这个东西给积累出来"
+    },
+    {
+      "end_seconds": 102.035,
+      "id": "cue-48",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 100.145,
+      "text": "然后不断的把这个\n东西做好的，所以说"
+    },
+    {
+      "end_seconds": 104.275,
+      "id": "cue-49",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 102.225,
+      "text": "AI 它的两个限制，第一个呢"
+    },
+    {
+      "end_seconds": 107.975,
+      "id": "cue-50",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 104.545,
+      "text": "它受限于语言或者说\n受限于文字，第二呢"
+    },
+    {
+      "end_seconds": 109.735,
+      "id": "cue-51",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 107.985,
+      "text": "就是我们有太多水下的东西"
+    },
+    {
+      "end_seconds": 110.995,
+      "id": "cue-52",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 109.745,
+      "text": "这种隐性知识"
+    },
+    {
+      "end_seconds": 112.779,
+      "id": "cue-53",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 111.429,
+      "text": "这时候可能有人会问"
+    },
+    {
+      "end_seconds": 116.199,
+      "id": "cue-54",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 112.789,
+      "text": "就是我的隐性知识\n可不可以都显性化交给AI呢"
+    },
+    {
+      "end_seconds": 118.459,
+      "id": "cue-55",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 116.549,
+      "text": "可以，但是你不能做到全部"
+    },
+    {
+      "end_seconds": 120.759,
+      "id": "cue-56",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 118.469,
+      "text": "就是因为我刚说了\n手艺这个东西的存在"
+    },
+    {
+      "end_seconds": 122.119,
+      "id": "cue-57",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 120.949,
+      "text": "它本身是一个体感"
+    },
+    {
+      "end_seconds": 123.719,
+      "id": "cue-58",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 122.229,
+      "text": "你试图描述手艺"
+    },
+    {
+      "end_seconds": 126.539,
+      "id": "cue-59",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 123.829,
+      "text": "其实你描述的那个东西\n就不是这个手艺本身了"
+    },
+    {
+      "end_seconds": 129.896,
+      "id": "cue-60",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 126.549,
+      "text": "而是你的一个人为的\n低维的、坍缩的这种"
+    },
+    {
+      "end_seconds": 130.996,
+      "id": "cue-61",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 129.906,
+      "text": "不完全的解释"
+    },
+    {
+      "end_seconds": 133.896,
+      "id": "cue-62",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 131.426,
+      "text": "手艺它就只能存在于完整的手艺"
+    },
+    {
+      "end_seconds": 135.256,
+      "id": "cue-63",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 133.906,
+      "text": "或者说这个 quality 良质"
+    },
+    {
+      "end_seconds": 138.836,
+      "id": "cue-64",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 135.266,
+      "text": "这个东西只能存在于体感之中\n所以说，综上所述"
+    },
+    {
+      "end_seconds": 140.296,
+      "id": "cue-65",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 138.946,
+      "text": "就是 AI 有两个限制"
+    },
+    {
+      "end_seconds": 142.163,
+      "id": "cue-66",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 140.306,
+      "text": "一个是语言的限制，一个是"
+    },
+    {
+      "end_seconds": 143.683,
+      "id": "cue-67",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 142.173,
+      "text": "水下的这个隐性知识"
+    },
+    {
+      "end_seconds": 145.263,
+      "id": "cue-68",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 143.693,
+      "text": "或者说是这个判断力的限制"
+    },
+    {
+      "end_seconds": 146.95,
+      "id": "cue-69",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 145.453,
+      "text": "导致 AI 没有办法去"
+    },
+    {
+      "end_seconds": 149.236,
+      "id": "cue-70",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 146.96,
+      "text": "不断的在现实生活中获得反馈，赚钱"
+    },
+    {
+      "end_seconds": 152.296,
+      "id": "cue-71",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 149.426,
+      "text": "这就是为什么 AI\n只能放大我们、帮助我们"
+    },
+    {
+      "end_seconds": 154.116,
+      "id": "cue-72",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 152.306,
+      "text": "AI 不能取代我们的核心原因"
+    }
+  ],
+  "video_id": "HhB0CXCcsxw",
+  "yuzheng_stance_weight": "not-evidence"
+}

@@ -1,0 +1,221 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "local-caption-copy",
+  "id": "youtube-fCmNXNBwNnw",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-11T18:22:25.250503+00:00",
+  "published_at": "2026-12-11",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "ai_text_processing_verified": false,
+    "caption_origin": "local-archive",
+    "caption_sha256": "048af1271a82ef564c458aa582c9f8810cf6ea5a7577ed8abeeb4ad02f2ac813",
+    "caption_units_sha256": "e8922622292ecb37c5604803263bb9566b3d2d92d28dba6c02f501d6c59e1ebd",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "local_source_kind": "production-machine-srt",
+    "method": "local-caption-copy",
+    "new_text_rewrite": false,
+    "original_source_sha256": "048af1271a82ef564c458aa582c9f8810cf6ea5a7577ed8abeeb4ad02f2ac813",
+    "shorts_receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+    "source_association_reviewed": true,
+    "source_binding_receipt_sha256": "5968e674558a1ef4d4c188867e161be2134d3c0c64f51536ed33dfc1e3a2df97",
+    "unresolved_count": 19
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Unmodified local archive caption copy associated with this public Shorts video by an exact review receipt. Not a platform caption or upload claim; no new text rewrite or full audio review. Speakers remain unresolved unless separately attributed.",
+  "source_duration_seconds": 75,
+  "source_family": "https://www.youtube.com/watch?v=LZlbXApG60E",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=fCmNXNBwNnw",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "任务开到几百个，怎么找回三天前做的那个？｜Orca CEO津晶",
+  "transcript_quality": "source-unverified",
+  "transcript_source_kind": "local-caption-copy",
+  "units": [
+    {
+      "end_seconds": 3.92,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.0,
+      "text": "你们的这些power user,他们都是这种开几百个"
+    },
+    {
+      "end_seconds": 7.16,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.92,
+      "text": "session同时orchestrate几百个agents的这样的工作,"
+    },
+    {
+      "end_seconds": 8.76,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.16,
+      "text": "就是attention管得过来吗?"
+    },
+    {
+      "end_seconds": 11.76,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.76,
+      "text": "UI的方面我们做的优化就是我们用户通过我们这些优化"
+    },
+    {
+      "end_seconds": 15.56,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.76,
+      "text": "他能管理这么多的agent,我们的那个搜索功能,我们就举个例子吧,"
+    },
+    {
+      "end_seconds": 19.92,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.56,
+      "text": "大家都用过像google doc啊或者notion啊,你可能如果只有两个doc的话,"
+    },
+    {
+      "end_seconds": 22.76,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.92,
+      "text": "当然我给你一个那个界面,你说哎,第一行是第一个doc,"
+    },
+    {
+      "end_seconds": 26.16,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.76,
+      "text": "第二个是第二个doc,当时当你有比如说1000个doc的时候,"
+    },
+    {
+      "end_seconds": 30.24,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 26.16,
+      "text": "很多时候你要靠搜索,所以我们做了很多搜索功能的优化,"
+    },
+    {
+      "end_seconds": 36.4,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.24,
+      "text": "我们的搜索排序会抓很多的关键词,比如说你那个agent session的title,"
+    },
+    {
+      "end_seconds": 41.04,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.4,
+      "text": "然后那个worktree的name以及worktree相关的linear ticket里面的一些关键词,"
+    },
+    {
+      "end_seconds": 43.52,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.04,
+      "text": "通过很多这种关键词都能让你快速跳到,"
+    },
+    {
+      "end_seconds": 47.6,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.52,
+      "text": "哎,我三天前我好像在work on这个东西,然后它现在的进展是什么,"
+    },
+    {
+      "end_seconds": 51.36,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 47.6,
+      "text": "然后你就搜索一下啊,那我就把你带到了那个terminal页面就可以,"
+    },
+    {
+      "end_seconds": 55.08,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.36,
+      "text": "这些如果你直接用ghostie,那可能在你的100个ghostie的tab里面,"
+    },
+    {
+      "end_seconds": 58.2,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 55.08,
+      "text": "你也不知道到底哪个在干嘛,这个不是agent tick搜索,"
+    },
+    {
+      "end_seconds": 62.4,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 58.2,
+      "text": "这个就是很快的index的搜索,就是说大家以前会有搜索linear google doc这种,"
+    },
+    {
+      "end_seconds": 67.24,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 62.4,
+      "text": "但大家没有想到我要把这个terminal啊什么的各种worktree之间的那些关键词都拿来搜索,"
+    },
+    {
+      "end_seconds": 73.6,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 67.24,
+      "text": "这是其中的一个,就我们的用户他如何能在比如说几百个之间能够跟进agent的一个方式吧。"
+    }
+  ],
+  "video_id": "fCmNXNBwNnw",
+  "yuzheng_stance_weight": "not-evidence"
+}

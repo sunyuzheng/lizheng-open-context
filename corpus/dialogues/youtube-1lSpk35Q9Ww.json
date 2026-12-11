@@ -1,0 +1,369 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-1lSpk35Q9Ww",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-11T18:22:25.250503+00:00",
+  "published_at": "2026-12-07",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "627869f042d262bc270454a516960ff8ff041ff50f75aaeefe7904f7b9958b46",
+    "caption_units_sha256": "5ecb1433af691849d7ca0738f046a0e8cb4d62325200e241b5b8c60a0fa276ea",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "627869f042d262bc270454a516960ff8ff041ff50f75aaeefe7904f7b9958b46",
+    "shorts_receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+    "unresolved_count": 36
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 71,
+  "source_family": "https://www.youtube.com/watch?v=1lSpk35Q9Ww",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=1lSpk35Q9Ww",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "语言世界的AGI，和现实世界的智能是两回事",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.63,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.12,
+      "text": "AGI其实早就到来了"
+    },
+    {
+      "end_seconds": 3.15,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.6400000000000001,
+      "text": "但是AGI到来了以后"
+    },
+    {
+      "end_seconds": 4.35,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.16,
+      "text": "我们其实也是安全的"
+    },
+    {
+      "end_seconds": 6.33,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.36,
+      "text": "也没有什么那么多值得担心的东西"
+    },
+    {
+      "end_seconds": 8.51,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.6,
+      "text": "为什么，是因为我觉得"
+    },
+    {
+      "end_seconds": 11.61,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.52,
+      "text": "大多数人其实是完全高估了知识工作"
+    },
+    {
+      "end_seconds": 12.65,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.72,
+      "text": "它到底有多重要"
+    },
+    {
+      "end_seconds": 14.357,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.847,
+      "text": "知识工作就是没有那么重要"
+    },
+    {
+      "end_seconds": 15.157,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.367,
+      "text": "真的没有那么重要"
+    },
+    {
+      "end_seconds": 16.997,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.167,
+      "text": "就是如果你真的睁开眼看看世界"
+    },
+    {
+      "end_seconds": 18.897,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.007,
+      "text": "你离开互联网，然后离开电脑"
+    },
+    {
+      "end_seconds": 20.097,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.087,
+      "text": "然后去看看这个世界"
+    },
+    {
+      "end_seconds": 22.017,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.287,
+      "text": "知识工作这个东西完全消失掉"
+    },
+    {
+      "end_seconds": 24.337,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.287,
+      "text": "对人类是没有那么大问题的"
+    },
+    {
+      "end_seconds": 27.957,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.367,
+      "text": "然后我们的这个 AGI \n它其实是一个知识工作"
+    },
+    {
+      "end_seconds": 30.097,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.967,
+      "text": "或者说是一个比特世界里边的 AGI"
+    },
+    {
+      "end_seconds": 32.257,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.367,
+      "text": "它没有办法到真实世界里边"
+    },
+    {
+      "end_seconds": 34.337,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.527,
+      "text": "具身智能想能达成的"
+    },
+    {
+      "end_seconds": 36.737,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.687,
+      "text": "就是可能性不超过百分之一"
+    },
+    {
+      "end_seconds": 38.277,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.767,
+      "text": "这个我在跟刘嘉教授"
+    },
+    {
+      "end_seconds": 39.857,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.287,
+      "text": "清华大学的刘嘉教授访谈"
+    },
+    {
+      "end_seconds": 43.445,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.035,
+      "text": "和就是被李飞飞收购的\n那个郑昌熙教授"
+    },
+    {
+      "end_seconds": 44.985,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.555,
+      "text": "他是哥伦比亚大学的教授"
+    },
+    {
+      "end_seconds": 47.305,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.995,
+      "text": "的访谈里边\n已经讲得非常清楚了"
+    },
+    {
+      "end_seconds": 48.825,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 47.315,
+      "text": "如果大家未来想感兴趣的话"
+    },
+    {
+      "end_seconds": 50.865,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.835,
+      "text": "我可以再出一期视频\n讲为什么，就是把这个"
+    },
+    {
+      "end_seconds": 51.885,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 50.875,
+      "text": "道理给大家讲清楚"
+    },
+    {
+      "end_seconds": 54.205,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.075,
+      "text": "但总之就是AI它"
+    },
+    {
+      "end_seconds": 55.973,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 55.023,
+      "text": "ChatGPT"
+    },
+    {
+      "end_seconds": 57.173,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 55.983,
+      "text": "然后生成式AI这么厉害了"
+    },
+    {
+      "end_seconds": 58.273,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 57.183,
+      "text": "大语言模型这么厉害了"
+    },
+    {
+      "end_seconds": 61.233,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 58.463,
+      "text": "并不代表就是具身智能\n也会有这么一个时刻"
+    },
+    {
+      "end_seconds": 63.713,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 61.423,
+      "text": "然后具身智能的可能性不到百分之一"
+    },
+    {
+      "end_seconds": 64.773,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 63.823,
+      "text": "那这个大语言模型"
+    },
+    {
+      "end_seconds": 68.773,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 64.783,
+      "text": "其实它就是一个语言世界\n或者说是一个文字世界里边的AGI"
+    },
+    {
+      "end_seconds": 70.833,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 68.783,
+      "text": "这个东西我觉得就还好吧"
+    }
+  ],
+  "video_id": "1lSpk35Q9Ww",
+  "yuzheng_stance_weight": "not-evidence"
+}

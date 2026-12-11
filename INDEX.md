@@ -13,11 +13,11 @@
 | Statsig博客文章中文版 | 19 篇 | [按日期](index/statsig-blog.md) | [corpus/blog-posts/](corpus/blog-posts/) | [立正参考使用许可](LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
 | 当前事实与职业履历 | 课程与个人 | [按事实来源](index/current-facts.md) | [事实索引](catalog/current-facts.json) | 引文沿用各自来源的权利 |
 | 课程站与会员站页面（快照） | 3 页 | [按页面](index/course-pages.md) | [corpus/course-pages/](corpus/course-pages/) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt)；学员评价等别人的话不收 |
-| 社区帖子 | 286 篇 | [按年份](index/community-posts.md) | [corpus/community-posts/](corpus/community-posts/) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+| 社区帖子 | 294 篇 | [按年份](index/community-posts.md) | [corpus/community-posts/](corpus/community-posts/) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 | 社区评论 | 362 条 | [在帖子目录末尾](index/community-posts.md#评论362-条) | [corpus/community-comments/](corpus/community-comments/) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 | 视频字幕：本人主讲 | 213 份 | [主讲目录](index/solo-videos.md) | [corpus/videos/](corpus/videos/) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 | 视频字幕：会员视频 · 本人主讲 | 45 份 | [主讲目录](index/solo-videos.md) | [corpus/videos/](corpus/videos/) | [立正参考使用许可](LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
-| 结构化对谈原文 | 493 份（含既有来源的新版本） | [对谈原文目录](index/dialogues.md) | [corpus/dialogues/](corpus/dialogues/) | 按文件分别标明[立正参考使用许可](LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)或[原作者保留](LICENSES/LicenseRef-Original-Rights-Retained.md)；发言归属以单元记录为准 |
+| 结构化对谈原文 | 505 份（含既有来源的新版本） | [对谈原文目录](index/dialogues.md) | [corpus/dialogues/](corpus/dialogues/) | 按文件分别标明[立正参考使用许可](LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)或[原作者保留](LICENSES/LicenseRef-Original-Rights-Retained.md)；发言归属以单元记录为准 |
 | 视频字幕：会员视频 · 对话 | 170 份 | [视频目录](index/videos.md) | [corpus/videos/](corpus/videos/) | [立正参考使用许可](LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；嘉宾的话归嘉宾 |
 | 视频字幕：公开视频 · 对话 | 9 份 | [视频目录](index/videos.md) | [corpus/videos/](corpus/videos/) | [立正参考使用许可](LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；嘉宾的话归嘉宾 |
 | 对话里立正本人的话 | 132 段 | [塑造价值观的对话](index/values-conversations.md) | [corpus/conversation-excerpts/](corpus/conversation-excerpts/) | 会员视频里的：[立正参考使用许可](LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；公开视频里的：[CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
@@ -32,10 +32,10 @@
 
 | 资料 | 数量 | 目录页 | 机器可读 | 说明 |
 | --- | ---: | --- | --- | --- |
-| 视频目录 | 949 条 | [视频目录](index/videos.md) | [catalog/videos.jsonl](catalog/videos.jsonl) | 60 条只有目录、没有字幕 |
-| 其中：短视频 | 155 条 | [短视频目录](index/short-videos.md) | [catalog/videos.jsonl](catalog/videos.jsonl) | 分别列出文字与待补原因 |
-| Knowledge Bank | 177 篇 | [Knowledge Bank 目录](index/knowledge-bank.md) | [catalog/knowledge-bank.jsonl](catalog/knowledge-bank.jsonl) | 立正的 40 篇有全文，节选另标，其他作者只列标题和链接 |
-| 立正做客其他节目 | 35 期 | [做客记录](catalog/guest-appearances.jsonl) | [catalog/guest-appearances.jsonl](catalog/guest-appearances.jsonl) | 目录与各发布版本分开；已收录原稿的版本另见对谈目录 |
+| 视频目录 | 968 条 | [视频目录](index/videos.md) | [catalog/videos.jsonl](catalog/videos.jsonl) | 67 条只有目录、没有字幕 |
+| 其中：短视频 | 170 条 | [短视频目录](index/short-videos.md) | [catalog/videos.jsonl](catalog/videos.jsonl) | 分别列出文字与待补原因 |
+| Knowledge Bank | 179 篇 | [Knowledge Bank 目录](index/knowledge-bank.md) | [catalog/knowledge-bank.jsonl](catalog/knowledge-bank.jsonl) | 立正的 42 篇有全文，节选另标，其他作者只列标题和链接 |
+| 立正做客其他节目 | 36 期 | [做客记录](catalog/guest-appearances.jsonl) | [catalog/guest-appearances.jsonl](catalog/guest-appearances.jsonl) | 目录与各发布版本分开；已收录原稿的版本另见对谈目录 |
 
 目录数据（`catalog/`、`config/`、`index/` 和本页）按[CC0 1.0](LICENSES/CC0-1.0.txt)开放。
 

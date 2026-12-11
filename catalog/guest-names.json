@@ -2248,6 +2248,16 @@
       ]
     },
     {
+      "name": "Yifan",
+      "key": "yifan",
+      "entity_ids": [
+        "guest:yifan"
+      ],
+      "kinds": [
+        "display"
+      ]
+    },
+    {
       "name": "Yujian",
       "key": "yujian",
       "entity_ids": [
@@ -2394,6 +2404,18 @@
         "host:daniel-zailushang"
       ],
       "kinds": [
+        "appearance-participant"
+      ]
+    },
+    {
+      "name": "乌素",
+      "key": "乌素",
+      "entity_ids": [
+        "guest:wusu",
+        "host:wusu"
+      ],
+      "kinds": [
+        "display",
         "appearance-participant"
       ]
     },

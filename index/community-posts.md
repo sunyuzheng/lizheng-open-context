@@ -2,17 +2,25 @@
 
 # 社区帖子与评论
 
-立正在超线性学院（Superlinear Academy）发布的 286 篇帖子和 362 条评论，按发布时间从新到旧排列。收录的第一方文字采用[CC BY 4.0](../LICENSES/CC-BY-4.0.txt)。节选另有标注，文中第三方引文保留原权利。
+立正在超线性学院（Superlinear Academy）发布的 294 篇帖子和 362 条评论，按发布时间从新到旧排列。收录的第一方文字采用[CC BY 4.0](../LICENSES/CC-BY-4.0.txt)。节选另有标注，文中第三方引文保留原权利。
 
-- **会员空间**：101 篇原帖发在需要会员的空间，作者已授权开放这些帖子的正文；同一页面上其他成员的内容不在这里。
+- **会员空间**：103 篇原帖发在需要会员的空间，作者已授权开放这些帖子的正文；同一页面上其他成员的内容不在这里。
 - **机器可读**：[catalog/community-posts.jsonl](../catalog/community-posts.jsonl) · [catalog/community-comments.jsonl](../catalog/community-comments.jsonl)
 
 ## 帖子
 
-### 2026（181 篇）
+### 2026（189 篇）
 
 | 日期 | 标题 | 空间 | 原帖 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [下十年如何布局？打工，是一个巨大的时代红利](../corpus/community-posts/20261211-next-decade-20261210-39273026.md) | Main Community · 原文节选 · 会员空间 | [原帖](https://www.superlinear.academy/c/main/next-decade-20261210) |
+| 2026-12-11 | [通用具身智能，我给的概率不到1%：AI能取代的，是语言说得清的那部分](../corpus/community-posts/20261211-embodied-ai-under-one-percent-39271709.md) | Knowledge Bank | [原帖](https://www.superlinear.academy/c/ai-resources/embodied-ai-under-one-percent) |
+| 2026-12-09 | [ChatGPT做广告但豆包很克制，是因为字节跳动真的懂广告](../corpus/community-posts/20261209-chatgpt-ads-banner-39200502.md) | Knowledge Bank | [原帖](https://www.superlinear.academy/c/ai-resources/chatgpt-ads-banner) |
+| 2026-12-09 | [记得注册本周大师课：屠龙来讲“营销的物理规律”](../corpus/community-posts/20261209-masterclass-05-tulong-and-04-highlights-39181061.md) | 社区公告 · 原文节选 | [原帖](https://www.superlinear.academy/c/start-here/masterclass-05-tulong-and-04-highlights) |
+| 2026-12-08 | [一期录坏的播客，Claude Code找来一个开源模型修好了](../corpus/community-posts/20261208-podcast-audio-rescue-39147410.md) | Share Your Projects | [原帖](https://www.superlinear.academy/c/share-your-projects/podcast-audio-rescue) |
+| 2026-12-07 | [做客《提钱退休》：舒适和强度不是反义词](../corpus/community-posts/20261207-wusu-lizheng-intensity-39123199.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/wusu-lizheng-intensity) |
+| 2026-12-04 | [18岁的Noah：犯的错和大厂资深工程师一样，只是他试得更快](../corpus/community-posts/20261204-noah-first-sale-38916598.md) | Main Community · 原文节选 · 会员空间 | [原帖](https://www.superlinear.academy/c/main/noah-first-sale) |
+| 2026-12-03 | [2026 年 DS 怎么找工作：一个天天海投，一个让招聘方找上门，一个面试前先把活干一遍](../corpus/community-posts/20261203-ds-job-search-2026-replay-38998275.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/ds-job-search-2026-replay) |
 | 2026-11-30 | [写字楼是下一个工厂：AI拿走的，是人最薄的那层智能](../corpus/community-posts/20261130-office-next-factory-38913632.md) | Knowledge Bank | [原帖](https://www.superlinear.academy/c/ai-resources/office-next-factory) |
 | 2026-11-26 | [不要在沙漠里摆摊：看懂流量的「形状」](../corpus/community-posts/20261126-traffic-shape-location-vs-attention-38783499.md) | 论坛 · 原文节选 | [原帖](https://www.superlinear.academy/c/posts/traffic-shape-location-vs-attention) |
 | 2026-11-25 | [死磕自媒体｜AI让生产越来越便宜，分发越来越值钱](../corpus/community-posts/20261125-zimeiti-live-replay-lizheng-jiabin-38756976.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/zimeiti-live-replay-lizheng-jiabin) |

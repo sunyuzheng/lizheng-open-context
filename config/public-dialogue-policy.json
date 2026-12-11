@@ -160796,6 +160796,453 @@
         "video_id": "aOBw_FK5B6U"
       },
       "video_id": "aOBw_FK5B6U"
+    },
+    {
+      "anonymous_evidence": {
+        "availability": "public",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "is_live": false,
+        "is_upcoming": false,
+        "receipt_sha256": "60a79c3c5f03cb455b39fb49ae2ba9019c3545128bd10a68b5fd112c144b72fc",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "fCmNXNBwNnw"
+      },
+      "caption_evidence": {
+        "caption_sha256": "048af1271a82ef564c458aa582c9f8810cf6ea5a7577ed8abeeb4ad02f2ac813",
+        "info_sha256": "60a79c3c5f03cb455b39fb49ae2ba9019c3545128bd10a68b5fd112c144b72fc",
+        "method": "local-caption-copy",
+        "origin": "local-archive",
+        "video_id": "fCmNXNBwNnw"
+      },
+      "corpus_path": "corpus/dialogues/youtube-fCmNXNBwNnw.json",
+      "cue_count": 19,
+      "parent_binding": {
+        "parent_url": "https://www.youtube.com/watch?v=LZlbXApG60E",
+        "receipt_sha256": "a299860177dca73f99999968cd48a7d010d17a872df3511e9370b2053c3b7264",
+        "verified_at": "2026-12-11T18:25:51+00:00",
+        "video_id": "fCmNXNBwNnw"
+      },
+      "programme_type": "short",
+      "sha256": "63fca2ed5279a7930406e754f3dbeba3cec649324296d278e174bb7bf4a7ddb1",
+      "shorts_evidence": {
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "present": true,
+        "receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "fCmNXNBwNnw"
+      },
+      "source_binding": {
+        "association_basis": "The production upload log binds this exact cut to its public video ID. Its Chinese machine transcript shares the cut number and filename stem; local media duration matches the published duration within one second. Caption text and topic were compared to the published clip metadata. No audio or transcription accuracy review.",
+        "caption_sha256": "048af1271a82ef564c458aa582c9f8810cf6ea5a7577ed8abeeb4ad02f2ac813",
+        "public_metadata_sha256": "60a79c3c5f03cb455b39fb49ae2ba9019c3545128bd10a68b5fd112c144b72fc",
+        "receipt_sha256": "5968e674558a1ef4d4c188867e161be2134d3c0c64f51536ed33dfc1e3a2df97",
+        "reviewed_at": "2026-12-11T18:25:51+00:00",
+        "source_kind": "production-machine-srt",
+        "video_id": "fCmNXNBwNnw"
+      },
+      "video_id": "fCmNXNBwNnw"
+    },
+    {
+      "anonymous_evidence": {
+        "availability": "public",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "is_live": false,
+        "is_upcoming": false,
+        "receipt_sha256": "f6e894fd77b35d6f6f2da3268e7390457b3479ab7b7d2646cdec2aca502c23f9",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "q9k0io7tnvQ"
+      },
+      "caption_evidence": {
+        "caption_sha256": "6b337782f8317d8977aa1c307b7a84a17efabc2e0cd5fd7ee3f4d1eaddbd1cfe",
+        "info_sha256": "f6e894fd77b35d6f6f2da3268e7390457b3479ab7b7d2646cdec2aca502c23f9",
+        "method": "local-caption-copy",
+        "origin": "local-archive",
+        "video_id": "q9k0io7tnvQ"
+      },
+      "corpus_path": "corpus/dialogues/youtube-q9k0io7tnvQ.json",
+      "cue_count": 13,
+      "parent_binding": {
+        "parent_url": "https://www.youtube.com/watch?v=LZlbXApG60E",
+        "receipt_sha256": "b80fe9bcc8fd98e0a452433e61df0be914d028a3b05bc3bc2d971850c6dde245",
+        "verified_at": "2026-12-11T18:25:51+00:00",
+        "video_id": "q9k0io7tnvQ"
+      },
+      "programme_type": "short",
+      "sha256": "e90068808e6f64547698589b9b59dc36ebbbefa5a1fce3c793f1d5529b0933b1",
+      "shorts_evidence": {
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "present": true,
+        "receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "q9k0io7tnvQ"
+      },
+      "source_binding": {
+        "association_basis": "The production upload log binds this exact cut to its public video ID. Its Chinese machine transcript shares the cut number and filename stem; local media duration matches the published duration within one second. Caption text and topic were compared to the published clip metadata. No audio or transcription accuracy review.",
+        "caption_sha256": "6b337782f8317d8977aa1c307b7a84a17efabc2e0cd5fd7ee3f4d1eaddbd1cfe",
+        "public_metadata_sha256": "f6e894fd77b35d6f6f2da3268e7390457b3479ab7b7d2646cdec2aca502c23f9",
+        "receipt_sha256": "f892a4d529138be624b5d72c1acd76ee3975aea6f289bfc727258d271c0d8d7d",
+        "reviewed_at": "2026-12-11T18:25:51+00:00",
+        "source_kind": "production-machine-srt",
+        "video_id": "q9k0io7tnvQ"
+      },
+      "video_id": "q9k0io7tnvQ"
+    },
+    {
+      "anonymous_evidence": {
+        "availability": "public",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "is_live": false,
+        "is_upcoming": false,
+        "receipt_sha256": "870ce3d55cfc2eee9eeef4591aa1bae326e6fcd1a2ef0593900907825735d208",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "Aap9V8L7QBg"
+      },
+      "caption_evidence": {
+        "caption_sha256": "b03ed00e79c481b63fe036f21481ab90184570822415b246bb8c68a7d2153ac9",
+        "info_sha256": "870ce3d55cfc2eee9eeef4591aa1bae326e6fcd1a2ef0593900907825735d208",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "video_id": "Aap9V8L7QBg"
+      },
+      "corpus_path": "corpus/dialogues/youtube-Aap9V8L7QBg.json",
+      "cue_count": 72,
+      "programme_type": "short",
+      "sha256": "592555b6d41dc46333d34b62366e5cf91eea6f884b07b6f359d42364d8e6c7db",
+      "shorts_evidence": {
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "present": true,
+        "receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "Aap9V8L7QBg"
+      },
+      "video_id": "Aap9V8L7QBg"
+    },
+    {
+      "anonymous_evidence": {
+        "availability": "public",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "is_live": false,
+        "is_upcoming": false,
+        "receipt_sha256": "3d750cfe357950ea6b7c6e99441d6125dbd4ae7dc6a6951014916f94a2b9b248",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "C-oO8_-U_nw"
+      },
+      "caption_evidence": {
+        "caption_sha256": "a864a17c686fc4dd77cf7d113ae79d097153f25e8763c030908c8d85e0c732fe",
+        "info_sha256": "3d750cfe357950ea6b7c6e99441d6125dbd4ae7dc6a6951014916f94a2b9b248",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "video_id": "C-oO8_-U_nw"
+      },
+      "corpus_path": "corpus/dialogues/youtube-C-oO8_-U_nw.json",
+      "cue_count": 22,
+      "programme_type": "short",
+      "sha256": "0aa39bd220579e5336336024fa491dec6a95b2290e61016ee9f077a42f6d0c9e",
+      "shorts_evidence": {
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "present": true,
+        "receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "C-oO8_-U_nw"
+      },
+      "video_id": "C-oO8_-U_nw"
+    },
+    {
+      "anonymous_evidence": {
+        "availability": "public",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "is_live": false,
+        "is_upcoming": false,
+        "receipt_sha256": "7e52b707c4783be75682f17dce1bfaa85840af16fd4c96587aabb0d9a5760fa1",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "nDrjK5kkaWk"
+      },
+      "caption_evidence": {
+        "caption_sha256": "4597fe9e39fb9a33ad8f044db14ada92db17d165951d4b33c995dd0503b362fa",
+        "info_sha256": "7e52b707c4783be75682f17dce1bfaa85840af16fd4c96587aabb0d9a5760fa1",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "video_id": "nDrjK5kkaWk"
+      },
+      "corpus_path": "corpus/dialogues/youtube-nDrjK5kkaWk.json",
+      "cue_count": 17,
+      "programme_type": "short",
+      "sha256": "28913df9912c1cc2dc477aacbf267dfa9a661eb1db1d750f0e6bee2408886461",
+      "shorts_evidence": {
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "present": true,
+        "receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "nDrjK5kkaWk"
+      },
+      "video_id": "nDrjK5kkaWk"
+    },
+    {
+      "anonymous_evidence": {
+        "availability": "public",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "is_live": false,
+        "is_upcoming": false,
+        "receipt_sha256": "f699f147111aa9009edab7f4cf8ceb34ac3bd9d07a35913314820539504d124e",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "9DFEEljuDiE"
+      },
+      "caption_evidence": {
+        "caption_sha256": "969e4af65aa3f60b9888aad8a3a7ee05a231f481aa4ce94bea6f1b727d5b9ca3",
+        "info_sha256": "f699f147111aa9009edab7f4cf8ceb34ac3bd9d07a35913314820539504d124e",
+        "method": "local-caption-copy",
+        "origin": "local-archive",
+        "video_id": "9DFEEljuDiE"
+      },
+      "corpus_path": "corpus/dialogues/youtube-9DFEEljuDiE.json",
+      "cue_count": 18,
+      "parent_binding": {
+        "parent_url": "https://www.youtube.com/watch?v=LZlbXApG60E",
+        "receipt_sha256": "7dba0365ad27cd2046c6b4f4f986bca999348f5b4e1e739c58c6e0353631e4dc",
+        "verified_at": "2026-12-11T18:25:51+00:00",
+        "video_id": "9DFEEljuDiE"
+      },
+      "programme_type": "short",
+      "sha256": "fa0f0a2ad1f327c7624d554a0ce1ac59debfb142bff049481009e3fa556da9ad",
+      "shorts_evidence": {
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "present": true,
+        "receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "9DFEEljuDiE"
+      },
+      "source_binding": {
+        "association_basis": "The production upload log binds this exact cut to its public video ID. Its Chinese machine transcript shares the cut number and filename stem; local media duration matches the published duration within one second. Caption text and topic were compared to the published clip metadata. No audio or transcription accuracy review.",
+        "caption_sha256": "969e4af65aa3f60b9888aad8a3a7ee05a231f481aa4ce94bea6f1b727d5b9ca3",
+        "public_metadata_sha256": "f699f147111aa9009edab7f4cf8ceb34ac3bd9d07a35913314820539504d124e",
+        "receipt_sha256": "77a7793dd2cea8bb5281f26b1f4848fb812ca2dcd5576a973192847c1ead1e6a",
+        "reviewed_at": "2026-12-11T18:25:51+00:00",
+        "source_kind": "production-machine-srt",
+        "video_id": "9DFEEljuDiE"
+      },
+      "video_id": "9DFEEljuDiE"
+    },
+    {
+      "anonymous_evidence": {
+        "availability": "public",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "is_live": false,
+        "is_upcoming": false,
+        "receipt_sha256": "edfa2cd17800f7cb2fb16fd0798187539bf72dd59b65a0f5821874570750d601",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "1lSpk35Q9Ww"
+      },
+      "caption_evidence": {
+        "caption_sha256": "627869f042d262bc270454a516960ff8ff041ff50f75aaeefe7904f7b9958b46",
+        "info_sha256": "edfa2cd17800f7cb2fb16fd0798187539bf72dd59b65a0f5821874570750d601",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "video_id": "1lSpk35Q9Ww"
+      },
+      "corpus_path": "corpus/dialogues/youtube-1lSpk35Q9Ww.json",
+      "cue_count": 36,
+      "programme_type": "short",
+      "sha256": "d7d19396be95b15d0f83046affc7d94fa918e360218c33b4cd2eb481883b592a",
+      "shorts_evidence": {
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "present": true,
+        "receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "1lSpk35Q9Ww"
+      },
+      "video_id": "1lSpk35Q9Ww"
+    },
+    {
+      "anonymous_evidence": {
+        "availability": "public",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "is_live": false,
+        "is_upcoming": false,
+        "receipt_sha256": "3681bdc979c5b418aea4d7a7f59936fa6ac8dc3bbe4452c12e2823790fa87f0f",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "6T8tfKAuma8"
+      },
+      "caption_evidence": {
+        "caption_sha256": "d26c8dc839f4c434db14635e0a42eb7336cedca6b61b76c96ba84dc66e2456b7",
+        "info_sha256": "3681bdc979c5b418aea4d7a7f59936fa6ac8dc3bbe4452c12e2823790fa87f0f",
+        "method": "local-caption-copy",
+        "origin": "local-archive",
+        "video_id": "6T8tfKAuma8"
+      },
+      "corpus_path": "corpus/dialogues/youtube-6T8tfKAuma8.json",
+      "cue_count": 4,
+      "parent_binding": {
+        "parent_url": "https://www.youtube.com/watch?v=LZlbXApG60E",
+        "receipt_sha256": "92a931bf69db8798d6699f0edaa12145d9221639027b282ef882383df4aa0542",
+        "verified_at": "2026-12-11T18:25:51+00:00",
+        "video_id": "6T8tfKAuma8"
+      },
+      "programme_type": "short",
+      "sha256": "183a21bce42e51651a4352dfa0c1b1fd1565fdbea07a9c469199f7bd951f46b9",
+      "shorts_evidence": {
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "present": true,
+        "receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "6T8tfKAuma8"
+      },
+      "source_binding": {
+        "association_basis": "The production upload log binds this exact cut to its public video ID. Its Chinese machine transcript shares the cut number and filename stem; local media duration matches the published duration within one second. Caption text and topic were compared to the published clip metadata. No audio or transcription accuracy review.",
+        "caption_sha256": "d26c8dc839f4c434db14635e0a42eb7336cedca6b61b76c96ba84dc66e2456b7",
+        "public_metadata_sha256": "3681bdc979c5b418aea4d7a7f59936fa6ac8dc3bbe4452c12e2823790fa87f0f",
+        "receipt_sha256": "2956a2cc335cec333c1ea6da685c85b6103a701f8df12b6a6bc5175d0296457f",
+        "reviewed_at": "2026-12-11T18:25:51+00:00",
+        "source_kind": "production-machine-srt",
+        "video_id": "6T8tfKAuma8"
+      },
+      "video_id": "6T8tfKAuma8"
+    },
+    {
+      "anonymous_evidence": {
+        "availability": "public",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "is_live": false,
+        "is_upcoming": false,
+        "receipt_sha256": "efb00e96cfe26ecc6755349e218bf136fee6ec9ea9279d2312ecd78ed3a51fe1",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "UUXqrpId680"
+      },
+      "caption_evidence": {
+        "caption_sha256": "b3c5be47bbb81ce9814fae42f6d85f6a20b812885c53f0fe700f42ddaa2cf357",
+        "info_sha256": "efb00e96cfe26ecc6755349e218bf136fee6ec9ea9279d2312ecd78ed3a51fe1",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "video_id": "UUXqrpId680"
+      },
+      "corpus_path": "corpus/dialogues/youtube-UUXqrpId680.json",
+      "cue_count": 10,
+      "programme_type": "short",
+      "sha256": "338c0f4ceb02aab13a73fe3bef4299664b9e1a2cfc27ec896688fb458b3af3c1",
+      "shorts_evidence": {
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "present": true,
+        "receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "UUXqrpId680"
+      },
+      "video_id": "UUXqrpId680"
+    },
+    {
+      "anonymous_evidence": {
+        "availability": "public",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "is_live": false,
+        "is_upcoming": false,
+        "receipt_sha256": "bfdaf07c79d6ed370b6556a37498e33c294e6ecfe17ef84d289033cb24a56cb4",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "iWWtmsKmGgM"
+      },
+      "caption_evidence": {
+        "caption_sha256": "4344bc141d8b5ae3c74a469f4b22c8d732949fbaa8f228d9e76f1e56042b3be4",
+        "info_sha256": "bfdaf07c79d6ed370b6556a37498e33c294e6ecfe17ef84d289033cb24a56cb4",
+        "method": "local-caption-copy",
+        "origin": "local-archive",
+        "video_id": "iWWtmsKmGgM"
+      },
+      "corpus_path": "corpus/dialogues/youtube-iWWtmsKmGgM.json",
+      "cue_count": 14,
+      "parent_binding": {
+        "parent_url": "https://www.youtube.com/watch?v=LZlbXApG60E",
+        "receipt_sha256": "7fe311132c3a44c8ea81e62e166764953a7037b5f0b4d859b47ceba31fc37dfe",
+        "verified_at": "2026-12-11T18:25:51+00:00",
+        "video_id": "iWWtmsKmGgM"
+      },
+      "programme_type": "short",
+      "sha256": "dab56219fe725c8bbf0c379db53e89e3263cacd8c218747bebf2fad769a9e464",
+      "shorts_evidence": {
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "present": true,
+        "receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "iWWtmsKmGgM"
+      },
+      "source_binding": {
+        "association_basis": "The production upload log binds this exact cut to its public video ID. Its Chinese machine transcript shares the cut number and filename stem; local media duration matches the published duration within one second. Caption text and topic were compared to the published clip metadata. No audio or transcription accuracy review.",
+        "caption_sha256": "4344bc141d8b5ae3c74a469f4b22c8d732949fbaa8f228d9e76f1e56042b3be4",
+        "public_metadata_sha256": "bfdaf07c79d6ed370b6556a37498e33c294e6ecfe17ef84d289033cb24a56cb4",
+        "receipt_sha256": "c7f3e86b83b772187bdef4cbf6de4af6c1ac5011a534cd455459c80ce934bcf6",
+        "reviewed_at": "2026-12-11T18:25:51+00:00",
+        "source_kind": "production-machine-srt",
+        "video_id": "iWWtmsKmGgM"
+      },
+      "video_id": "iWWtmsKmGgM"
+    },
+    {
+      "anonymous_evidence": {
+        "availability": "public",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "is_live": false,
+        "is_upcoming": false,
+        "receipt_sha256": "3566daa4d323406077b6ad513be6802d877b70e559d297e702d1e26cbf351e7e",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "HhB0CXCcsxw"
+      },
+      "caption_evidence": {
+        "caption_sha256": "1cc4d90b371dd15e0de1a66ebe230c5d20760298d83b3a58ad9642294bb057c0",
+        "info_sha256": "3566daa4d323406077b6ad513be6802d877b70e559d297e702d1e26cbf351e7e",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "video_id": "HhB0CXCcsxw"
+      },
+      "corpus_path": "corpus/dialogues/youtube-HhB0CXCcsxw.json",
+      "cue_count": 72,
+      "programme_type": "short",
+      "sha256": "5d61283f70c5b7096091961fd9f6e82202cfd31e0ed05d2cfc404b1a84dbf721",
+      "shorts_evidence": {
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "present": true,
+        "receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "HhB0CXCcsxw"
+      },
+      "video_id": "HhB0CXCcsxw"
+    },
+    {
+      "anonymous_evidence": {
+        "availability": "public",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "is_live": false,
+        "is_upcoming": false,
+        "receipt_sha256": "31ca036b6b485c770c2f57f4cdd6ed05b3d48a636ca5e97f3a560b15a4ada414",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "jBBQPBtvhBQ"
+      },
+      "caption_evidence": {
+        "caption_sha256": "8d8446b3bc19b8ba1447e4caa2be05f5dd2c1d700816ea0674bd18dda5a22dae",
+        "info_sha256": "31ca036b6b485c770c2f57f4cdd6ed05b3d48a636ca5e97f3a560b15a4ada414",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "video_id": "jBBQPBtvhBQ"
+      },
+      "corpus_path": "corpus/dialogues/youtube-jBBQPBtvhBQ.json",
+      "cue_count": 29,
+      "programme_type": "short",
+      "sha256": "339e9525f4be7acceb548a0d01eb1692a0581a11356ae9ec29f0a775b8439bf1",
+      "shorts_evidence": {
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "present": true,
+        "receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-11T18:22:25.250503+00:00",
+        "video_id": "jBBQPBtvhBQ"
+      },
+      "video_id": "jBBQPBtvhBQ"
     }
   ],
   "removal": "https://lizheng.ai/contact",

@@ -1,0 +1,176 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "local-caption-copy",
+  "id": "youtube-iWWtmsKmGgM",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-11T18:22:25.250503+00:00",
+  "published_at": "2026-12-05",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "ai_text_processing_verified": false,
+    "caption_origin": "local-archive",
+    "caption_sha256": "4344bc141d8b5ae3c74a469f4b22c8d732949fbaa8f228d9e76f1e56042b3be4",
+    "caption_units_sha256": "88bb3c7006acbe395d4afb4f46cf22d34118671d6584900934bfa638f038cad7",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "local_source_kind": "production-machine-srt",
+    "method": "local-caption-copy",
+    "new_text_rewrite": false,
+    "original_source_sha256": "4344bc141d8b5ae3c74a469f4b22c8d732949fbaa8f228d9e76f1e56042b3be4",
+    "shorts_receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+    "source_association_reviewed": true,
+    "source_binding_receipt_sha256": "c7f3e86b83b772187bdef4cbf6de4af6c1ac5011a534cd455459c80ce934bcf6",
+    "unresolved_count": 14
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Unmodified local archive caption copy associated with this public Shorts video by an exact review receipt. Not a platform caption or upload claim; no new text rewrite or full audio review. Speakers remain unresolved unless separately attributed.",
+  "source_duration_seconds": 89,
+  "source_family": "https://www.youtube.com/watch?v=LZlbXApG60E",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=iWWtmsKmGgM",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "400多个AI任务，一个人怎么管得过来？｜Orca CEO津晶",
+  "transcript_quality": "source-unverified",
+  "transcript_source_kind": "local-caption-copy",
+  "units": [
+    {
+      "end_seconds": 4.08,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.0,
+      "text": "你到底每天要管多少事儿,你真的能看得过来这些东西吗?"
+    },
+    {
+      "end_seconds": 7.28,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.08,
+      "text": "400多个,我怎么管得过来,我怎么想得过来,然后我怎么跟进的过来?"
+    },
+    {
+      "end_seconds": 11.28,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.28,
+      "text": "OK,这是好问题,我就想说到第三点,还是要自动化。"
+    },
+    {
+      "end_seconds": 16.88,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.28,
+      "text": "其实比如说像我400多个,可能200多个,它已经是自动化在跑,就是跑成什么SOP。"
+    },
+    {
+      "end_seconds": 22.2,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.88,
+      "text": "就像大家以前用open cloud一样的,它有一个像manager thread一样,它每天会定时跑。"
+    },
+    {
+      "end_seconds": 27.32,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.2,
+      "text": "为什么Orca能够日更呢?整个release还是一个挺复杂的一个过程,"
+    },
+    {
+      "end_seconds": 35.52,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.32,
+      "text": "然后你得找一个很好的branch to cut,然后你还要搜集,比如说我们的AI它会搜集我们那个什么Linear,"
+    },
+    {
+      "end_seconds": 41.64,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.52,
+      "text": "还有那个Slack里面有没有大家report,内测版本有没有bug,它会搜集所有信息,它会做出决定。"
+    },
+    {
+      "end_seconds": 46.4,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.64,
+      "text": "然后呢,它如果需要问我问题,它还会自己给我发那个Slack信息。"
+    },
+    {
+      "end_seconds": 51.64,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.4,
+      "text": "但是它就是一个很流程化的一个东西,每天都有一个release的这个agent,"
+    },
+    {
+      "end_seconds": 58.88,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.64,
+      "text": "每一个小时它跑一次看一下就是这个release,release到什么地方了,它会自动把这样一个流程给跑完。"
+    },
+    {
+      "end_seconds": 67.0,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 58.88,
+      "text": "所以包括我们discord,就是我们4个人不仅是做所有的工程,我们还有一个非常大的discord的community和我们微信也有community。"
+    },
+    {
+      "end_seconds": 78.24,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 67.0,
+      "text": "然后我们X上面也是好多万的follower,所以这些的所有的管理其实都是自动化的,它每天会triage你该怎么回这些user,然后有哪些信息我们今天收集到。"
+    },
+    {
+      "end_seconds": 87.56,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 78.24,
+      "text": "所以Orca自带这个automation feature,它可以连接你的remote host,所以像这些automation都是跑在我们team的一个share的一个remote host里面。"
+    }
+  ],
+  "video_id": "iWWtmsKmGgM",
+  "yuzheng_stance_weight": "not-evidence"
+}

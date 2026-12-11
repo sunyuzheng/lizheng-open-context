@@ -1,0 +1,243 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-C-oO8_-U_nw",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-11T18:22:25.250503+00:00",
+  "published_at": "2026-12-09",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "a864a17c686fc4dd77cf7d113ae79d097153f25e8763c030908c8d85e0c732fe",
+    "caption_units_sha256": "08b970706732019c45f2e259ce1e224991e3f17a76c8b3a9f14ed7798193f3b7",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "a864a17c686fc4dd77cf7d113ae79d097153f25e8763c030908c8d85e0c732fe",
+    "shorts_receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+    "unresolved_count": 22
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 43,
+  "source_family": "https://www.youtube.com/watch?v=C-oO8_-U_nw",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=C-oO8_-U_nw",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "带两个娃的一上午，我用手机把这些活干完了",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 2.12,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.1,
+      "text": "有 Codex 和 Claude Code"
+    },
+    {
+      "end_seconds": 3.65,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.26,
+      "text": "真的是奶爸的福利"
+    },
+    {
+      "end_seconds": 6.55,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.1,
+      "text": "今天早上我都干了什么事情呢"
+    },
+    {
+      "end_seconds": 7.58,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.7,
+      "text": "起床"
+    },
+    {
+      "end_seconds": 10.96,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.66,
+      "text": "陪我的大娃去玩"
+    },
+    {
+      "end_seconds": 13.92,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.26,
+      "text": "玩完以后回来做饭"
+    },
+    {
+      "end_seconds": 15.133,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.14,
+      "text": "做完饭以后"
+    },
+    {
+      "end_seconds": 16.733,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.133,
+      "text": "在这里喂二娃奶"
+    },
+    {
+      "end_seconds": 18.863,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.053,
+      "text": "大娃回头要睡觉"
+    },
+    {
+      "end_seconds": 20.363,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.189,
+      "text": "但是在这个过程中"
+    },
+    {
+      "end_seconds": 23.653,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.549,
+      "text": "我还是把有超那门大师课"
+    },
+    {
+      "end_seconds": 25.833,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.667,
+      "text": "做了一个回放"
+    },
+    {
+      "end_seconds": 27.493,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.833,
+      "text": "然后高光回放做了"
+    },
+    {
+      "end_seconds": 29.513,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.669,
+      "text": "下一场大师课的预告也做了"
+    },
+    {
+      "end_seconds": 31.253,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 29.749,
+      "text": "还把我们课程的主页"
+    },
+    {
+      "end_seconds": 32.873,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.349,
+      "text": "给清理了一下"
+    },
+    {
+      "end_seconds": 34.733,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.189,
+      "text": "让它变得更有逻辑一些"
+    },
+    {
+      "end_seconds": 35.933,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.733,
+      "text": "当然这些就是我跟"
+    },
+    {
+      "end_seconds": 37.853,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.969,
+      "text": "Claude 和 Codex 聊天的过程中"
+    },
+    {
+      "end_seconds": 39.063,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.933,
+      "text": "几乎没开电脑"
+    },
+    {
+      "end_seconds": 41.393,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.249,
+      "text": "用手机聊天就把这些全部做好了"
+    },
+    {
+      "end_seconds": 42.633,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.4,
+      "text": "我觉得还是挺不错的"
+    }
+  ],
+  "video_id": "C-oO8_-U_nw",
+  "yuzheng_stance_weight": "not-evidence"
+}

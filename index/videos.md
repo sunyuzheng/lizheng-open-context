@@ -2,7 +2,7 @@
 
 # 视频目录
 
-立正 YouTube 频道「课代表立正」的 949 条视频，按发布时间从新到旧排列。其中 889 条有字幕全文或对谈原稿：
+立正 YouTube 频道「课代表立正」的 968 条视频，按发布时间从新到旧排列。其中 901 条有字幕全文或对谈原稿：
 
 | 类型 | 数量 | 字幕的许可 |
 | --- | ---: | --- |
@@ -10,17 +10,36 @@
 | 会员 · 本人主讲 | 45 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
 | 会员 · 对话 | 170 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；嘉宾的话归嘉宾本人 |
 | 公开 · 对话 | 9 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；嘉宾的话归嘉宾本人 |
-| 对谈原稿 | 452 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；逐句保留时间码，说话人待核，嘉宾的话归嘉宾本人 |
-| 只有目录 | 60 | 没有字幕全文；标题、日期和链接按[CC0 1.0](../LICENSES/CC0-1.0.txt)开放 |
+| 对谈原稿 | 464 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；逐句保留时间码，说话人待核，嘉宾的话归嘉宾本人 |
+| 只有目录 | 67 | 没有字幕全文；标题、日期和链接按[CC0 1.0](../LICENSES/CC0-1.0.txt)开放 |
 
 会员视频需要频道会员才能观看，字幕文字已获授权开放。「会员 · 本人主讲」经人工核对只有立正一人讲述；「会员 · 对话」和「公开 · 对话」里嘉宾、主持人和提问者的话归他们本人。「公开 · 对话」是立正 2026-10-04 指定收录的、塑造他价值观的几场公开对话，这些对话里他本人的话另见[塑造价值观的对话](../index/values-conversations.md)。「对谈原稿」是结构化的公开对谈逐字稿，见[对谈原文目录](../index/dialogues.md)。「只有目录」是还没有收录文字的视频。
 
 机器可读：[catalog/videos.jsonl](../catalog/videos.jsonl)
 
-## 2026（256 条）
+## 2026（275 条）
 
 | 日期 | 视频 | 字幕 | 类型 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [AI时代如何上岸？：一个天天海投，一个让招聘方找上门，一个面试前先把活干一遍](https://www.youtube.com/watch?v=xzZOJWUoB0o) | — | 只有目录 · 会员视频 |
+| 2026-12-11 | [任务开到几百个，怎么找回三天前做的那个？｜Orca CEO津晶](https://www.youtube.com/watch?v=fCmNXNBwNnw) | [原稿](../corpus/dialogues/youtube-fCmNXNBwNnw.json) | 对谈原稿 |
+| 2026-12-11 | [先写一篇你自己觉得值100美元的文章，再谈AI自动化](https://www.youtube.com/watch?v=5sSiWhpB1So) | — | 只有目录 |
+| 2026-12-11 | [随便聊天](https://www.youtube.com/watch?v=J3bmYwtnTDI) | — | 只有目录 |
+| 2026-12-10 | [什么人需要同时管400个AI任务？｜Orca CEO津晶](https://www.youtube.com/watch?v=q9k0io7tnvQ) | [原稿](../corpus/dialogues/youtube-q9k0io7tnvQ.json) | 对谈原稿 |
+| 2026-12-09 | [别忘了这周五：屠龙来讲“营销的物理规律”｜超线性学院大师课](https://www.youtube.com/watch?v=Aap9V8L7QBg) | [原稿](../corpus/dialogues/youtube-Aap9V8L7QBg.json) | 对谈原稿 |
+| 2026-12-09 | [带两个娃的一上午，我用手机把这些活干完了](https://www.youtube.com/watch?v=C-oO8_-U_nw) | [原稿](../corpus/dialogues/youtube-C-oO8_-U_nw.json) | 对谈原稿 |
+| 2026-12-09 | [软件更新了，正在跑的任务不会断：Orca怎么做到的？](https://www.youtube.com/watch?v=AM0TkLDmrJI) | — | 只有目录 |
+| 2026-12-08 | [Claude Code额度用完，一键交给Codex接着干｜Orca CEO津晶](https://www.youtube.com/watch?v=Wh_h044u6Lc) | — | 只有目录 |
+| 2026-12-08 | [不会向上管理，就像进考场不会填答题卡](https://www.youtube.com/watch?v=nDrjK5kkaWk) | [原稿](../corpus/dialogues/youtube-nDrjK5kkaWk.json) | 对谈原稿 |
+| 2026-12-08 | [看到AI新机会的前提，是自己内核稳定](https://www.youtube.com/watch?v=_tQScjpXI1s) | — | 只有目录 |
+| 2026-12-07 | [一个人同时管400个AI任务，要花多少钱？｜Orca CEO津晶](https://www.youtube.com/watch?v=9DFEEljuDiE) | [原稿](../corpus/dialogues/youtube-9DFEEljuDiE.json) | 对谈原稿 |
+| 2026-12-07 | [对话乌素：是不是赚钱一定要上强度？](https://www.youtube.com/watch?v=8PNz1BPTiZU) | — | 只有目录 |
+| 2026-12-07 | [语言世界的AGI，和现实世界的智能是两回事](https://www.youtube.com/watch?v=1lSpk35Q9Ww) | [原稿](../corpus/dialogues/youtube-1lSpk35Q9Ww.json) | 对谈原稿 |
+| 2026-12-06 | [接商单的UP主，做的是To B生意](https://www.youtube.com/watch?v=UUXqrpId680) | [原稿](../corpus/dialogues/youtube-UUXqrpId680.json) | 对谈原稿 |
+| 2026-12-06 | [让Claude Code指挥Codex，人只看第一步和最后一步｜Orca CEO津晶](https://www.youtube.com/watch?v=6T8tfKAuma8) | [原稿](../corpus/dialogues/youtube-6T8tfKAuma8.json) | 对谈原稿 |
+| 2026-12-05 | [400多个AI任务，一个人怎么管得过来？｜Orca CEO津晶](https://www.youtube.com/watch?v=iWWtmsKmGgM) | [原稿](../corpus/dialogues/youtube-iWWtmsKmGgM.json) | 对谈原稿 |
+| 2026-12-05 | [AI为什么不能替你赚钱？关键在“水下知识”](https://www.youtube.com/watch?v=HhB0CXCcsxw) | [原稿](../corpus/dialogues/youtube-HhB0CXCcsxw.json) | 对谈原稿 |
+| 2026-12-04 | [上班已经忙不过来，先别急着做个人品牌](https://www.youtube.com/watch?v=jBBQPBtvhBQ) | [原稿](../corpus/dialogues/youtube-jBBQPBtvhBQ.json) | 对谈原稿 |
 | 2026-12-03 | [我把900万字交给AI，它开始质疑提问本身](https://www.youtube.com/watch?v=aOBw_FK5B6U) | [原稿](../corpus/dialogues/youtube-aOBw_FK5B6U.json) | 对谈原稿 |
 | 2026-12-02 | [OpenRouter 上，Google 反超了 Anthropic。换模型真有这么容易？](https://www.youtube.com/watch?v=LTNpXVz3UVo) | [原稿](../corpus/dialogues/youtube-LTNpXVz3UVo.json) | 对谈原稿 |
 | 2026-12-02 | [如何获得和保持财富自由?](https://www.youtube.com/watch?v=N2_JRTa8bsA) | [全文](../corpus/videos/20261202-N2_JRTa8bsA.md) | 本人主讲 |

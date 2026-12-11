@@ -1,11 +1,18 @@
 # 立正 · Open Context
 
-当前课纲、权益和个人履历的来源与更新办法见[当前事实](docs/current-facts.md)。
+在几年前的一场访谈里，立正问了什么，嘉宾又是怎么答的？这个仓库把课代表立正（孙煜征）自 2020 年以来发表的文章、课程文字稿和音视频资料放在一起。你可以顺着一句话找到原视频的那一分钟，也可以把资料拿回去，做自己的搜索或问答工具。
 
+**[直接用问问立正提问](https://ask.lizheng.ai/) · [按目录读原文](INDEX.md) · [用这份资料开发 Agent](docs/build-your-own-agent.md)**
 
-立正的公开资料库：以已发表的原文和媒体为依据，保存原文、精校文本，以及人物、节目和来源关系。给人和AI提供可检索、可引用、可继续开发的数据。个人网站与问问立正消费同一份版本。
+## 从一个问题找回出处
 
-**[资料目录](INDEX.md)** · **[架构](docs/conversation-architecture.md)** · **[版权与许可](LICENSE.md)** · **[更新记录](CHANGELOG.md)**
+| 想知道什么 | 从哪里开始 |
+|---|---|
+| 一期录坏的播客，立正怎么用 Claude Code 修回来的？ | 读[修音复盘](corpus/community-posts/20261208-podcast-audio-rescue-39147410.md)，里面有录音接错的原因、试过的方法和试听结果。 |
+| 访谈里的一句话是谁说的？ | 从[对谈原文目录](index/dialogues.md)打开节目，按时间码找前后几句。节目简介用来找节目，判断是谁的观点要看对应的发言和说话人标记。 |
+| AI Builders 建议学多久？以前买的课程现在还能学什么？ | 查[现行课程事实](docs/current-facts.md)。每条事实标出适用对象和官网段落，约 40 小时指 AI Builders 核心课读教材加动手的总投入。要了解以前的版本，可以回看当时的公告。 |
+
+资料既包括单口、对谈和 Shorts，也包括已获准收录的会员文字稿。原视频可能仍需会员才能观看。各类资料的数量、全文覆盖和使用许可随版本列在[资料目录](INDEX.md)。
 
 ## 数据结构
 
@@ -20,18 +27,18 @@
 
 `catalog/guests.json`分别保存实体、来源与参与关系，`catalog/guest-articles.json`保存已发表伴读文章的链接，`catalog/guest-names.json`是由它们生成的名字表。人物ID稳定，姓名、别名、介绍和链接可持续校准。结构化对谈原稿保留字幕单元及各自的时间码、发言者和质量。
 
-立正作为嘉宾参加其他节目的记录另存于[`catalog/guest-appearances.jsonl`](catalog/guest-appearances.jsonl)，区分主持人、录制版、剪辑版及各自时间轴。已收录文字稿的版本回指`corpus/dialogues/`并保留字幕质量状态，尚无可靠原稿的节目保留目录状态。阅读导航见[既有做客地图](context/guest-appearance-reading-map.md)与[10月近期做客访谈](context/recent-guest-appearances-20261029.md)。
+立正作为嘉宾参加其他节目的记录另存于[`catalog/guest-appearances.jsonl`](catalog/guest-appearances.jsonl)，区分主持人、录制版、剪辑版及各自时间轴。已收录文字稿的版本回指`corpus/dialogues/`并保留字幕质量状态，尚无可靠原稿的节目保留目录状态。可从[做客节目阅读地图](context/guest-appearance-reading-map.md)入手，也可以看立正做客乌素《提钱退休》的[回放伴读](corpus/community-posts/20261207-wusu-lizheng-intensity-39123199.md)。
 
-当前资料数量、时间与许可由数据生成，见[目录](INDEX.md)；文件版本由[`release-manifest.json`](release-manifest.json)固定。
+每版收录的文件及其校验值由[`release-manifest.json`](release-manifest.json)固定。
 
 短视频也在资料库中，见[Shorts 目录](index/short-videos.md)。盘点单独读取频道的 Shorts 栏目，区分已有文字、待补字幕与质量暂缓；访谈切片保留嘉宾归属，有明确长片关联时记录来源关系，但时间点仍定位到短片。字幕收录、逐字听校和说话人确认是三个不同状态。
 
 ## 使用
 
-无需向量数据库，可先运行本地搜索：
+下载仓库后，在根目录用 Python 3 就能检索。比如想找录音修复的原文，可以运行
 
 ```sh
-python3 scripts/search.py "如何建立信念" --layer raw --json
+python3 scripts/search.py "一期录坏的播客" --layer raw --json
 python3 scripts/search.py "职业发展" --layer derived --json
 python3 scripts/search.py "growth accounting" --type book
 python3 scripts/search.py "项目复盘" --type video
@@ -57,7 +64,7 @@ python3 scripts/validate_release.py --write-manifest
 python3 scripts/validate_release.py
 ```
 
-原稿、精校版本和质量依据保留可追溯关系。公开release按已审阅的源文件及许可收录，具体规则在`config/`。新素材在本地整理后，审阅准确公开变更，再发布到main。发现错字、归属问题或断链可[开issue](https://github.com/sunyuzheng/lizheng-open-context/issues)。
+原稿、精校版本和质量依据保留可追溯关系。公开release按已审阅的源文件及许可收录，具体规则在`config/`。新素材在本地整理后，审阅准确公开变更，再发布到main。每次收录了哪些资料，可查[更新记录](CHANGELOG.md)。发现错字、归属问题或断链可[开issue](https://github.com/sunyuzheng/lizheng-open-context/issues)。
 
 ## 许可
 

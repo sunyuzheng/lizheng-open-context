@@ -1,0 +1,135 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-UUXqrpId680",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-11T18:22:25.250503+00:00",
+  "published_at": "2026-12-06",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "b3c5be47bbb81ce9814fae42f6d85f6a20b812885c53f0fe700f42ddaa2cf357",
+    "caption_units_sha256": "8186bae8427f5372786f6ea31813775648547427b2eaf132aa89d2dd730ab21b",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "b3c5be47bbb81ce9814fae42f6d85f6a20b812885c53f0fe700f42ddaa2cf357",
+    "shorts_receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+    "unresolved_count": 10
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 16,
+  "source_family": "https://www.youtube.com/watch?v=UUXqrpId680",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=UUXqrpId680",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "接商单的UP主，做的是To B生意",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 2.01,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.1,
+      "text": "如果你是一个接商单的UP主"
+    },
+    {
+      "end_seconds": 2.9699999999999998,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.02,
+      "text": "你一定要记得"
+    },
+    {
+      "end_seconds": 5.05,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.98,
+      "text": "就是你是一个To B的生意"
+    },
+    {
+      "end_seconds": 6.23,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.06,
+      "text": "而不是To C的生意"
+    },
+    {
+      "end_seconds": 6.89,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.58,
+      "text": "To C"
+    },
+    {
+      "end_seconds": 8.57,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.9,
+      "text": "就是你做大的前提，对吧"
+    },
+    {
+      "end_seconds": 10.71,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.58,
+      "text": "但是别人是免费的"
+    },
+    {
+      "end_seconds": 13.21,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.9,
+      "text": "真正的给你钱的是那些商家"
+    },
+    {
+      "end_seconds": 14.73,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.22,
+      "text": "所以说你做的是一个To B的生意"
+    },
+    {
+      "end_seconds": 15.75,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.74,
+      "text": "要记住这件事情"
+    }
+  ],
+  "video_id": "UUXqrpId680",
+  "yuzheng_stance_weight": "not-evidence"
+}

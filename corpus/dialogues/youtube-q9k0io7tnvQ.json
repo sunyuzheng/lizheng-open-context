@@ -1,0 +1,167 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "local-caption-copy",
+  "id": "youtube-q9k0io7tnvQ",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-11T18:22:25.250503+00:00",
+  "published_at": "2026-12-10",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "ai_text_processing_verified": false,
+    "caption_origin": "local-archive",
+    "caption_sha256": "6b337782f8317d8977aa1c307b7a84a17efabc2e0cd5fd7ee3f4d1eaddbd1cfe",
+    "caption_units_sha256": "ca6f5ea907c67701e6ecc5192e05757fb2f3c8a22a4526ec418af802702f58bb",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "local_source_kind": "production-machine-srt",
+    "method": "local-caption-copy",
+    "new_text_rewrite": false,
+    "original_source_sha256": "6b337782f8317d8977aa1c307b7a84a17efabc2e0cd5fd7ee3f4d1eaddbd1cfe",
+    "shorts_receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+    "source_association_reviewed": true,
+    "source_binding_receipt_sha256": "f892a4d529138be624b5d72c1acd76ee3975aea6f289bfc727258d271c0d8d7d",
+    "unresolved_count": 13
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Unmodified local archive caption copy associated with this public Shorts video by an exact review receipt. Not a platform caption or upload claim; no new text rewrite or full audio review. Speakers remain unresolved unless separately attributed.",
+  "source_duration_seconds": 108,
+  "source_family": "https://www.youtube.com/watch?v=LZlbXApG60E",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=q9k0io7tnvQ",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "什么人需要同时管400个AI任务？｜Orca CEO津晶",
+  "transcript_quality": "source-unverified",
+  "transcript_source_kind": "local-caption-copy",
+  "units": [
+    {
+      "end_seconds": 4.04,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.0,
+      "text": "你的这些power user们,他们用这么多AI都是在干些什么事儿的?"
+    },
+    {
+      "end_seconds": 7.88,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.04,
+      "text": "大部分还是engineering,其实我们的用户跟可以说早期的"
+    },
+    {
+      "end_seconds": 13.88,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.88,
+      "text": "Cursor和早期的Claude Code有很多重合的,可能都是最早的这批用AI来提升效率的。"
+    },
+    {
+      "end_seconds": 21.04,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.88,
+      "text": "一般的pattern就是他会用我们做一些personal project,然后觉得非常好的话,他也想在办公的时候用我们。"
+    },
+    {
+      "end_seconds": 29.64,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.04,
+      "text": "Personal project的话就有web app,有mobile app,然后现在我们看到比较popular的,还有就是大家会build越来越多的desktop app,"
+    },
+    {
+      "end_seconds": 36.64,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 29.64,
+      "text": "因为越来越容易写这种electron app了。这是personal project,然后也有很多用来做automation。"
+    },
+    {
+      "end_seconds": 51.24,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.64,
+      "text": "他比如说每天要炒股,可以用我们来就是搜集信息啊,然后左边是Claude Code,然后右边是Claude Code给他的那个HTML的今天的股票分析人,他可以在HTML上面加一些comments,allotation,然后又发给Claude Code,然后两个一起co-work。"
+    },
+    {
+      "end_seconds": 58.2,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.24,
+      "text": "所以personal use就是什么都有,但是我想说就是我们有非常大的用户群体作为他的day-to-day work使用的。"
+    },
+    {
+      "end_seconds": 69.2,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 58.2,
+      "text": "比如说我看推特上有人就是分享他的用户案例,他是一个Claude Flair的engineer,他把每天他要review的PR,他就用一个master的那个agent,然后开。"
+    },
+    {
+      "end_seconds": 80.68,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 69.2,
+      "text": "因为我们有那种nested work tree,他在top level的work tree,他可以开比如说20个小的那种不同的sub work tree,就同时开20个work tree来管理他的20个PR review同时跟进。"
+    },
+    {
+      "end_seconds": 91.32,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 80.68,
+      "text": "所以就是也有很多大公司这种,他觉得我如果更efficient,我是不是可以留出更多时间,做其他的project也好,或者他也可以升值更快等等。"
+    },
+    {
+      "end_seconds": 104.52,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 91.32,
+      "text": "就是Claude Flair的工程师呢,每天上班打开一看,哦,我今天有20个活,然后就找一个agent,然后把这20个活丢到那个agent里面,开了20个sub work tree,然后下班的时候喝咖啡看看是不是都干完了,干完了以后交一下。"
+    },
+    {
+      "end_seconds": 106.32,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 104.52,
+      "text": "对,今天的活就干完了。"
+    }
+  ],
+  "video_id": "q9k0io7tnvQ",
+  "yuzheng_stance_weight": "not-evidence"
+}

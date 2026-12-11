@@ -1,0 +1,212 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "local-caption-copy",
+  "id": "youtube-9DFEEljuDiE",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-11T18:22:25.250503+00:00",
+  "published_at": "2026-12-07",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "ai_text_processing_verified": false,
+    "caption_origin": "local-archive",
+    "caption_sha256": "969e4af65aa3f60b9888aad8a3a7ee05a231f481aa4ce94bea6f1b727d5b9ca3",
+    "caption_units_sha256": "7fd35f4556ed2395d36c73383ee5d71aefec5a05ded0f3ac89acd83d066aa93d",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "local_source_kind": "production-machine-srt",
+    "method": "local-caption-copy",
+    "new_text_rewrite": false,
+    "original_source_sha256": "969e4af65aa3f60b9888aad8a3a7ee05a231f481aa4ce94bea6f1b727d5b9ca3",
+    "shorts_receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+    "source_association_reviewed": true,
+    "source_binding_receipt_sha256": "77a7793dd2cea8bb5281f26b1f4848fb812ca2dcd5576a973192847c1ead1e6a",
+    "unresolved_count": 18
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Unmodified local archive caption copy associated with this public Shorts video by an exact review receipt. Not a platform caption or upload claim; no new text rewrite or full audio review. Speakers remain unresolved unless separately attributed.",
+  "source_duration_seconds": 60,
+  "source_family": "https://www.youtube.com/watch?v=LZlbXApG60E",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=9DFEEljuDiE",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "一个人同时管400个AI任务，要花多少钱？｜Orca CEO津晶",
+  "transcript_quality": "source-unverified",
+  "transcript_source_kind": "local-caption-copy",
+  "units": [
+    {
+      "end_seconds": 2.96,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.04,
+      "text": "这些东西到底要花多少的token和花多少钱?"
+    },
+    {
+      "end_seconds": 5.52,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.2,
+      "text": "token的话肯定还是不少的。"
+    },
+    {
+      "end_seconds": 9.32,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.5600000000000005,
+      "text": "如果你是纯按API的计算,那其实还挺贵的。"
+    },
+    {
+      "end_seconds": 13.6,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.36,
+      "text": "我也会看我自己的一些API的usage,那肯定是每个月好几万的。"
+    },
+    {
+      "end_seconds": 18.12,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.6,
+      "text": "如果纯按API算,但是大家现在都知道嘛,像Claude Code、Codex"
+    },
+    {
+      "end_seconds": 22.88,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.12,
+      "text": "还有Kimi这些第一方的subscription,它有非常多的subsidizing。"
+    },
+    {
+      "end_seconds": 25.36,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.92,
+      "text": "因为它其实它自己的profit margin很高。"
+    },
+    {
+      "end_seconds": 28.36,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.36,
+      "text": "它如果按API,它其实是比如Claude Code和OpenAI"
+    },
+    {
+      "end_seconds": 30.2,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.36,
+      "text": "它都是90%的profit margin。"
+    },
+    {
+      "end_seconds": 33.44,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.24,
+      "text": "但是如果你买它的那个subscription plan,它是heavily subsidized。"
+    },
+    {
+      "end_seconds": 38.0,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.48,
+      "text": "所以的话通过买不同的subscription plan,我觉得都还挺好的。"
+    },
+    {
+      "end_seconds": 41.92,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.0,
+      "text": "我基本上每一个provider买上一两个就够我一个月"
+    },
+    {
+      "end_seconds": 47.04,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.92,
+      "text": "做所有的automation和这种快速的proactively迭代的一些agent使用。"
+    },
+    {
+      "end_seconds": 48.36,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 47.08,
+      "text": "买上一两个200美元的?"
+    },
+    {
+      "end_seconds": 52.0,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.4,
+      "text": "对,基本上我只买200美元的,因为那个是最好的deal嘛。"
+    },
+    {
+      "end_seconds": 56.76,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.04,
+      "text": "所以我Claude Code、Open Code、Codex、work、antigravity这些我都有。"
+    },
+    {
+      "end_seconds": 58.48,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 56.8,
+      "text": "然后每个都用一下就行了"
+    },
+    {
+      "end_seconds": 58.8,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 58.48,
+      "text": "对"
+    }
+  ],
+  "video_id": "9DFEEljuDiE",
+  "yuzheng_stance_weight": "not-evidence"
+}

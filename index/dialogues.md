@@ -5,10 +5,22 @@
 原文保留每句文字、时间码、发言归属和质量记录，直接参与检索。节目参与者来自共享嘉宾目录或独立的做客节目目录。
 [资料架构](../docs/conversation-architecture.md) · [来源字段](../docs/source-model.md) · [校对阶段](../docs/dialogue-ingestion.md)
 
-共 493 份。许可逐份标明；其他说话人保留自己发言的权利。
+共 505 份。许可逐份标明；其他说话人保留自己发言的权利。
 
 | 日期 | 原文 | 节目参与者目录 | 文字待核项 | 媒体 | 许可 |
 | --- | --- | --- | ---: | --- | --- |
+| 2026-12-11 | [任务开到几百个，怎么找回三天前做的那个？｜Orca CEO津晶](../corpus/dialogues/youtube-fCmNXNBwNnw.json) | 梁津晶 Jinjing Liang | 19 | [原媒体](https://www.youtube.com/watch?v=fCmNXNBwNnw) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
+| 2026-12-10 | [什么人需要同时管400个AI任务？｜Orca CEO津晶](../corpus/dialogues/youtube-q9k0io7tnvQ.json) | 梁津晶 Jinjing Liang | 13 | [原媒体](https://www.youtube.com/watch?v=q9k0io7tnvQ) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
+| 2026-12-09 | [别忘了这周五：屠龙来讲“营销的物理规律”｜超线性学院大师课](../corpus/dialogues/youtube-Aap9V8L7QBg.json) | 目录未列姓名 | 72 | [原媒体](https://www.youtube.com/watch?v=Aap9V8L7QBg) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
+| 2026-12-09 | [带两个娃的一上午，我用手机把这些活干完了](../corpus/dialogues/youtube-C-oO8_-U_nw.json) | 目录未列姓名 | 22 | [原媒体](https://www.youtube.com/watch?v=C-oO8_-U_nw) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
+| 2026-12-08 | [不会向上管理，就像进考场不会填答题卡](../corpus/dialogues/youtube-nDrjK5kkaWk.json) | 目录未列姓名 | 17 | [原媒体](https://www.youtube.com/watch?v=nDrjK5kkaWk) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
+| 2026-12-07 | [一个人同时管400个AI任务，要花多少钱？｜Orca CEO津晶](../corpus/dialogues/youtube-9DFEEljuDiE.json) | 梁津晶 Jinjing Liang | 18 | [原媒体](https://www.youtube.com/watch?v=9DFEEljuDiE) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
+| 2026-12-07 | [语言世界的AGI，和现实世界的智能是两回事](../corpus/dialogues/youtube-1lSpk35Q9Ww.json) | 目录未列姓名 | 36 | [原媒体](https://www.youtube.com/watch?v=1lSpk35Q9Ww) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
+| 2026-12-06 | [接商单的UP主，做的是To B生意](../corpus/dialogues/youtube-UUXqrpId680.json) | 目录未列姓名 | 10 | [原媒体](https://www.youtube.com/watch?v=UUXqrpId680) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
+| 2026-12-06 | [让Claude Code指挥Codex，人只看第一步和最后一步｜Orca CEO津晶](../corpus/dialogues/youtube-6T8tfKAuma8.json) | 梁津晶 Jinjing Liang | 4 | [原媒体](https://www.youtube.com/watch?v=6T8tfKAuma8) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
+| 2026-12-05 | [400多个AI任务，一个人怎么管得过来？｜Orca CEO津晶](../corpus/dialogues/youtube-iWWtmsKmGgM.json) | 梁津晶 Jinjing Liang | 14 | [原媒体](https://www.youtube.com/watch?v=iWWtmsKmGgM) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
+| 2026-12-05 | [AI为什么不能替你赚钱？关键在“水下知识”](../corpus/dialogues/youtube-HhB0CXCcsxw.json) | 目录未列姓名 | 72 | [原媒体](https://www.youtube.com/watch?v=HhB0CXCcsxw) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
+| 2026-12-04 | [上班已经忙不过来，先别急着做个人品牌](../corpus/dialogues/youtube-jBBQPBtvhBQ.json) | 目录未列姓名 | 29 | [原媒体](https://www.youtube.com/watch?v=jBBQPBtvhBQ) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
 | 2026-12-03 | [我把900万字交给AI，它开始质疑提问本身](../corpus/dialogues/youtube-aOBw_FK5B6U.json) | 目录未列姓名 | 13 | [原媒体](https://www.youtube.com/watch?v=aOBw_FK5B6U) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
 | 2026-12-02 | [OpenRouter 上，Google 反超了 Anthropic。换模型真有这么容易？](../corpus/dialogues/youtube-LTNpXVz3UVo.json) | 目录未列姓名 | 29 | [原媒体](https://www.youtube.com/watch?v=LTNpXVz3UVo) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
 | 2026-12-02 | [月薪最危险的错觉：以为它会一直发下去](../corpus/dialogues/youtube-Z8EnjilKFzk.json) | 目录未列姓名 | 28 | [原媒体](https://www.youtube.com/watch?v=Z8EnjilKFzk) | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |

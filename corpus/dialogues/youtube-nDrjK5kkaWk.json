@@ -1,0 +1,198 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-nDrjK5kkaWk",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-11T18:22:25.250503+00:00",
+  "published_at": "2026-12-08",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "4597fe9e39fb9a33ad8f044db14ada92db17d165951d4b33c995dd0503b362fa",
+    "caption_units_sha256": "43605ef471f8cc93cc149b85ddf749fefd9d99c369261a12f77d9277fc6acc61",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "4597fe9e39fb9a33ad8f044db14ada92db17d165951d4b33c995dd0503b362fa",
+    "shorts_receipt_sha256": "4dc6fa0bc863ad8dfc07a43a1c18175f892b37c13580cb50f9c05daf33abf001",
+    "unresolved_count": 17
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 34,
+  "source_family": "https://www.youtube.com/watch?v=nDrjK5kkaWk",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=nDrjK5kkaWk",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "不会向上管理，就像进考场不会填答题卡",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 3.883,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.053,
+      "text": "到现在还有很多硅谷的中国人去说\n印度人就会向上管理"
+    },
+    {
+      "end_seconds": 5.943,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.893,
+      "text": "然后中国人都是技术不会向上管理"
+    },
+    {
+      "end_seconds": 7.063,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.213,
+      "text": "所以中国人吃亏"
+    },
+    {
+      "end_seconds": 10.823,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.493,
+      "text": "你做职场就是你到了打工的地方"
+    },
+    {
+      "end_seconds": 12.343,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.013,
+      "text": "然后不懂向上管理"
+    },
+    {
+      "end_seconds": 15.781,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.751,
+      "text": "这就像你去了考场以后\n不会填答题卡一样"
+    },
+    {
+      "end_seconds": 16.721,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.791,
+      "text": "你能怪谁呢"
+    },
+    {
+      "end_seconds": 19.921,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.911,
+      "text": "就是职业发展的本质就是向上管理"
+    },
+    {
+      "end_seconds": 20.741,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.031,
+      "text": "你自己想想"
+    },
+    {
+      "end_seconds": 22.581,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.751,
+      "text": "你的这个工作做得好还是不好"
+    },
+    {
+      "end_seconds": 23.521,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.591,
+      "text": "是谁说了算"
+    },
+    {
+      "end_seconds": 25.041,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.711,
+      "text": "不是你老板说了算吗"
+    },
+    {
+      "end_seconds": 27.201,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.151,
+      "text": "你要是有本事你就出来，市场说了算"
+    },
+    {
+      "end_seconds": 28.741,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.551,
+      "text": "你的技术怎么样的"
+    },
+    {
+      "end_seconds": 29.921,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.751,
+      "text": "投资人说了算都行"
+    },
+    {
+      "end_seconds": 31.761,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.111,
+      "text": "但是你打工就是你老板说了算"
+    },
+    {
+      "end_seconds": 33.281,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.871,
+      "text": "不会向上管理，怪谁"
+    }
+  ],
+  "video_id": "nDrjK5kkaWk",
+  "yuzheng_stance_weight": "not-evidence"
+}

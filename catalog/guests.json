@@ -5830,6 +5830,38 @@
       "guest_company": "UCLA",
       "guest_title": "教授，《枪炮、病菌与钢铁》作者",
       "guest_en_name": "Jared Diamond"
+    },
+    {
+      "entity_id": "guest:yifan",
+      "entity_type": "person",
+      "display_name": "Yifan",
+      "aliases": [
+        "Yifan"
+      ],
+      "slug": "yifan",
+      "alias_slugs": [
+        "yifan"
+      ],
+      "primary_source_id": "youtube-_tQScjpXI1s",
+      "thumbnail_url": "https://img.youtube.com/vi/_tQScjpXI1s/hqdefault.jpg",
+      "community_resources": [],
+      "guest_title": "硅谷的软件工程师"
+    },
+    {
+      "entity_id": "guest:wusu",
+      "entity_type": "person",
+      "display_name": "乌素",
+      "aliases": [
+        "乌素"
+      ],
+      "slug": "wusu",
+      "alias_slugs": [
+        "wusu"
+      ],
+      "primary_source_id": "youtube-8PNz1BPTiZU",
+      "thumbnail_url": "https://img.youtube.com/vi/8PNz1BPTiZU/hqdefault.jpg",
+      "community_resources": [],
+      "guest_title": "播客《提钱退休》主播"
     }
   ],
   "sources": [
@@ -10370,6 +10402,104 @@
       "published_at": "2023-09-16T15:32:32Z",
       "view_count": 4083,
       "description": "老板说要优化数据库，却不信任现有数据。Riley 在 Fortnite 实习时遇到过这个问题，做过一些数据交叉核对，但几组来源都没弄清的数字，即使对得上，也很难让人放心。她做过数据工程和软件工程，录这期时刚研究生毕业，即将去一家美国游戏公司做商业化产品经理。\n\n我们先聊为什么有数据支撑的结论也会被拒绝。有些决策者过去靠产品、设计或营销做成了业务，数据在他们的成功经验里分量有限。我也谈到在 Facebook 工作时，为什么能用数据验证产品的核心假设，以及在别的公司重建这套能力，需要怎样的基础设施、数据科学家和懂数据的管理者。\n\n回到 Riley 的任务，我建议先问清楚老板想改善哪个决策，再弄清楚他需要的数据能不能看到、能不能信、该怎么看。比如 YouTube 会把过去十个视频放在发布后同样长的时间里比较，让我看到新视频在相同阶段排第几。如果眼下的问题是数据不可信，可以先挑收入这样的关键指标，从报表的 SQL 沿着数据转换过程追到原始日志和生成它的代码。我们也聊到怎么拿一两个已经查到的案例，说明问题有多大，争取老板和相关同事的支持，并在排查过程中交付阶段性结果。\n\n嘉宾：Riley，即将入职美国一家游戏公司担任商业化产品经理\n\nedited by haoming\n\n章节：\n00:00 为什么有数据支撑的结论也会被拒绝\n00:40 Riley 从工程转向游戏商业化产品\n03:03 数据在产品决策里该占多大分量\n06:02 决策者为什么不信数据，团队又如何用数据达成共识\n07:40 统计和商科课之外，怎么练产品与商业判断\n10:41 老板让你优化数据库，先问清哪个决策\n15:21 分析系统该提供什么，拿 YouTube 后台举例\n18:41 老板不信数据，从关键指标追到源代码\n25:20 怎么拿具体案例争取排查时间和同事支持"
+    },
+    {
+      "source_id": "youtube-_tQScjpXI1s",
+      "video_id": "_tQScjpXI1s",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=_tQScjpXI1s",
+      "title": "看到AI新机会的前提，是自己内核稳定",
+      "published_at": "2026-12-08",
+      "metadata_verified_at": "2026-12-11T18:22:25.249994+00:00",
+      "thumbnail_url": "https://img.youtube.com/vi/_tQScjpXI1s/hqdefault.jpg",
+      "description": "Yifan是硅谷的软件工程师。我们录这期的时候，她人在西雅图参加一场大会，电脑上的Claude Code正替她干活：规划、执行、调试、验证。单说写代码这块，八九成已经不用她自己动手。\n\n大多数人到这一步会慌：我要被取代了。她没有。我在会场吃饭时跟她聊了十分钟，觉得她是我见过在科技行业打工的人里最不焦虑的之一，就拉她录了这期。\n\n她本科学海洋科学，大学C语言期末只考了66分，是所有专业课里最差的一门。2015年转码，中间有一段高强度的训练，她说付出了很大的代价。\n\n十年前，她在原来的专业里见过“电梯往下掉”。在往下走的电梯里，每天怎么跳，整体还是往下，她当时义无反顾地走了。所以这一次她知道该干什么：好好学AI工具，一定要自己动手做东西。\n\n她说活着就是最大的价值，人的价值不绑在一份工作上。她也说，完全不担心是不可能的。\n\n她的妈妈姐妹五个，姥姥姥爷走得早，妈妈像这一家的“一人公司CEO”，一边当老师评到了最高职称，一边开店，还帮妹妹们做生意。妈妈对她只有两个要求：长得健壮一点，自己对自己负责。\n\n我讲了群里的一件事：一个水管工用vibe coding给公司做出了很好用的东西，有程序员说这是贩卖焦虑，看不得。Yifan听完的第一反应是：好有意思。\n\n视频录制于2026年4月2日。\n\n不怕AI天天变，就来超线性学院。学点真本事，做点真东西。 免费加入：https://www.superlinear.academy/ （也可以在App Store搜「超线性学院」）\n\n章节 00:00 人在西雅图，Claude Code 在替她干活 \n02:57 海洋科学转码，C 语言只考了 66 分 \n05:14 2024 年买了课没学：“差生文具多” \n07:38 “活着就是最大的价值” \n10:35 妈妈的故事：一个人撑起一家人 \n15:20 为什么总觉得不工作就会饿死 \n17:57 在下降的电梯里，怎么跳都是往下 \n19:13 水管工做出了程序员没做出的东西 \n22:14 再来一次，她知道该干什么"
+    },
+    {
+      "source_id": "youtube-fCmNXNBwNnw",
+      "video_id": "fCmNXNBwNnw",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=fCmNXNBwNnw",
+      "title": "任务开到几百个，怎么找回三天前做的那个？｜Orca CEO津晶",
+      "published_at": "2026-12-11",
+      "metadata_verified_at": "2026-12-11T18:22:25.250503+00:00",
+      "thumbnail_url": "https://img.youtube.com/vi/fCmNXNBwNnw/hqdefault.jpg",
+      "description": "任务开到几百个，靠搜索会话标题、worktree名字和Linear ticket，找回三天前做的那个。\n完整访谈：https://youtu.be/LZlbXApG60E\n我在采访之后投资了Orca。"
+    },
+    {
+      "source_id": "youtube-q9k0io7tnvQ",
+      "video_id": "q9k0io7tnvQ",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=q9k0io7tnvQ",
+      "title": "什么人需要同时管400个AI任务？｜Orca CEO津晶",
+      "published_at": "2026-12-10",
+      "metadata_verified_at": "2026-12-11T18:22:25.250503+00:00",
+      "thumbnail_url": "https://img.youtube.com/vi/q9k0io7tnvQ/hqdefault.jpg",
+      "description": "Orca的用户和最早用Cursor、Claude Code的是同一批人：先用在自己的项目上，好用了再带到公司。\n完整访谈：https://youtu.be/LZlbXApG60E\n我在采访之后投资了Orca。"
+    },
+    {
+      "source_id": "youtube-AM0TkLDmrJI",
+      "video_id": "AM0TkLDmrJI",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=AM0TkLDmrJI",
+      "title": "软件更新了，正在跑的任务不会断：Orca怎么做到的？",
+      "published_at": "2026-12-09",
+      "metadata_verified_at": "2026-12-11T18:22:25.250503+00:00",
+      "thumbnail_url": "https://img.youtube.com/vi/AM0TkLDmrJI/hqdefault.jpg",
+      "description": "Orca每天发一个新版本，更新时给每个终端会话存一份快照，正在跑的任务不会断。\n完整访谈：https://youtu.be/LZlbXApG60E\n我在采访之后投资了Orca。"
+    },
+    {
+      "source_id": "youtube-Wh_h044u6Lc",
+      "video_id": "Wh_h044u6Lc",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=Wh_h044u6Lc",
+      "title": "Claude Code额度用完，一键交给Codex接着干｜Orca CEO津晶",
+      "published_at": "2026-12-08",
+      "metadata_verified_at": "2026-12-11T18:22:25.250503+00:00",
+      "thumbnail_url": "https://img.youtube.com/vi/Wh_h044u6Lc/hqdefault.jpg",
+      "description": "Claude Code的额度用完了，Orca一键把跑到一半的任务交给Codex接着干。\n完整访谈：https://youtu.be/LZlbXApG60E\n我在采访之后投资了Orca。"
+    },
+    {
+      "source_id": "youtube-9DFEEljuDiE",
+      "video_id": "9DFEEljuDiE",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=9DFEEljuDiE",
+      "title": "一个人同时管400个AI任务，要花多少钱？｜Orca CEO津晶",
+      "published_at": "2026-12-07",
+      "metadata_verified_at": "2026-12-11T18:22:25.250503+00:00",
+      "thumbnail_url": "https://img.youtube.com/vi/9DFEEljuDiE/hqdefault.jpg",
+      "description": "全按API算一个月要好几万，津晶实际是每家买一两个200美元的订阅，几家轮着用。\n完整访谈：https://youtu.be/LZlbXApG60E\n我在采访之后投资了Orca。"
+    },
+    {
+      "source_id": "youtube-6T8tfKAuma8",
+      "video_id": "6T8tfKAuma8",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=6T8tfKAuma8",
+      "title": "让Claude Code指挥Codex，人只看第一步和最后一步｜Orca CEO津晶",
+      "published_at": "2026-12-06",
+      "metadata_verified_at": "2026-12-11T18:22:25.250503+00:00",
+      "thumbnail_url": "https://img.youtube.com/vi/6T8tfKAuma8/hqdefault.jpg",
+      "description": "写好一条流程，让Claude Code指挥Codex从需求一路做到PR，人只看第一步和最后一步。\n完整访谈：https://youtu.be/LZlbXApG60E\n我在采访之后投资了Orca。"
+    },
+    {
+      "source_id": "youtube-iWWtmsKmGgM",
+      "video_id": "iWWtmsKmGgM",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=iWWtmsKmGgM",
+      "title": "400多个AI任务，一个人怎么管得过来？｜Orca CEO津晶",
+      "published_at": "2026-12-05",
+      "metadata_verified_at": "2026-12-11T18:22:25.250503+00:00",
+      "thumbnail_url": "https://img.youtube.com/vi/iWWtmsKmGgM/hqdefault.jpg",
+      "description": "一个人同时跑400多个AI任务，怎么管得过来？Orca CEO津晶说，其中200多个是定时自动跑的流程。\n完整访谈：https://youtu.be/LZlbXApG60E\n我在采访之后投资了Orca。"
+    },
+    {
+      "source_id": "youtube-8PNz1BPTiZU",
+      "video_id": "8PNz1BPTiZU",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=8PNz1BPTiZU",
+      "title": "对话乌素：是不是赚钱一定要上强度？",
+      "published_at": "2026-12-07",
+      "metadata_verified_at": "2026-12-11T18:22:25.250658+00:00",
+      "thumbnail_url": "https://img.youtube.com/vi/8PNz1BPTiZU/hqdefault.jpg"
     }
   ],
   "appearances": [
@@ -13024,6 +13154,60 @@
       "source_id": "youtube-wUBsA5x3o44",
       "index": 2,
       "is_primary": false
+    },
+    {
+      "entity_id": "guest:yifan",
+      "source_id": "youtube-_tQScjpXI1s",
+      "index": 0,
+      "is_primary": true
+    },
+    {
+      "entity_id": "guest:jinjing-liang",
+      "source_id": "youtube-fCmNXNBwNnw",
+      "index": 8,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:jinjing-liang",
+      "source_id": "youtube-q9k0io7tnvQ",
+      "index": 7,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:jinjing-liang",
+      "source_id": "youtube-AM0TkLDmrJI",
+      "index": 6,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:jinjing-liang",
+      "source_id": "youtube-Wh_h044u6Lc",
+      "index": 5,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:jinjing-liang",
+      "source_id": "youtube-9DFEEljuDiE",
+      "index": 4,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:jinjing-liang",
+      "source_id": "youtube-6T8tfKAuma8",
+      "index": 3,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:jinjing-liang",
+      "source_id": "youtube-iWWtmsKmGgM",
+      "index": 2,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:wusu",
+      "source_id": "youtube-8PNz1BPTiZU",
+      "index": 0,
+      "is_primary": true
     }
   ],
   "redirects": [

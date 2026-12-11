@@ -2,7 +2,7 @@
 
 # 短视频
 
-已盘点 155 条 Shorts；123 条有文字，32 条保留视频目录与待补原因。以各条实际来源权限为准，栏目可见不代表视频免会员。
+已盘点 170 条 Shorts；135 条有文字，35 条保留视频目录与待补原因。以各条实际来源权限为准，栏目可见不代表视频免会员。
 
 保留短片自己的时间轴；有明确长片关联时共享来源关系，时间点仍定位到短片。字幕来源与逐字质量、说话人归属分别记录，嘉宾发言和转述不能直接当成立正的立场。
 
@@ -10,6 +10,21 @@
 
 | 日期 | 短视频 | 文字 | 状态 |
 | --- | --- | --- | --- |
+| 2026-12-11 | [任务开到几百个，怎么找回三天前做的那个？｜Orca CEO津晶](https://www.youtube.com/watch?v=fCmNXNBwNnw) | [文字](../corpus/dialogues/youtube-fCmNXNBwNnw.json) | 已收录 · 归档字幕，未逐字听校 |
+| 2026-12-11 | [先写一篇你自己觉得值100美元的文章，再谈AI自动化](https://www.youtube.com/watch?v=5sSiWhpB1So) | — | 只有目录 |
+| 2026-12-10 | [什么人需要同时管400个AI任务？｜Orca CEO津晶](https://www.youtube.com/watch?v=q9k0io7tnvQ) | [文字](../corpus/dialogues/youtube-q9k0io7tnvQ.json) | 已收录 · 归档字幕，未逐字听校 |
+| 2026-12-09 | [别忘了这周五：屠龙来讲“营销的物理规律”｜超线性学院大师课](https://www.youtube.com/watch?v=Aap9V8L7QBg) | [文字](../corpus/dialogues/youtube-Aap9V8L7QBg.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-09 | [带两个娃的一上午，我用手机把这些活干完了](https://www.youtube.com/watch?v=C-oO8_-U_nw) | [文字](../corpus/dialogues/youtube-C-oO8_-U_nw.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-09 | [软件更新了，正在跑的任务不会断：Orca怎么做到的？](https://www.youtube.com/watch?v=AM0TkLDmrJI) | — | 只有目录 |
+| 2026-12-08 | [Claude Code额度用完，一键交给Codex接着干｜Orca CEO津晶](https://www.youtube.com/watch?v=Wh_h044u6Lc) | — | 只有目录 |
+| 2026-12-08 | [不会向上管理，就像进考场不会填答题卡](https://www.youtube.com/watch?v=nDrjK5kkaWk) | [文字](../corpus/dialogues/youtube-nDrjK5kkaWk.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-07 | [一个人同时管400个AI任务，要花多少钱？｜Orca CEO津晶](https://www.youtube.com/watch?v=9DFEEljuDiE) | [文字](../corpus/dialogues/youtube-9DFEEljuDiE.json) | 已收录 · 归档字幕，未逐字听校 |
+| 2026-12-07 | [语言世界的AGI，和现实世界的智能是两回事](https://www.youtube.com/watch?v=1lSpk35Q9Ww) | [文字](../corpus/dialogues/youtube-1lSpk35Q9Ww.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-06 | [接商单的UP主，做的是To B生意](https://www.youtube.com/watch?v=UUXqrpId680) | [文字](../corpus/dialogues/youtube-UUXqrpId680.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-06 | [让Claude Code指挥Codex，人只看第一步和最后一步｜Orca CEO津晶](https://www.youtube.com/watch?v=6T8tfKAuma8) | [文字](../corpus/dialogues/youtube-6T8tfKAuma8.json) | 已收录 · 归档字幕，未逐字听校 |
+| 2026-12-05 | [400多个AI任务，一个人怎么管得过来？｜Orca CEO津晶](https://www.youtube.com/watch?v=iWWtmsKmGgM) | [文字](../corpus/dialogues/youtube-iWWtmsKmGgM.json) | 已收录 · 归档字幕，未逐字听校 |
+| 2026-12-05 | [AI为什么不能替你赚钱？关键在“水下知识”](https://www.youtube.com/watch?v=HhB0CXCcsxw) | [文字](../corpus/dialogues/youtube-HhB0CXCcsxw.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-04 | [上班已经忙不过来，先别急着做个人品牌](https://www.youtube.com/watch?v=jBBQPBtvhBQ) | [文字](../corpus/dialogues/youtube-jBBQPBtvhBQ.json) | 已收录 · 发布字幕，未逐字听校 |
 | 2026-12-03 | [我把900万字交给AI，它开始质疑提问本身](https://www.youtube.com/watch?v=aOBw_FK5B6U) | [文字](../corpus/dialogues/youtube-aOBw_FK5B6U.json) | 已收录 · 发布字幕，未逐字听校 |
 | 2026-12-02 | [OpenRouter 上，Google 反超了 Anthropic。换模型真有这么容易？](https://www.youtube.com/watch?v=LTNpXVz3UVo) | [文字](../corpus/dialogues/youtube-LTNpXVz3UVo.json) | 已收录 · 发布字幕，未逐字听校 |
 | 2026-12-02 | [月薪最危险的错觉：以为它会一直发下去](https://www.youtube.com/watch?v=Z8EnjilKFzk) | [文字](../corpus/dialogues/youtube-Z8EnjilKFzk.json) | 已收录 · 发布字幕，未逐字听校 |
