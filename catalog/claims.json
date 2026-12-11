@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "claims": [
+    {
+      "id": "ds-work",
+      "match": [
+        [
+          "数据科学家",
+          "数据科学",
+          "Data Scientist",
+          "DS",
+          "数据分析师"
+        ],
+        [
+          "价值",
+          "职业",
+          "建议",
+          "转型",
+          "转行",
+          "转 AI",
+          "转AI",
+          "大厂",
+          "做什么",
+          "变化",
+          "决策"
+        ]
+      ],
+      "points": [
+        {
+          "path": "corpus/videos/20200608-11B89hfa-xY.md",
+          "anchor": "最後去影響到的商業決策",
+          "scope": "判断数据分析的价值，看它影响了什么商业决策。",
+          "source_id": "youtube-11B89hfa-xY",
+          "document_id": "youtube-11B89hfa-xY#chunk-4",
+          "speaker_id": "yuzheng",
+          "published_at": "2020-06-08T07:41:24Z",
+          "url": "https://www.youtube.com/watch?v=11B89hfa-xY",
+          "timecode": "00:04:36",
+          "sha256": "9d9b81b672633062ce036809eb501a1584db82d3f8ba5d9b6491de60017267b9"
+        },
+        {
+          "path": "corpus/community-posts/20260412-career-transition-31595184.md",
+          "anchor": "负责设计整个系统如何用AI把结果做出来",
+          "scope": "想留在组织内转型的 Data Scientist，可以把工作扩展到设计和验收整个系统。",
+          "source_id": "circle-31595184",
+          "document_id": "circle-31595184#chunk-5",
+          "speaker_id": "yuzheng",
+          "published_at": "2026-04-12T13:28:31.178Z",
+          "url": "https://www.superlinear.academy/c/main/career-transition",
+          "timecode": "",
+          "sha256": "efcdc85e2f26faaa75c2a057875d8bebe1e6a26f46b4c48f411e137a01d6dce3"
+        }
+      ]
+    },
+    {
+      "id": "learning-transfer",
+      "match": [
+        [
+          "教程",
+          "tutorial",
+          "假学习",
+          "学会",
+          "学AI",
+          "学 AI"
+        ],
+        [
+          "学会",
+          "检验",
+          "迁移",
+          "能力",
+          "假学习",
+          "怎么学",
+          "变化"
+        ]
+      ],
+      "points": [
+        {
+          "path": "corpus/community-posts/20260209-ai-tutorial-29512144.md",
+          "anchor": "换任务、换工具、换领域还能交付，才是真的学会了",
+          "scope": "跟着教程交付之后，换任务和工具检验能否迁移。",
+          "source_id": "circle-29512144",
+          "document_id": "circle-29512144#chunk-1",
+          "speaker_id": "yuzheng",
+          "published_at": "2026-02-09T16:39:23.879Z",
+          "url": "https://www.superlinear.academy/c/ai-resources/ai-tutorial",
+          "timecode": "",
+          "sha256": "121ac98596e8f65fdb9ab32c292d20c3b939dfc4c17362100192ddb4105685e1"
+        },
+        {
+          "path": "corpus/community-posts/20260930-fake-learning-36978220.md",
+          "anchor": "真正学会，是撤掉帮助、过一段时间、换一道题，你还会",
+          "scope": "要检验能力有没有留下来，可以推迟测试并撤掉帮助。",
+          "source_id": "circle-36978220",
+          "document_id": "circle-36978220#chunk-1",
+          "speaker_id": "yuzheng",
+          "published_at": "2026-09-30T18:15:13.817Z",
+          "url": "https://www.superlinear.academy/c/ai-resources/fake-learning",
+          "timecode": "",
+          "sha256": "a27bd476c6285bdff1f2706f4305cf9fe817c60037f5f63e54d28a7749c7a174"
+        }
+      ]
+    },
+    {
+      "id": "embodiment",
+      "match": [
+        [
+          "通用机器人",
+          "通用具身智能",
+          "具身智能"
+        ],
+        [
+          "概率",
+          "怎么看",
+          "看好",
+          "为什么",
+          "可能",
+          "实现",
+          "怀疑"
+        ]
+      ],
+      "points": [
+        {
+          "path": "corpus/community-posts/20261211-embodied-ai-under-one-percent-39271709.md",
+          "anchor": "要我给一个概率，不到1%。就算这件事未来有可能解决",
+          "scope": "立正对通用具身智能的个人判断，文中另谈解决具体问题的价值。",
+          "source_id": "circle-39271709",
+          "document_id": "circle-39271709#chunk-3",
+          "speaker_id": "yuzheng",
+          "published_at": "2026-12-11T17:46:18.007Z",
+          "url": "https://www.superlinear.academy/c/ai-resources/embodied-ai-under-one-percent",
+          "timecode": "",
+          "sha256": "e3b155e05f8d567b2052a8138d6247d4afc950ad86383fe7dc6355a43cfa6f0c"
+        }
+      ]
+    },
+    {
+      "id": "agent-entry",
+      "match": [
+        [
+          "openclaw",
+          "小龙虾",
+          "养龙虾"
+        ],
+        [
+          "推荐",
+          "建议",
+          "门槛",
+          "普通人",
+          "新手",
+          "入门",
+          "好用",
+          "劝退"
+        ]
+      ],
+      "points": [
+        {
+          "path": "corpus/videos/20260311-h_yCYBRzbVw.md",
+          "anchor": "不要因此而放弃去学习和使用 agentic AI",
+          "scope": "初学者用工具碰壁后，如何看待上手门槛与尝试的价值。",
+          "source_id": "youtube-h_yCYBRzbVw",
+          "document_id": "youtube-h_yCYBRzbVw#chunk-3",
+          "speaker_id": "yuzheng",
+          "published_at": "2026-03-11T16:52:18Z",
+          "url": "https://www.youtube.com/watch?v=h_yCYBRzbVw",
+          "timecode": "00:09:36",
+          "sha256": "d21db80ca508d98240f6615b9485eca3d0a404fee4d5ed862c56b2479f70b85f"
+        }
+      ]
+    },
+    {
+      "id": "startup-constraints",
+      "match": [
+        [
+          "创业",
+          "辞职",
+          "裸辞",
+          "做生意",
+          "单干"
+        ],
+        [
+          "家庭",
+          "孩子",
+          "房贷",
+          "存款",
+          "现金",
+          "风险",
+          "普通人",
+          "养家"
+        ]
+      ],
+      "points": [
+        {
+          "path": "corpus/community-posts/20260821-7-powers-35699550.md",
+          "anchor": "这个人有多少现金和时间，有什么专业能力、分发渠道、家庭负担和风险承受力",
+          "scope": "讨论创业之前，先弄清具体的人能动用哪些资源、承担哪些风险。",
+          "source_id": "circle-35699550",
+          "document_id": "circle-35699550#chunk-2",
+          "speaker_id": "yuzheng",
+          "published_at": "2026-08-21T14:33:33.370Z",
+          "url": "https://www.superlinear.academy/c/main/7-powers",
+          "timecode": "",
+          "sha256": "b2d17434596cba33baaae45663fcfd585a5e89b05eda1b14b569c36d8a3b1b83"
+        }
+      ]
+    }
+  ]
+}

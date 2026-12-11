@@ -38,6 +38,7 @@ path = [
   "catalog/knowledge-bank.jsonl",
   "catalog/profile-records.jsonl",
   "catalog/videos.jsonl",
+  "catalog/works.json",
   "config/attribution-overrides.json",
   "config/audio-speaker-policy.json",
   "config/chinese-editions-policy.json",
@@ -60,6 +61,7 @@ path = [
   "config/values-conversations-policy.json",
   "config/video-rights-overrides.json",
   "config/video-transcript-allowlist.txt",
+  "config/work-links.json",
   "config/zhenbenshi-course-map.json",
   "index/**",
   "release-manifest.json",
@@ -70,6 +72,7 @@ SPDX-License-Identifier = "CC0-1.0"
 
 [[annotations]]
 path = [
+  "catalog/claims.json",
   "context/**",
   "corpus/community-comments/**",
   "corpus/community-posts/**",

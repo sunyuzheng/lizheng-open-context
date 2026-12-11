@@ -16,6 +16,7 @@ from urllib.parse import unquote
 import build_index
 import derive_catalogs
 import current_facts
+import knowledge
 import guest_profiles
 import outdated_statements
 from dialogue_policy import validate_dialogues
@@ -1155,6 +1156,7 @@ def main() -> None:
         try:
             current_facts.sync(ROOT, write=True)
             derive_catalogs.write()
+            knowledge.sync(ROOT, write=True)
         except (OSError, KeyError, ValueError) as exc:
             errors.append(f"derived catalogs: {exc}")
         try:
@@ -1169,6 +1171,10 @@ def main() -> None:
     validate_sensitive_data(errors)
     validate_internal_links(errors)
     derive_catalogs.validate(errors)
+    try:
+        knowledge.sync(ROOT)
+    except (KeyError, ValueError, OSError) as exc:
+        errors.append(f"knowledge catalogs: {exc}")
     try:
         build_index.validate(errors)
     except (KeyError, ValueError) as exc:

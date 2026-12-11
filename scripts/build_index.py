@@ -542,7 +542,10 @@ def hub_page(root: Path) -> str:
             link(page, "catalog/guest-appearances.jsonl", "catalog/guest-appearances.jsonl"), "目录与各发布版本分开；已收录原稿的版本另见对谈目录"])
     contexts = []
     for path in context_files:
-        title = front_matter(path).get("title") if path.suffix == ".md" else "判断卡：按问题加载的推理导航"
+        title = front_matter(path).get("title") if path.suffix == ".md" else {
+            "decision-cards.json": "判断卡：按问题加载的推理导航",
+            "claim-routes.json": "观点定位词：按主题对照不同日期的原文",
+        }.get(path.name, path.name)
         contexts.append(f"- {link(page, title or path.name, f'context/{path.name}')}")
     out = [
         GENERATED,

@@ -24,7 +24,7 @@
 | 英文文章：源于立正 | 11 篇 | [英文资料](index/english.md) | [corpus/english-community/](corpus/english-community/) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 | 英文文章：其他作者 | 39 篇 | [英文资料](index/english.md) | [corpus/english-community/](corpus/english-community/) | [原作者保留](LICENSES/LicenseRef-Original-Rights-Retained.md) |
 | 英文 AI 译稿 | 76 份 | [英文资料](index/english.md) | [corpus/english-translations/](corpus/english-translations/) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
-| AI 整理与《真本事》框架 | 35 份 | [见下文](#ai-整理与真本事框架) | [context/](context/) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+| AI 整理与《真本事》框架 | 36 份 | [见下文](#ai-整理与真本事框架) | [context/](context/) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
 
 许可的意思：[CC BY 4.0](LICENSES/CC-BY-4.0.txt)注明作者和出处即可转载、改编、商用；[立正参考使用许可](LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)可以阅读、搜索、放进不收费的 AI 问答工具和短引用，不能整篇转载、收费使用或训练模型；[原作者保留](LICENSES/LicenseRef-Original-Rights-Retained.md)只供阅读和检索参考。
 
@@ -43,6 +43,7 @@
 
 这些文件由 AI 根据上面的原文整理，适合快速理解和按问题找原文；它们不是立正的原话，回答时要回到原文核实。
 
+- [观点定位词：按主题对照不同日期的原文](context/claim-routes.json)
 - [核心主张：做点真东西](context/core-thesis.md)
 - [判断卡：按问题加载的推理导航](context/decision-cards.json)
 - [增长数据分析与实验阅读地图](context/growth-analytics-reading-map.md)

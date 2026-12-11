@@ -63,6 +63,8 @@ def file_rights(relative: str, root: Path = ROOT) -> tuple[str, str] | None:
     # These projections include excerpts. Their sources retain their original rights.
     if relative in {"catalog/current-facts.json", "config/public-career-snapshot.json"}:
         return RETAINED, AUTHORS
+    if relative == "catalog/claims.json":
+        return "CC-BY-4.0", YUZHENG
     if relative.startswith(METADATA_DIRS) or relative in METADATA_FILES:
         return "CC0-1.0", MAINTAINER
     if relative.startswith(CONTENT_DIRS):

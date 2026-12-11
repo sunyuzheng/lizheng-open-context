@@ -10,6 +10,7 @@
 |---|---|
 | 一期录坏的播客，立正怎么用 Claude Code 修回来的？ | 读[修音复盘](corpus/community-posts/20261208-podcast-audio-rescue-39147410.md)，里面有录音接错的原因、试过的方法和试听结果。 |
 | 访谈里的一句话是谁说的？ | 从[对谈原文目录](index/dialogues.md)打开节目，按时间码找前后几句。节目简介用来找节目，判断是谁的观点要看对应的发言和说话人标记。 |
+| 立正对数据科学家工作的建议，这几年有什么变化？ | 从[观点索引](catalog/claims.json)的 `ds-work` 找到[2020 年视频的 04:36](https://www.youtube.com/watch?v=11B89hfa-xY&t=276s)，再读[2026 年文章的第四条路](corpus/community-posts/20260412-career-transition-31595184.md)。前一段讲怎样看数据分析的价值，后一段讲留在公司做转型的人可以接手哪些工作。 |
 | AI Builders 建议学多久？以前买的课程现在还能学什么？ | 查[现行课程事实](docs/current-facts.md)。每条事实标出适用对象和官网段落，约 40 小时指 AI Builders 核心课读教材加动手的总投入。要了解以前的版本，可以回看当时的公告。 |
 
 资料既包括单口、对谈和 Shorts，也包括已获准收录的会员文字稿。原视频可能仍需会员才能观看。各类资料的数量、全文覆盖和使用许可随版本列在[资料目录](INDEX.md)。
@@ -28,6 +29,8 @@
 `catalog/guests.json`分别保存实体、来源与参与关系，`catalog/guest-articles.json`保存已发表伴读文章的链接，`catalog/guest-names.json`是由它们生成的名字表。人物ID稳定，姓名、别名、介绍和链接可持续校准。结构化对谈原稿保留字幕单元及各自的时间码、发言者和质量。
 
 立正作为嘉宾参加其他节目的记录另存于[`catalog/guest-appearances.jsonl`](catalog/guest-appearances.jsonl)，区分主持人、录制版、剪辑版及各自时间轴。已收录文字稿的版本回指`corpus/dialogues/`并保留字幕质量状态，尚无可靠原稿的节目保留目录状态。可从[做客节目阅读地图](context/guest-appearance-reading-map.md)入手，也可以看立正做客乌素《提钱退休》的[回放伴读](corpus/community-posts/20261207-wusu-lizheng-intensity-39123199.md)。
+
+同一期节目有多个入口时，[作品目录](catalog/works.json)用 `work_id` 关联正片、录制版、播客、切片和伴读。比如 Orca 访谈里聊到怎么管理四百多个任务的那段话，剪辑版在 [25:46](https://www.youtube.com/watch?v=LZlbXApG60E&t=1546s)，录制版在 [41:46](https://www.youtube.com/watch?v=YpaX8qJJwGc&t=2506s)。引用时请用所读版本的时间码。
 
 每版收录的文件及其校验值由[`release-manifest.json`](release-manifest.json)固定。
 

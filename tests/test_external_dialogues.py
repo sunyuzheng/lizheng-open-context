@@ -364,7 +364,8 @@ class ExternalDialogueTests(unittest.TestCase):
             docs=search.load_documents();raw=[doc for doc in docs if doc.data_layer=='raw']
             self.assertEqual({doc.source_id for doc in raw},{youtube_id,SOURCE})
             self.assertEqual({doc.source_family for doc in docs},{row['id']})
-            mutable={'source_family','participant_entity_ids','participant_names','participant_aliases','participant_metadata_basis'}
+            self.assertEqual({doc.work_id for doc in docs}, {row['id']})
+            mutable={'work_id','source_family','participant_entity_ids','participant_names','participant_aliases','participant_metadata_basis'}
             for doc in raw:
                 self.assertEqual({k:v for k,v in vars(doc).items() if k not in mutable},
                                  {k:v for k,v in originals[doc.id].items() if k not in mutable})

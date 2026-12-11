@@ -89,6 +89,7 @@ class Document:
     # Contiguous raw units, never the programme roster or inferred endorsement.
     dialogue_units: list | None = None
     programme_description: str = ""
+    work_id: str = ""
 
 
 def provenance_fields(meta: dict) -> dict[str, str]:
@@ -491,6 +492,12 @@ def load_documents() -> list[Document]:
                 speaker_status="not-speech",
             ))
         docs = apply_guest_catalog(docs)
+    works = ROOT / "catalog/works.json"
+    editions = {e["url"]: w["work_id"] for w in json.loads(works.read_bytes())["works"]
+                for e in w["editions"]} if works.is_file() else {}
+    for doc in docs:
+        base = doc.source_url.split("&t=")[0]
+        doc.work_id = editions.get(base) or editions.get(doc.source_family) or doc.source_family or doc.source_id
     return docs
 
 
@@ -936,6 +943,7 @@ def search_documents(documents: list[Document], query: str, top: int = 8) -> lis
                 "relevance_score": round(value, 1),
                 "id": doc.id,
                 "source_id": doc.source_id,
+                "work_id": doc.work_id or doc.source_family or doc.source_id,
                 "title": doc.title,
                 "section": doc.section,
                 "source_type": doc.source_type,
