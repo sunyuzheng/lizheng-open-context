@@ -1,5 +1,9 @@
 # 更新记录
 
+## 2026-12-20 两位嘉宾的简介
+
+[毕树超](https://www.lizheng.ai/guests/shuchao-bi)和[田渊栋](https://www.lizheng.ai/guests/tian-yuandong)的目录简介换成现在的身份：毕树超在 Meta 超级智能实验室，此前联合创办 YouTube Shorts、在 OpenAI 负责多模态后训练；田渊栋是 Recursive Superintelligence 联合创始人，此前是 Meta FAIR 研究总监。节目里当时怎样介绍他们，仍按节目和年份原样保留。
+
 ## 2026-12-19 社区回放、文章和视频
 
 [梁津晶演示 Orca 的直播](https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218)里，她讲了 9 月的 400 个任务怎么算、12 月为什么降到 100 个，以及接下来想把什么交给 bot。[带说话人的文字稿节选](corpus/dialogues/dialogue-circle-39507587.json)沿用社区原片时间。看 [YouTube 版](https://www.youtube.com/watch?v=cNn7L4-tmKs)时，两个版本的进度条略有差异。
