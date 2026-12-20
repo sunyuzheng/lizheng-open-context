@@ -2,17 +2,24 @@
 
 # 社区帖子与评论
 
-立正在超线性学院（Superlinear Academy）发布的 294 篇帖子和 362 条评论，按发布时间从新到旧排列。收录的第一方文字采用[CC BY 4.0](../LICENSES/CC-BY-4.0.txt)。节选另有标注，文中第三方引文保留原权利。
+立正在超线性学院（Superlinear Academy）发布的 301 篇帖子和 362 条评论，按发布时间从新到旧排列。收录的第一方文字采用[CC BY 4.0](../LICENSES/CC-BY-4.0.txt)。节选另有标注，文中第三方引文保留原权利。
 
-- **会员空间**：103 篇原帖发在需要会员的空间，作者已授权开放这些帖子的正文；同一页面上其他成员的内容不在这里。
+- **会员空间**：106 篇原帖发在需要会员的空间，作者已授权开放这些帖子的正文；同一页面上其他成员的内容不在这里。
 - **机器可读**：[catalog/community-posts.jsonl](../catalog/community-posts.jsonl) · [catalog/community-comments.jsonl](../catalog/community-comments.jsonl)
 
 ## 帖子
 
-### 2026（189 篇）
+### 2026（196 篇）
 
 | 日期 | 标题 | 空间 | 原帖 |
 | --- | --- | --- | --- |
+| 2026-12-19 | [Orca CEO梁津晶直播回放：400个AI降到100个，硅谷高手到底怎么用AI？](../corpus/community-posts/20261219-orca-jinjing-live-20261218-39507587.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218) |
+| 2026-12-19 | [年薪几十万的本事，发到网上只有三个赞｜流量的形状](../corpus/community-posts/20261219-traffic-shape-20261218-39499642.md) | Main Community · 原文节选 · 会员空间 | [原帖](https://www.superlinear.academy/c/main/traffic-shape-20261218) |
+| 2026-12-17 | [第一性原理到底是什么？从一只酒精炉和一块硬盘说起](../corpus/community-posts/20261217-first-principles-tea-39468122.md) | Main Community · 原文节选 · 会员空间 | [原帖](https://www.superlinear.academy/c/main/first-principles-tea) |
+| 2026-12-16 | [如何在AI帮助下，稳定产出九十分的战略分析报告](../corpus/community-posts/20261216-strategy-analysis-39426430.md) | Knowledge Bank | [原帖](https://www.superlinear.academy/c/ai-resources/strategy-analysis) |
+| 2026-12-15 | [你是想赚钱，还是想找点刺激？](../corpus/community-posts/20261215-making-money-is-boring-20261215-39388088.md) | Main Community · 原文节选 · 会员空间 | [原帖](https://www.superlinear.academy/c/main/making-money-is-boring-20261215) |
+| 2026-12-12 | [产品做出来了，怎么卖？｜屠龙大师课回放](../corpus/community-posts/20261212-yang-ying-masterclass-highlights-39295899.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/yang-ying-masterclass-highlights) |
+| 2026-12-12 | [10万次互动，第一眼该看哪一条？我用三个AI模型接力做社区地图](../corpus/community-posts/20261212-city-data-visualization-39287531.md) | Share Your Projects | [原帖](https://www.superlinear.academy/c/share-your-projects/city-data-visualization) |
 | 2026-12-11 | [下十年如何布局？打工，是一个巨大的时代红利](../corpus/community-posts/20261211-next-decade-20261210-39273026.md) | Main Community · 原文节选 · 会员空间 | [原帖](https://www.superlinear.academy/c/main/next-decade-20261210) |
 | 2026-12-11 | [通用具身智能，我给的概率不到1%：AI能取代的，是语言说得清的那部分](../corpus/community-posts/20261211-embodied-ai-under-one-percent-39271709.md) | Knowledge Bank | [原帖](https://www.superlinear.academy/c/ai-resources/embodied-ai-under-one-percent) |
 | 2026-12-09 | [ChatGPT做广告但豆包很克制，是因为字节跳动真的懂广告](../corpus/community-posts/20261209-chatgpt-ads-banner-39200502.md) | Knowledge Bank | [原帖](https://www.superlinear.academy/c/ai-resources/chatgpt-ads-banner) |

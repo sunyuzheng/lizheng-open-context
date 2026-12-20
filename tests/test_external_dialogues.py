@@ -98,6 +98,27 @@ class ExternalDialogueTests(unittest.TestCase):
         self.assertEqual(self.check()[1], [])
         self.assertEqual(self.documents()[0].source_type, "audio-transcript")
 
+    def test_hosted_channel_needs_the_exact_public_recording_and_catalog_speakers(self):
+        self.data["inclusion_authorization"] = policy.HOSTED_REPLAY
+        self.save()
+        self.assertIn("hosted_replay_binding_mismatch", self.check()[1][0])
+        identity, link = next(iter(guests.HOSTED_RECORDINGS.items()))
+        folder = self.root / "catalog"
+        folder.mkdir()
+        source = {"url": link, "source_id": link, "source_type": "circle"}
+        catalog = {"entities": [{"entity_id": "guest:test", "display_name": "嘉宾"}],
+                   "sources": [source], "appearances": [{"entity_id": "guest:test", "source_id": link}]}
+        (folder / "guests.json").write_text(json.dumps(catalog))
+        post = {"id": identity.removeprefix("dialogue-"), "url": link,
+                "space_slug": "recording", "source_visibility": "public"}
+        path = folder / "community-posts.jsonl"
+        path.write_text(json.dumps(post))
+        self.assertEqual(guests.appearance_participants(self.root)[identity],
+                         {"guest:test": "嘉宾", "yuzheng": "立正"})
+        for change in ({"source_visibility": "members-only"}, {"url": URL}, {"space_slug": "main"}):
+            path.write_text(json.dumps({**post, **change}))
+            self.assertNotIn(identity, guests.appearance_participants(self.root))
+
     def test_external_authorization_preserves_old_and_admits_exact_recent_request(self):
         for authorization in (policy.EXTERNAL_AUTHORIZATION, policy.RECENT_EXTERNAL_AUTHORIZATION,
                               policy.LIURUN_EXTERNAL_AUTHORIZATION):

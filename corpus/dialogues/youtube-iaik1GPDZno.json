@@ -1,0 +1,153 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-iaik1GPDZno",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-20T01:19:13.755384+00:00",
+  "published_at": "2026-12-17",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "8b670e92ae902fba6d8750b73eac19e87fe557f43270eee771c0262443f6b41c",
+    "caption_units_sha256": "697d93a1c29fae42a725ccb82f324bf129e7aa63a1e648fc96c90e6fa348f5ed",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "8b670e92ae902fba6d8750b73eac19e87fe557f43270eee771c0262443f6b41c",
+    "shorts_receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+    "unresolved_count": 12
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 27,
+  "source_family": "https://www.youtube.com/watch?v=iaik1GPDZno",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=iaik1GPDZno",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "一操作就赔钱？先翻翻你过去20次操作",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 3.808,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.028,
+      "text": "我给大家讲一个基于\n自己的命数的投资理念"
+    },
+    {
+      "end_seconds": 5.953,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.828,
+      "text": "什么叫基于自己的命\n数的投资理念呢？"
+    },
+    {
+      "end_seconds": 7.953,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.148,
+      "text": "像我的命数就是，一操作就赔钱"
+    },
+    {
+      "end_seconds": 11.428,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.408,
+      "text": "你怎么看？就是你就看\n你过去的10次操作"
+    },
+    {
+      "end_seconds": 13.413,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.448,
+      "text": "你看远一点，你看过去的20次操作"
+    },
+    {
+      "end_seconds": 16.533,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.608,
+      "text": "然后你看这些操作，\n最后带来的是让你赚钱了"
+    },
+    {
+      "end_seconds": 17.573,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.728,
+      "text": "还是赔钱了？"
+    },
+    {
+      "end_seconds": 20.148,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.688,
+      "text": "还是比如说你卖了一个股票，\n然后这个股票就涨了"
+    },
+    {
+      "end_seconds": 20.533,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.168,
+      "text": "对吧？"
+    },
+    {
+      "end_seconds": 22.708,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.648,
+      "text": "如果说你是这种人，\n就是你一操作就赔钱"
+    },
+    {
+      "end_seconds": 24.366,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.728,
+      "text": "那你就少操作吧"
+    },
+    {
+      "end_seconds": 27.326,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.561,
+      "text": "你就少操作嘛，就认命，\n然后少操作就好了"
+    }
+  ],
+  "video_id": "iaik1GPDZno",
+  "yuzheng_stance_weight": "not-evidence"
+}

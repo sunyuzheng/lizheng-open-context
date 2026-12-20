@@ -2,14 +2,16 @@
 
 # Knowledge Bank 目录
 
-超线性学院 Knowledge Bank 的 179 篇公开文章。立正本人的 42 篇有全文。收录节选的文章另有标注。其他作者的文章这里只列标题、作者、日期和链接，全文请到原站阅读，权利归原作者。
+超线性学院 Knowledge Bank 的 181 篇公开文章。立正本人的 43 篇有全文。收录节选的文章另有标注。其他作者的文章这里只列标题、作者、日期和链接，全文请到原站阅读，权利归原作者。
 
 机器可读：[catalog/knowledge-bank.jsonl](../catalog/knowledge-bank.jsonl)
 
-## 2026（45 篇）
+## 2026（47 篇）
 
 | 日期 | 标题 | 作者 | 全文 |
 | --- | --- | --- | --- |
+| 2026-12-16 | [如何在AI帮助下，稳定产出九十分的战略分析报告](https://www.superlinear.academy/c/ai-resources/strategy-analysis) | Yuzheng Sun | [全文](../corpus/community-posts/20261216-strategy-analysis-39426430.md) |
+| 2026-12-14 | [天天用AI，还是不敢放手、做完就吃灰？卡住你的地方不在AI里面｜AI Builders 2027](https://www.superlinear.academy/c/ai-resources/ai-builders-2027) | Yan Wang 鸭哥 | — |
 | 2026-12-11 | [通用具身智能，我给的概率不到1%：AI能取代的，是语言说得清的那部分](https://www.superlinear.academy/c/ai-resources/embodied-ai-under-one-percent) | Yuzheng Sun | [全文](../corpus/community-posts/20261211-embodied-ai-under-one-percent-39271709.md) |
 | 2026-12-09 | [ChatGPT做广告但豆包很克制，是因为字节跳动真的懂广告](https://www.superlinear.academy/c/ai-resources/chatgpt-ads-banner) | Yuzheng Sun | [全文](../corpus/community-posts/20261209-chatgpt-ads-banner-39200502.md) |
 | 2026-11-30 | [写字楼是下一个工厂：AI拿走的，是人最薄的那层智能](https://www.superlinear.academy/c/ai-resources/office-next-factory) | Yuzheng Sun | [全文](../corpus/community-posts/20261130-office-next-factory-38913632.md) |

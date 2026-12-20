@@ -2975,6 +2975,16 @@
       ]
     },
     {
+      "name": "曲凯",
+      "key": "曲凯",
+      "entity_ids": [
+        "guest:qu-kai"
+      ],
+      "kinds": [
+        "display"
+      ]
+    },
+    {
       "name": "曲晓音",
       "key": "曲晓音",
       "entity_ids": [
@@ -4381,6 +4391,12 @@
       {
         "name": "Microsoft (Former)",
         "key": "microsoftformer"
+      }
+    ],
+    "guest:qu-kai": [
+      {
+        "name": "42章经",
+        "key": "42章经"
       }
     ],
     "guest:qu-xiaoyin": [

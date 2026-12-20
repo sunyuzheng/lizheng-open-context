@@ -2,18 +2,20 @@
 
 # 立正主讲文字稿
 
-258 份单人主讲文字稿，按发布时间从新到旧排列。
+260 份单人主讲文字稿，按发布时间从新到旧排列。
 
 文字稿可直接阅读；会员视频的观看权限见原视频。
 
 [对谈索引](../index/dialogues.md) · [全部视频目录](../index/videos.md)
 
-## 2026（50 份）
+## 2026（52 份）
 
 | 日期 | 文字稿 | 视频 | 类型 |
 | --- | --- | --- | --- |
+| 2026-12-16 | [办活动能认识很多大佬，也比你想象中简单](../corpus/videos/20261216-ycTd-5FKin8.md) | [原视频](https://www.youtube.com/watch?v=ycTd-5FKin8) | 本人主讲 |
+| 2026-12-15 | [Orca核心功能，大多数人用不上，那它凭什么这么出圈？](../corpus/videos/20261215-Aydvogh7swE.md) | [原视频](https://www.youtube.com/watch?v=Aydvogh7swE) | 本人主讲 |
 | 2026-12-02 | [如何获得和保持财富自由?](../corpus/videos/20261202-N2_JRTa8bsA.md) | [原视频](https://www.youtube.com/watch?v=N2_JRTa8bsA) | 本人主讲 |
-| 2026-11-29 | [满屏都是AI做的垃圾，还要不要 build in public？](../corpus/videos/20261129-xVOkuX-cnTQ.md) | [原视频](https://www.youtube.com/watch?v=xVOkuX-cnTQ) | 本人主讲 |
+| 2026-11-29 | [任何人都能用AI做产品了，真Builder们应该如何脱颖而出？](../corpus/videos/20261129-xVOkuX-cnTQ.md) | [原视频](https://www.youtube.com/watch?v=xVOkuX-cnTQ) | 本人主讲 |
 | 2026-11-24 | [认清这件事，才能获得想要的结果](../corpus/videos/20261124-WBe_Ny4Nxt4.md) | [原视频](https://www.youtube.com/watch?v=WBe_Ny4Nxt4) | 本人主讲 |
 | 2026-11-20 | [ChatGPT大改版变成WorkBuddy？是大胆且高风险的决定](../corpus/videos/20261120-hmvUkQewwTA.md) | [原视频](https://www.youtube.com/watch?v=hmvUkQewwTA) | 本人主讲 |
 | 2026-11-19 | [Anthropic是下一张AI船票，还是历史最大资本泡沫？](../corpus/videos/20261119-tOCXPnwkT4s.md) | [原视频](https://www.youtube.com/watch?v=tOCXPnwkT4s) | 本人主讲 |

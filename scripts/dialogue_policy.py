@@ -10,7 +10,7 @@ from pathlib import Path
 import search
 from raw_turn_policy import digest, unknown_units, reviewed_policy, validate_external_units, validate_units, voice_policy
 from rights import REFERENCE_USE, RETAINED
-from validate_guest_catalog import CATALOG_FIELDS, appearance_participants, programme_participants, safe_file, url, video_id
+from validate_guest_catalog import CATALOG_FIELDS, HOSTED_RECORDINGS, appearance_participants, programme_participants, safe_file, url, video_id
 
 AUTHORIZATION = "maintainer-request-2026-10-10-dialogue-transcripts"
 INTERVIEW_AUTHORIZATION = "maintainer-request-2026-11-01-interview-evidence"
@@ -18,6 +18,7 @@ SHORTS_AUTHORIZATION = "maintainer-request-2026-11-12-public-shorts"
 EXTERNAL_AUTHORIZATION = "maintainer-request-2026-10-15-guest-podcasts"
 RECENT_EXTERNAL_AUTHORIZATION = "maintainer-request-2026-10-29-recent-guest-podcasts"
 LIURUN_EXTERNAL_AUTHORIZATION = "maintainer-request-2026-11-10-liurun-reading-club"
+HOSTED_REPLAY = "public-circle-replay-39507587"
 EXTERNAL_AUTHORIZATIONS = frozenset({
     EXTERNAL_AUTHORIZATION, RECENT_EXTERNAL_AUTHORIZATION, LIURUN_EXTERNAL_AUTHORIZATION,
 })
@@ -61,13 +62,18 @@ def validate_external_dialogue(root, row, participants, protected_ids=frozenset(
     if hashlib.sha256(path.read_bytes()).hexdigest() != row["sha256"]:
         raise ValueError("dialogue_snapshot_hash_mismatch")
     data = read_object(path)
+    hosted = data.get("inclusion_authorization") == HOSTED_REPLAY
+    if hosted != (identity in HOSTED_RECORDINGS) or (hosted and (
+            identity not in participants or HOSTED_RECORDINGS[identity] != row.get("source_url")
+            or data.get("rights_scope") != "third-party-reference")):
+        raise ValueError("hosted_replay_binding_mismatch")
     expected = {key: value for key, value in PROVENANCE.items()
                 if key not in {"source_type", "publisher", "inclusion_authorization", "license", "rights_scope"}}
     if (type(data.get("schema_version")) is not int or data["schema_version"] != 1 or data.get("id") != identity
             or "video_id" in data or any(data.get(key) != value for key, value in expected.items())
             or data.get("source_type") not in {"video-transcript", "audio-transcript"}
             or not isinstance(data.get("inclusion_authorization"), str)
-            or data["inclusion_authorization"] not in EXTERNAL_AUTHORIZATIONS
+            or (not hosted and data["inclusion_authorization"] not in EXTERNAL_AUTHORIZATIONS)
             or not isinstance(data.get("publisher"), str) or not data["publisher"].strip()
             or (data.get("rights_scope"), data.get("license")) not in {
                 ("publisher-authorized-transcript", REFERENCE_USE), ("third-party-reference", RETAINED)}

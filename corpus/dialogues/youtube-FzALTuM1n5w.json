@@ -1,0 +1,297 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-FzALTuM1n5w",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-20T01:19:13.755384+00:00",
+  "published_at": "2026-12-14",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "4178802a149e9cfc850993b2a0974cf9b469839db6bc19f4891cb1207b5ce567",
+    "caption_units_sha256": "fa7ba7eb74472c528c810cbb983ee29ac4924548eddad952edca459de55d6b01",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "4178802a149e9cfc850993b2a0974cf9b469839db6bc19f4891cb1207b5ce567",
+    "shorts_receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+    "unresolved_count": 28
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 60,
+  "source_family": "https://www.youtube.com/watch?v=FzALTuM1n5w",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=FzALTuM1n5w",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "高手用的工具你也有，为什么还是学不会？",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 3.393,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.068,
+      "text": "无论是学习、工作、\n学知识，还是学AI"
+    },
+    {
+      "end_seconds": 5.4879999999999995,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.508,
+      "text": "我们都要进入一个水下时代"
+    },
+    {
+      "end_seconds": 7.633,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.508,
+      "text": "水下其实一直都是最重要的一个东西"
+    },
+    {
+      "end_seconds": 9.328,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.908,
+      "text": "你看一个高手和一个普通人"
+    },
+    {
+      "end_seconds": 11.088,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.348,
+      "text": "是因为他们用的工具不一样吗？"
+    },
+    {
+      "end_seconds": 13.073,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.108,
+      "text": "不是，是因为高手\n本身很厉害，对吧？"
+    },
+    {
+      "end_seconds": 14.993,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.268,
+      "text": "然后你看不懂高手为\n什么厉害，为什么？"
+    },
+    {
+      "end_seconds": 17.233,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.108,
+      "text": "因为那个高手的厉害是水下的"
+    },
+    {
+      "end_seconds": 19.408,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.508,
+      "text": "所以从头到尾都是水下的东西更厉害"
+    },
+    {
+      "end_seconds": 21.393,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.428,
+      "text": "但是我们就要去，什么学历啊"
+    },
+    {
+      "end_seconds": 25.008,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.508,
+      "text": "然后这个A几啊、\n资产啊，去评判一个人"
+    },
+    {
+      "end_seconds": 27.451,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.028,
+      "text": "为什么？因为我们看不到水下的东西"
+    },
+    {
+      "end_seconds": 28.571,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.726,
+      "text": "然后之前呢"
+    },
+    {
+      "end_seconds": 31.931,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.606,
+      "text": "水上的东西是水下的东\n西的一个昂贵的信号"
+    },
+    {
+      "end_seconds": 33.771,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.966,
+      "text": "就是水上的东西也很昂贵"
+    },
+    {
+      "end_seconds": 36.286,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.055,
+      "text": "我们看到了一个人有水上的东西"
+    },
+    {
+      "end_seconds": 38.126,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.306,
+      "text": "就是他如果没有水下的东西"
+    },
+    {
+      "end_seconds": 39.791,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.146,
+      "text": "他是不会有水上的那个东西"
+    },
+    {
+      "end_seconds": 41.878,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.993,
+      "text": "当然，现在水上的东\n西这么便宜了，对吧？"
+    },
+    {
+      "end_seconds": 43.653,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.913,
+      "text": "就是AI可以生成任何水上的东西"
+    },
+    {
+      "end_seconds": 46.598,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.673,
+      "text": "只要你是水上的，只要能\n看见、能被语言描述出来"
+    },
+    {
+      "end_seconds": 48.278,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.713,
+      "text": "AI就可以直接给你生成出来"
+    },
+    {
+      "end_seconds": 49.573,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.313,
+      "text": "所以说，水上的东西不值钱了"
+    },
+    {
+      "end_seconds": 51.333,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.593,
+      "text": "水下的东西才是真的值钱的"
+    },
+    {
+      "end_seconds": 53.078,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.353,
+      "text": "你真的应该花时间、精力去学的"
+    },
+    {
+      "end_seconds": 54.293,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 53.273,
+      "text": "包括我们AI课程，对吧？"
+    },
+    {
+      "end_seconds": 57.958,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 54.313,
+      "text": "我们现在就强调告诉大家，\n你要看到这个水下的东西"
+    },
+    {
+      "end_seconds": 59.558,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 58.073,
+      "text": "然后我们会教你水下的东西"
+    }
+  ],
+  "video_id": "FzALTuM1n5w",
+  "yuzheng_stance_weight": "not-evidence"
+}

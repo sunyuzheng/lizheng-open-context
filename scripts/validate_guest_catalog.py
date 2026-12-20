@@ -248,10 +248,33 @@ def appearance_catalog(root):
     return rows
 
 
+# Only these individual public recordings may use Yuzheng as host. Do not
+# infer a host or a guest appearance merely from publication in Circle.
+HOSTED_RECORDINGS = {
+    "dialogue-circle-39507587": "https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218",
+}
+
+
 def appearance_participants(root):
-    """Guest appearances have their own people; they do not create interviewee pages."""
-    return {identity: {person["speaker_id"]: person["speaker_name"] for person in row["participants"]}
-            for identity, row in appearance_transcript_bindings(appearance_catalog(root)).items()}
+    """Separate guest appearances from explicitly bound, public hosted recordings."""
+    people = {identity: {person["speaker_id"]: person["speaker_name"] for person in row["participants"]}
+              for identity, row in appearance_transcript_bindings(appearance_catalog(root)).items()}
+    root = Path(root)
+    if not all((root / f"catalog/{name}").exists() for name in ("guests.json", "community-posts.jsonl")):
+        return people
+    catalog = strict_json(safe_file(root, "catalog/guests.json").read_bytes())
+    relation = programme_participants(catalog)
+    names = {e["entity_id"]: e["display_name"] for e in catalog["entities"]}
+    urls = {s["url"] for s in catalog["sources"] if s["source_type"] == "circle"}
+    posts = safe_file(root, "catalog/community-posts.jsonl").read_text(encoding="utf-8")
+    for post in map(strict_json, posts.splitlines()):
+        identity = "dialogue-" + post["id"]
+        link = HOSTED_RECORDINGS.get(identity)
+        if (link and link == post["url"] and link in urls and link in relation
+                and post.get("space_slug") == "recording" and post.get("source_visibility") == "public"):
+            require(identity not in people, "conflicting_hosted_and_guest_identity")
+            people[identity] = {"yuzheng": "立正", **{e: names[e] for e in relation[link]}}
+    return people
 
 
 def verify_raw_metadata(catalog, raw_records, external_participants=None):

@@ -40,6 +40,11 @@
         "guest": 0,
         "unresolved": 267
       }
+    },
+    {
+      "path": "corpus/dialogues/youtube-vsDo2MUE6Aw.json",
+      "sha256": "e0effb41b43603dff1342b6ae7d4981637a54bd7679806fd69f5166dbdb028c3",
+      "cue_count": 1133
     }
   ],
   "records": [
@@ -246,6 +251,76 @@
       "marker": "[这里讲的是2026年6月加入社区的办法，现在已经不同，已省略；现在怎么加入以超线性学院会员页为准]",
       "decided": "2026-12-04",
       "basis": "立正在分享结尾说买课才能进社区，另有一个限时免费加入的链接。2026-12-04 的会员页写的是免费社区“免费进”，页面上没有门槛、邀请码或限时的说法。"
+    },
+    {
+      "statement": "ai-builders-2027-introduction-cohorts",
+      "source_id": "youtube-vsDo2MUE6Aw",
+      "path": "corpus/dialogues/youtube-vsDo2MUE6Aw.json",
+      "first_unit": "cue-186",
+      "last_unit": "cue-187",
+      "start": "00:05:52",
+      "end": "00:05:54",
+      "cues": 2,
+      "words_sha256": "ab7e8e7df89e5e1d75027b5a7d28a8af25abd26df417eb4a11dc6eac796097b0",
+      "marker": "[口播中的班期数与本期公开简介不一致，已省略。班期数见课程官网。]",
+      "decided": "2026-12-19",
+      "basis": "发布者在本期视频简介里写明开了14期，与课程官网一致。"
+    },
+    {
+      "statement": "ai-builders-2027-introduction-bundle",
+      "source_id": "youtube-vsDo2MUE6Aw",
+      "path": "corpus/dialogues/youtube-vsDo2MUE6Aw.json",
+      "first_unit": "cue-1062",
+      "last_unit": "cue-1063",
+      "start": "00:33:38",
+      "end": "00:33:41",
+      "cues": 2,
+      "words_sha256": "68bba42bb978aecd39b627adfca4de27f5332997b3fa051eac9f8ce18cf9e39b",
+      "marker": "[此处课程数量已由视频画面更正，省略原口播。课程权益见课程官网。]",
+      "decided": "2026-12-19",
+      "basis": "33:31 至 34:34 的画面更正了课程数量，视频简介也写明现含三门课。"
+    },
+    {
+      "statement": "ai-builders-2027-introduction-retired-course",
+      "source_id": "youtube-vsDo2MUE6Aw",
+      "path": "corpus/dialogues/youtube-vsDo2MUE6Aw.json",
+      "first_unit": "cue-1068",
+      "last_unit": "cue-1068",
+      "start": "00:33:52",
+      "end": "00:33:52",
+      "cues": 1,
+      "words_sha256": "36312f7cfdb3bba419bad21bb6d8df7a2023edd0a490cba3c773e6651a314656",
+      "marker": "[此处提到的旧课已停更，已按画面更正省略。]",
+      "decided": "2026-12-19",
+      "basis": "同一张课件的红字说明旧课已停更，不能列为新学员购课所含课程。"
+    },
+    {
+      "statement": "ai-builders-2027-introduction-lifetime",
+      "source_id": "youtube-vsDo2MUE6Aw",
+      "path": "corpus/dialogues/youtube-vsDo2MUE6Aw.json",
+      "first_unit": "cue-1081",
+      "last_unit": "cue-1082",
+      "start": "00:34:11",
+      "end": "00:34:13",
+      "cues": 2,
+      "words_sha256": "002c7db2ac11954b1e29d0fb9f9a56500c752b8d9f8dbf4af963c12a114a0bc1",
+      "marker": "[这里重复了画面已更正的课程数量，原口播已省略。]",
+      "decided": "2026-12-19",
+      "basis": "34:13 的画面仍保留课程数量的红字更正。会员与自学课程的期限分别以官网为准。"
+    },
+    {
+      "statement": "ai-builders-2027-introduction-cny",
+      "source_id": "youtube-vsDo2MUE6Aw",
+      "path": "corpus/dialogues/youtube-vsDo2MUE6Aw.json",
+      "first_unit": "cue-1114",
+      "last_unit": "cue-1114",
+      "start": "00:35:11",
+      "end": "00:35:11",
+      "cues": 1,
+      "words_sha256": "b44f2c7fd907c2c70c0371a9612b1af92ff840b082f31211df174e9977b263f4",
+      "marker": "[此处人民币报价已由视频画面更正，原口播已省略。当前价格见课程官网。]",
+      "decided": "2026-12-19",
+      "basis": "35:09 至 35:46 的画面和本期公开简介都更正了人民币价格。"
     }
   ]
 }

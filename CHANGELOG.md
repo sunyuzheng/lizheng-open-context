@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-12-19 社区回放、文章和视频
+
+[梁津晶演示 Orca 的直播](https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218)里，她讲了 9 月的 400 个任务怎么算、12 月为什么降到 100 个，以及接下来想把什么交给 bot。[带说话人的文字稿节选](corpus/dialogues/dialogue-circle-39507587.json)沿用社区原片时间。看 [YouTube 版](https://www.youtube.com/watch?v=cNn7L4-tmKs)时，两个版本的进度条略有差异。
+
+本次收录七篇社区文字，含两篇公开回放伴读和三篇会员空间的作者文字节选。[屠龙大师课](https://www.superlinear.academy/c/recording/yang-ying-masterclass-highlights)保留公开案例与会员回放入口。另有鸭哥的 AI Builders 2027 文章，目录给出署名和原文链接。
+
+视频新增三条长片、九条带发布者字幕的 [Shorts](index/short-videos.md) 和上面的直播。[AI Builders 2027 视频](https://www.youtube.com/watch?v=vsDo2MUE6Aw)有五处口播与画面或发布说明不符，文字稿在原位置标明省略。当前课程安排请查[课程官网](https://ai-builders.com/curriculum)。
+
 ## 2026-12-11 社区新文、访谈和课程页
 
 新增八篇社区文字，其中两篇来自已授权的会员空间，五篇以节选收录。可以从[播客修音复盘](corpus/community-posts/20261208-podcast-audio-rescue-39147410.md)、[广告与 AI 助手](corpus/community-posts/20261209-chatgpt-ads-banner-39200502.md)和[通用具身智能](corpus/community-posts/20261211-embodied-ai-under-one-percent-39271709.md)读起。乌素主持的《提钱退休》进入做客目录，导读回指[社区回放](https://www.superlinear.academy/c/recording/wusu-lizheng-intensity)和[小宇宙节目主页](https://www.xiaoyuzhoufm.com/podcast/6415b15cad5adecf3188c96f)。

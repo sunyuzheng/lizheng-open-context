@@ -2,25 +2,38 @@
 
 # 视频目录
 
-立正 YouTube 频道「课代表立正」的 968 条视频，按发布时间从新到旧排列。其中 901 条有字幕全文或对谈原稿：
+立正 YouTube 频道「课代表立正」的 981 条视频，按发布时间从新到旧排列。其中 913 条有字幕全文或对谈原稿：
 
 | 类型 | 数量 | 字幕的许可 |
 | --- | ---: | --- |
-| 本人主讲（含 3 条早先收录的会员视频） | 213 | [CC BY 4.0](../LICENSES/CC-BY-4.0.txt) |
+| 本人主讲（含 3 条早先收录的会员视频） | 215 | [CC BY 4.0](../LICENSES/CC-BY-4.0.txt) |
 | 会员 · 本人主讲 | 45 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
 | 会员 · 对话 | 170 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；嘉宾的话归嘉宾本人 |
 | 公开 · 对话 | 9 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；嘉宾的话归嘉宾本人 |
-| 对谈原稿 | 464 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；逐句保留时间码，说话人待核，嘉宾的话归嘉宾本人 |
-| 只有目录 | 67 | 没有字幕全文；标题、日期和链接按[CC0 1.0](../LICENSES/CC0-1.0.txt)开放 |
+| 对谈原稿 | 474 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；逐句保留时间码，说话人待核，嘉宾的话归嘉宾本人 |
+| 只有目录 | 68 | 没有字幕全文；标题、日期和链接按[CC0 1.0](../LICENSES/CC0-1.0.txt)开放 |
 
 会员视频需要频道会员才能观看，字幕文字已获授权开放。「会员 · 本人主讲」经人工核对只有立正一人讲述；「会员 · 对话」和「公开 · 对话」里嘉宾、主持人和提问者的话归他们本人。「公开 · 对话」是立正 2026-10-04 指定收录的、塑造他价值观的几场公开对话，这些对话里他本人的话另见[塑造价值观的对话](../index/values-conversations.md)。「对谈原稿」是结构化的公开对谈逐字稿，见[对谈原文目录](../index/dialogues.md)。「只有目录」是还没有收录文字的视频。
 
 机器可读：[catalog/videos.jsonl](../catalog/videos.jsonl)
 
-## 2026（275 条）
+## 2026（288 条）
 
 | 日期 | 视频 | 字幕 | 类型 |
 | --- | --- | --- | --- |
+| 2026-12-20 | [创业比打工风险更大？我看的是另一种风险](https://www.youtube.com/watch?v=9nyJhlu_tGA) | [原稿](../corpus/dialogues/youtube-9nyJhlu_tGA.json) | 对谈原稿 |
+| 2026-12-19 | [【直播】Orca CEO梁津晶现场演示：硅谷AI高手如何调度数百个AI为自己工作](https://www.youtube.com/watch?v=cNn7L4-tmKs) | — | 只有目录 |
+| 2026-12-19 | [别只问“程序员还有什么出路”，先放下这个身份](https://www.youtube.com/watch?v=sm9QlmP7wKA) | [原稿](../corpus/dialogues/youtube-sm9QlmP7wKA.json) | 对谈原稿 |
+| 2026-12-18 | [2027，拉开差距的是AI之外的3种能力](https://www.youtube.com/watch?v=vsDo2MUE6Aw) | [原稿](../corpus/dialogues/youtube-vsDo2MUE6Aw.json) | 对谈原稿 |
+| 2026-12-18 | [孩子还要学编程吗？先把写代码和软件工程分开](https://www.youtube.com/watch?v=1R3sZ316GGk) | [原稿](../corpus/dialogues/youtube-1R3sZ316GGk.json) | 对谈原稿 |
+| 2026-12-17 | [一操作就赔钱？先翻翻你过去20次操作](https://www.youtube.com/watch?v=iaik1GPDZno) | [原稿](../corpus/dialogues/youtube-iaik1GPDZno.json) | 对谈原稿 |
+| 2026-12-16 | [办活动能认识很多大佬，也比你想象中简单](https://www.youtube.com/watch?v=ycTd-5FKin8) | [全文](../corpus/videos/20261216-ycTd-5FKin8.md) | 本人主讲 |
+| 2026-12-16 | [博主晒的AI工作台，录完视频第二天还会打开吗？](https://www.youtube.com/watch?v=rPF9CRxgNIU) | [原稿](../corpus/dialogues/youtube-rPF9CRxgNIU.json) | 对谈原稿 |
+| 2026-12-15 | [Orca核心功能，大多数人用不上，那它凭什么这么出圈？](https://www.youtube.com/watch?v=Aydvogh7swE) | [全文](../corpus/videos/20261215-Aydvogh7swE.md) | 本人主讲 |
+| 2026-12-15 | [作为一个 OpenAI 股东，我为什么反而劝你别对 Skydive 大惊小怪？](https://www.youtube.com/watch?v=-kWUhJ26rBc) | [原稿](../corpus/dialogues/youtube--kWUhJ26rBc.json) | 对谈原稿 |
+| 2026-12-14 | [高手用的工具你也有，为什么还是学不会？](https://www.youtube.com/watch?v=FzALTuM1n5w) | [原稿](../corpus/dialogues/youtube-FzALTuM1n5w.json) | 对谈原稿 |
+| 2026-12-13 | [不要担心被AI蒸馏：写Skill是为你自己](https://www.youtube.com/watch?v=BI2nTwYptcE) | [原稿](../corpus/dialogues/youtube-BI2nTwYptcE.json) | 对谈原稿 |
+| 2026-12-12 | [AI生成一堆自己不看，却让别人替你判断？](https://www.youtube.com/watch?v=pq4MP6SGMsY) | [原稿](../corpus/dialogues/youtube-pq4MP6SGMsY.json) | 对谈原稿 |
 | 2026-12-11 | [AI时代如何上岸？：一个天天海投，一个让招聘方找上门，一个面试前先把活干一遍](https://www.youtube.com/watch?v=xzZOJWUoB0o) | — | 只有目录 · 会员视频 |
 | 2026-12-11 | [任务开到几百个，怎么找回三天前做的那个？｜Orca CEO津晶](https://www.youtube.com/watch?v=fCmNXNBwNnw) | [原稿](../corpus/dialogues/youtube-fCmNXNBwNnw.json) | 对谈原稿 |
 | 2026-12-11 | [先写一篇你自己觉得值100美元的文章，再谈AI自动化](https://www.youtube.com/watch?v=5sSiWhpB1So) | — | 只有目录 |
@@ -44,11 +57,11 @@
 | 2026-12-02 | [OpenRouter 上，Google 反超了 Anthropic。换模型真有这么容易？](https://www.youtube.com/watch?v=LTNpXVz3UVo) | [原稿](../corpus/dialogues/youtube-LTNpXVz3UVo.json) | 对谈原稿 |
 | 2026-12-02 | [如何获得和保持财富自由?](https://www.youtube.com/watch?v=N2_JRTa8bsA) | [全文](../corpus/videos/20261202-N2_JRTa8bsA.md) | 本人主讲 |
 | 2026-12-02 | [月薪最危险的错觉：以为它会一直发下去](https://www.youtube.com/watch?v=Z8EnjilKFzk) | [原稿](../corpus/dialogues/youtube-Z8EnjilKFzk.json) | 对谈原稿 |
-| 2026-12-02 | [（限时公开）从不婚主义到两年半生俩娃：AI时代的终极焦虑解药](https://www.youtube.com/watch?v=5_D-Vp58UtM) | — | 只有目录 |
+| 2026-12-02 | [（限时公开）生了两个娃，我再也卷不过别人，钱反而来了](https://www.youtube.com/watch?v=5_D-Vp58UtM) | — | 只有目录 · 会员视频 |
 | 2026-12-01 | [AI产品还没开始演示，用户就走了：问题在哪？](https://www.youtube.com/watch?v=-S66GfzcnyE) | [原稿](../corpus/dialogues/youtube--S66GfzcnyE.json) | 对谈原稿 |
 | 2026-11-30 | [老板一旦陷入两难，信任是怎么被消耗掉的？](https://www.youtube.com/watch?v=8dg29IHxgIc) | [原稿](../corpus/dialogues/youtube-8dg29IHxgIc.json) | 对谈原稿 |
 | 2026-11-29 | [9块9引流课是通用做法，为什么我偏偏不做？](https://www.youtube.com/watch?v=lgvoGnU1XbI) | [原稿](../corpus/dialogues/youtube-lgvoGnU1XbI.json) | 对谈原稿 |
-| 2026-11-29 | [满屏都是AI做的垃圾，还要不要 build in public？](https://www.youtube.com/watch?v=xVOkuX-cnTQ) | [全文](../corpus/videos/20261129-xVOkuX-cnTQ.md) | 本人主讲 |
+| 2026-11-29 | [任何人都能用AI做产品了，真Builder们应该如何脱颖而出？](https://www.youtube.com/watch?v=xVOkuX-cnTQ) | [全文](../corpus/videos/20261129-xVOkuX-cnTQ.md) | 本人主讲 |
 | 2026-11-28 | [只听课、记知识点，为什么还是学不好AI？](https://www.youtube.com/watch?v=3DanVhDsQ9E) | [原稿](../corpus/dialogues/youtube-3DanVhDsQ9E.json) | 对谈原稿 |
 | 2026-11-27 | [我持有OpenAI的股票，为什么却不希望它一家独大？](https://www.youtube.com/watch?v=GHR-O8O6C5w) | [原稿](../corpus/dialogues/youtube-GHR-O8O6C5w.json) | 对谈原稿 |
 | 2026-11-26 | [不再找一堆理由：想做的事，我开始立刻去做](https://www.youtube.com/watch?v=xjkdaQlnhfs) | [原稿](../corpus/dialogues/youtube-xjkdaQlnhfs.json) | 对谈原稿 |

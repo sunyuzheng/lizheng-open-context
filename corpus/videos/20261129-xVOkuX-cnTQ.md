@@ -1,6 +1,6 @@
 ---
 id: "youtube-xVOkuX-cnTQ"
-title: "满屏都是AI做的垃圾，还要不要 build in public？"
+title: "任何人都能用AI做产品了，真Builder们应该如何脱颖而出？"
 author: "Yuzheng Sun"
 source_type: "video-transcript"
 source_url: "https://www.youtube.com/watch?v=xVOkuX-cnTQ"
@@ -16,7 +16,7 @@ transcript_text_review_status: "text-reviewed"
 transcript_audio_review_status: "not-listened"
 transcript_structure_status: "passed"
 transcript_precision_review_status: "not-certified"
-snapshot_at: "2026-12-03T01:07:54+00:00"
+snapshot_at: "2026-12-20T01:24:36+00:00"
 publisher: "Yuzheng Sun"
 original_author: "Yuzheng Sun"
 content_origin: "yuzheng-spoken-source"
@@ -33,7 +33,7 @@ source_context: "Public presentation; quoted or discussed community material is 
 > Attribution / 归属：立正主讲内容的转录；只将他本人明确表达的判断归给他。朗读、转述的社区文章、提问、案例与引文仍归原作者；同一人说出口不等于同一人创作。未标明引文作者时保持未知，以原视频与时间码为准。
 <!-- provenance:end -->
 
-# 满屏都是AI做的垃圾，还要不要 build in public？
+# 任何人都能用AI做产品了，真Builder们应该如何脱颖而出？
 
 > [观看原视频](https://www.youtube.com/watch?v=xVOkuX-cnTQ) · 字幕状态：`publisher-captions`。字幕文字已复核；未逐字听校，请以原视频为准。许可不覆盖发言中引用的第三方材料。
 

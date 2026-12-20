@@ -1,0 +1,819 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-rPF9CRxgNIU",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-20T01:19:13.755384+00:00",
+  "published_at": "2026-12-16",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "7c37696766160ca70faaaf14b7ab36a6b7f734a6de3ccafbc35010c922c179ae",
+    "caption_units_sha256": "7f64c5b1ed084492f6d6bbae23625cac71f85beeb99f8ba399d546e8c0e90676",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "7c37696766160ca70faaaf14b7ab36a6b7f734a6de3ccafbc35010c922c179ae",
+    "shorts_receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+    "unresolved_count": 86
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 129,
+  "source_family": "https://www.youtube.com/watch?v=rPF9CRxgNIU",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=rPF9CRxgNIU",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "博主晒的AI工作台，录完视频第二天还会打开吗？",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.6,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.0,
+      "text": "我发现很多自媒体博主"
+    },
+    {
+      "end_seconds": 3.0,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.6,
+      "text": "尤其是中文的自媒体博主"
+    },
+    {
+      "end_seconds": 4.967,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.0,
+      "text": "他们有一个「工作台」的概念"
+    },
+    {
+      "end_seconds": 6.267,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.967,
+      "text": "这个工作台的概念"
+    },
+    {
+      "end_seconds": 7.4,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.267,
+      "text": "典型是一个"
+    },
+    {
+      "end_seconds": 8.7,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.4,
+      "text": "不太会使用AI"
+    },
+    {
+      "end_seconds": 11.167,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.7,
+      "text": "又要装作自己会使用AI的人"
+    },
+    {
+      "end_seconds": 12.567,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.167,
+      "text": "做出来的概念"
+    },
+    {
+      "end_seconds": 14.2,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.567,
+      "text": "当然了，有小部分的工作台"
+    },
+    {
+      "end_seconds": 15.167,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.2,
+      "text": "确实有用"
+    },
+    {
+      "end_seconds": 16.367,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.167,
+      "text": "不能一棒子打死所有人"
+    },
+    {
+      "end_seconds": 17.433,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.367,
+      "text": "但是绝大多数的工作台"
+    },
+    {
+      "end_seconds": 18.8,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.433,
+      "text": "我相信这些博主们"
+    },
+    {
+      "end_seconds": 20.567,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.8,
+      "text": "自己都不会日常使用的"
+    },
+    {
+      "end_seconds": 21.167,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.567,
+      "text": "为什么？"
+    },
+    {
+      "end_seconds": 23.0,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.167,
+      "text": "因为真正有效地使用AI"
+    },
+    {
+      "end_seconds": 24.133,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.0,
+      "text": "就是两个方法"
+    },
+    {
+      "end_seconds": 26.1,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.133,
+      "text": "第一个，尽量把这个Agent"
+    },
+    {
+      "end_seconds": 26.9,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 26.1,
+      "text": "做成一个Loop"
+    },
+    {
+      "end_seconds": 28.267,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 26.9,
+      "text": "让它自己去做"
+    },
+    {
+      "end_seconds": 29.6,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.267,
+      "text": "从头到尾，把你所有的事"
+    },
+    {
+      "end_seconds": 30.567,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 29.6,
+      "text": "全都做完了"
+    },
+    {
+      "end_seconds": 32.3,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.567,
+      "text": "那第二个呢？"
+    },
+    {
+      "end_seconds": 34.733,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.3,
+      "text": "你把整个上下文基础设施做好"
+    },
+    {
+      "end_seconds": 36.3,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.733,
+      "text": "然后你用尽量少的话"
+    },
+    {
+      "end_seconds": 38.1,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.3,
+      "text": "让AI从头到尾"
+    },
+    {
+      "end_seconds": 39.0,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.1,
+      "text": "把你这个东西做好"
+    },
+    {
+      "end_seconds": 40.1,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.0,
+      "text": "然后在这个过程中"
+    },
+    {
+      "end_seconds": 41.1,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.1,
+      "text": "需要提高质量，是吧？"
+    },
+    {
+      "end_seconds": 42.167,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.1,
+      "text": "你要和AI协作"
+    },
+    {
+      "end_seconds": 43.7,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.167,
+      "text": "你就去跟AI协作就好了"
+    },
+    {
+      "end_seconds": 45.267,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.7,
+      "text": "那工作台的形式呢"
+    },
+    {
+      "end_seconds": 46.767,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 45.267,
+      "text": "无非就是一个dashboard"
+    },
+    {
+      "end_seconds": 47.933,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.767,
+      "text": "就是有很多数据"
+    },
+    {
+      "end_seconds": 49.967,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 47.933,
+      "text": "然后看上去有很多项目"
+    },
+    {
+      "end_seconds": 51.233,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.967,
+      "text": "你还可以操作"
+    },
+    {
+      "end_seconds": 52.467,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.233,
+      "text": "这里有两个问题"
+    },
+    {
+      "end_seconds": 54.0,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.467,
+      "text": "第一，你成为了AI的瓶颈"
+    },
+    {
+      "end_seconds": 56.133,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 54.0,
+      "text": "本来AI自己就能把这件事做完"
+    },
+    {
+      "end_seconds": 57.3,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 56.133,
+      "text": "你会想方设法撬动AI"
+    },
+    {
+      "end_seconds": 58.6,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 57.3,
+      "text": "去完成更多的事情"
+    },
+    {
+      "end_seconds": 59.333,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 58.6,
+      "text": "现在呢"
+    },
+    {
+      "end_seconds": 61.2,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 59.333,
+      "text": "AI要往下一步推进的时候"
+    },
+    {
+      "end_seconds": 62.467,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 61.2,
+      "text": "就需要去等你的反馈"
+    },
+    {
+      "end_seconds": 64.967,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 62.467,
+      "text": "这就把你变成了AI的瓶颈"
+    },
+    {
+      "end_seconds": 66.733,
+      "id": "cue-46",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 64.967,
+      "text": "没有撬动AI的杠杆"
+    },
+    {
+      "end_seconds": 68.333,
+      "id": "cue-47",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 66.733,
+      "text": "第二，你本来应该"
+    },
+    {
+      "end_seconds": 69.8,
+      "id": "cue-48",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 68.333,
+      "text": "跟AI好好协作"
+    },
+    {
+      "end_seconds": 71.2,
+      "id": "cue-49",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 69.8,
+      "text": "但你用这么一个固化的模式"
+    },
+    {
+      "end_seconds": 72.267,
+      "id": "cue-50",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 71.2,
+      "text": "去跟AI协作"
+    },
+    {
+      "end_seconds": 74.5,
+      "id": "cue-51",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 72.267,
+      "text": "你该给的这个任务的深层信息"
+    },
+    {
+      "end_seconds": 76.9,
+      "id": "cue-52",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 74.5,
+      "text": "反而没办法有效地给到AI"
+    },
+    {
+      "end_seconds": 78.8,
+      "id": "cue-53",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 76.9,
+      "text": "有一种工作台，可能是为了协作"
+    },
+    {
+      "end_seconds": 79.933,
+      "id": "cue-54",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 78.8,
+      "text": "比如说，我有一个老板"
+    },
+    {
+      "end_seconds": 81.6,
+      "id": "cue-55",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 79.933,
+      "text": "下面有好多人在跟我工作"
+    },
+    {
+      "end_seconds": 83.2,
+      "id": "cue-56",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 81.6,
+      "text": "然后，下面这些人"
+    },
+    {
+      "end_seconds": 84.867,
+      "id": "cue-57",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 83.2,
+      "text": "把他们的工作做完了以后"
+    },
+    {
+      "end_seconds": 86.1,
+      "id": "cue-58",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 84.867,
+      "text": "我老板的AI工作台"
+    },
+    {
+      "end_seconds": 88.467,
+      "id": "cue-59",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 86.1,
+      "text": "就能帮大家协作"
+    },
+    {
+      "end_seconds": 90.0,
+      "id": "cue-60",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 88.467,
+      "text": "短期内，这有道理"
+    },
+    {
+      "end_seconds": 91.133,
+      "id": "cue-61",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 90.0,
+      "text": "但是长期的话呢？"
+    },
+    {
+      "end_seconds": 93.8,
+      "id": "cue-62",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 91.133,
+      "text": "如果从一个AI原生组织去考虑"
+    },
+    {
+      "end_seconds": 95.1,
+      "id": "cue-63",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 93.8,
+      "text": "你应该想方设法"
+    },
+    {
+      "end_seconds": 96.367,
+      "id": "cue-64",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 95.1,
+      "text": "让你的所有人"
+    },
+    {
+      "end_seconds": 97.467,
+      "id": "cue-65",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 96.367,
+      "text": "都变成一个Loop"
+    },
+    {
+      "end_seconds": 98.8,
+      "id": "cue-66",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 97.467,
+      "text": "把完整的工作交给他"
+    },
+    {
+      "end_seconds": 99.7,
+      "id": "cue-67",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 98.8,
+      "text": "尽量减少"
+    },
+    {
+      "end_seconds": 101.3,
+      "id": "cue-68",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 99.7,
+      "text": "人和人之间的协作"
+    },
+    {
+      "end_seconds": 103.367,
+      "id": "cue-69",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 101.3,
+      "text": "你的效率才会有比较大的提升"
+    },
+    {
+      "end_seconds": 105.067,
+      "id": "cue-70",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 103.733,
+      "text": "然后，为什么工作台这么火呢？"
+    },
+    {
+      "end_seconds": 105.867,
+      "id": "cue-71",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 105.067,
+      "text": "我觉得很多人"
+    },
+    {
+      "end_seconds": 106.933,
+      "id": "cue-72",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 105.867,
+      "text": "从来没当过老板"
+    },
+    {
+      "end_seconds": 108.733,
+      "id": "cue-73",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 106.933,
+      "text": "所以他脑子里边YY了老板"
+    },
+    {
+      "end_seconds": 110.9,
+      "id": "cue-74",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 108.733,
+      "text": "或者说他之前就很喜欢"
+    },
+    {
+      "end_seconds": 112.1,
+      "id": "cue-75",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 110.9,
+      "text": "这种汇报啊"
+    },
+    {
+      "end_seconds": 113.167,
+      "id": "cue-76",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 112.1,
+      "text": "上下请示啊"
+    },
+    {
+      "end_seconds": 114.133,
+      "id": "cue-77",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 113.167,
+      "text": "这种fake work"
+    },
+    {
+      "end_seconds": 115.7,
+      "id": "cue-78",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 114.133,
+      "text": "大家就应该从fake work"
+    },
+    {
+      "end_seconds": 117.867,
+      "id": "cue-79",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 115.7,
+      "text": "这样根深蒂固的习惯中走出来"
+    },
+    {
+      "end_seconds": 118.533,
+      "id": "cue-80",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 117.867,
+      "text": "去想好"
+    },
+    {
+      "end_seconds": 120.967,
+      "id": "cue-81",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 118.533,
+      "text": "怎么把这个任务高效地完成"
+    },
+    {
+      "end_seconds": 123.2,
+      "id": "cue-82",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 120.967,
+      "text": "怎么样撬动自己的智能杠杆"
+    },
+    {
+      "end_seconds": 124.567,
+      "id": "cue-83",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 123.2,
+      "text": "而不是要去沉浸在"
+    },
+    {
+      "end_seconds": 125.633,
+      "id": "cue-84",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 124.567,
+      "text": "点那些to-do"
+    },
+    {
+      "end_seconds": 126.733,
+      "id": "cue-85",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 125.633,
+      "text": "点那些待办清单"
+    },
+    {
+      "end_seconds": 128.367,
+      "id": "cue-86",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 126.733,
+      "text": "点那些AI工作台上"
+    }
+  ],
+  "video_id": "rPF9CRxgNIU",
+  "yuzheng_stance_weight": "not-evidence"
+}

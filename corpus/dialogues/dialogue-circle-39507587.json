@@ -1,0 +1,3667 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "duration_seconds": 8140.792,
+  "editorial_omissions": [
+    "开播前和收尾交流、涉及他人家庭的段落及一处待核转述未收录。"
+  ],
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "transcription-with-ai-text-review",
+  "id": "dialogue-circle-39507587",
+  "inclusion_authorization": "public-circle-replay-39507587",
+  "language": "zh",
+  "license": "LicenseRef-Original-Rights-Retained",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-20T01:20:55.998451+00:00",
+  "published_at": "2026-12-19T16:12:59.571Z",
+  "publisher": "YZ｜立正 / Superlinear Academy",
+  "quality": {
+    "ai_text_processing_verified": true,
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "original_source_sha256": "cf67b9da01c876c5e2751dc48a16a8360492f657a6835640850cbdde9baec88f",
+    "root_edit_review_verified": true,
+    "root_output_sha256": "faa487d4cacd73db273db15459012217a64d1c3525ddd225693e34ab275ad8d8",
+    "root_receipt_sha256": "b418d7af88f6173765c41d25ccf949099aa43b475643826ca43f4969a5fecfd7",
+    "unresolved_count": 1
+  },
+  "recorded_at": "2026-12-18",
+  "rights_scope": "third-party-reference",
+  "schema_version": 1,
+  "source_context": "12 月 18 日直播。时间和署名取自社区公开回放所附的带时间码整理稿，时间为社区版原片位置，不适用于 YouTube。口语有删节，逐字引用请核对原片。回答归各位发言者，嘉宾保留其发言权利。",
+  "source_family": "https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218",
+  "source_type": "video-transcript",
+  "source_url": "https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "display-only",
+  "title": "Orca CEO梁津晶直播回放：400个AI降到100个，硅谷高手到底怎么用AI？",
+  "transcript_quality": "ai-text-reviewed",
+  "transcript_source_kind": "faithful-text-review-copy",
+  "units": [
+    {
+      "end_seconds": 504,
+      "id": "dialogue-circle-39507587#cue-46",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 468,
+      "text": "好呀。那直接开始的话你就上demo吧。我稍稍做一下这个节目的介绍，还有大家都是谁，然后我们就开始。欢迎大家来到我们这次邀请Orca的CEO津晶，梁津晶来给我们分享一下，一方面Orca怎么使用、Orca的产品哲学，更重要的呢是跟大家有关的，就是通过津晶的分享，我们来看一下，这些AI高手们到底是怎么用AI的，因为Orca它从这个产品做出来就是为了服务这些AI的Power User。"
+    },
+    {
+      "end_seconds": 526,
+      "id": "dialogue-circle-39507587#cue-47",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 504,
+      "text": "我们上一个视频底下很多人当时在骂来着，就是说你怎么可以一下子用几百个Agents？那你是不是要你要造火星吗？对，大家觉得无法想象但是那个时候是9月份发的吧，现在已经12月了，反而Orca的热度是越来越高，然后很多人呢也意识到了Orca的用法是什么样子。"
+    },
+    {
+      "end_seconds": 543,
+      "id": "dialogue-circle-39507587#cue-48",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 526,
+      "text": "但是与此同时呢，其实还是有很多的这个争议或者说是大家不理解的地方，所以说我们也希望这次请津晶来跟我们就是展示一下她看到的这些人是怎么样使用AI的，为什么要使用Orca这样一个看上去很重很复杂的工具。这是我觉得的一个事情。"
+    },
+    {
+      "end_seconds": 548,
+      "id": "dialogue-circle-39507587#cue-49",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 543,
+      "text": "另外我们请来了四十二章经的主理人，是叫主理人可以吗，曲凯？"
+    },
+    {
+      "end_seconds": 549.76,
+      "id": "dialogue-circle-39507587#cue-50",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 548,
+      "text": "可以，没问题。"
+    },
+    {
+      "end_seconds": 571.77,
+      "id": "dialogue-circle-39507587#cue-51",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 550,
+      "text": "对，我看了曲凯非常多的节目，他在国内也采访了各个创业者，自己在这里边的洞见也非常深而且他也是做了很多AI方面的投资，也会关注这里边的技术进展。所以说他不光是一个采访者，他是更多的是就是了解这里边的foundation，然后去进行对话。"
+    },
+    {
+      "end_seconds": 588,
+      "id": "dialogue-circle-39507587#cue-52",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 572,
+      "text": "因为我自己投了津晶嘛，我觉得我有一些conflict of interest，所以请曲凯来问一些business方面的问题，就是从他的角度，他可能感兴趣的话题就是硅谷这边的这个发展，或者说Orca这家公司的发展等等。"
+    },
+    {
+      "end_seconds": 611,
+      "id": "dialogue-circle-39507587#cue-53",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 588,
+      "text": "另外一个鸭哥是我的技术合伙人，我们的AI课程主要就是鸭哥来教的。鸭哥是哥伦比亚大学的博士，他在前AI时代吧，就是每年手写几十万行代码，然后读上千篇论文，自己也发了四十多篇论文，所有的AI顶会都发过。他是一个做图像识别，然后后来做包括infra和这个各种AI都做很多。"
+    },
+    {
+      "end_seconds": 648,
+      "id": "dialogue-circle-39507587#cue-54",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 611,
+      "text": "他现在和我一起在教AI，他也是一个非常深度的AI使用者。很久很久以前吧，daily几十亿token这样去使用。他也发了文章，而且这个文章我前几天不是还那个还出了一个视频去讲嘛。他不认为使用这么多个agents是一个使用AI的有效方式，所以说我们也邀请鸭哥，来做一个critical的声音吧，就是替观众做一些嘴替，就是问一些观众可能会问的，或者说在脑子里边的问题，所以说我们这次的对话呢，也是为什么要做直播，就是希望给大家来一个最真实的，对吧？"
+    },
+    {
+      "end_seconds": 673,
+      "id": "dialogue-circle-39507587#cue-55",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 648,
+      "text": "然后是不绕弯子的直白的方式，直接的告诉大家就是真实的情况是什么样子。我们不需要去粉饰任何东西。然后对，那已经是一个够长的开始了。我们要不就请津晶你来给我们做一下demo吧，就share一下你的桌面。我这边想的是想先请你跟大家展示一下，就是第一次使用Orca的人是怎么用的，一个新手的体验。"
+    },
+    {
+      "end_seconds": 677.3,
+      "id": "dialogue-circle-39507587#cue-56",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 673,
+      "text": "然后再你是怎么样子去使用的。我们可以先从这儿开始。"
+    },
+    {
+      "end_seconds": 693,
+      "id": "dialogue-circle-39507587#cue-57",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 678,
+      "text": "可以，对，其实我也有一些就是大概的那个大概的可以讨论的话题，然后刚刚听到你的问题，可以把两者相结合一下，对，好。"
+    },
+    {
+      "end_seconds": 704.51,
+      "id": "dialogue-circle-39507587#cue-58",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 693,
+      "text": "太好了太好了，对，我们大家都非常欢迎，就是都提我们这是一个圆桌，我虽然是个主持人，那我只是串一下，大家非常欢迎去聊自己想聊的。行。"
+    },
+    {
+      "end_seconds": 706.188,
+      "id": "dialogue-circle-39507587#cue-59",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 705,
+      "text": "能看到我的屏幕吗？"
+    },
+    {
+      "end_seconds": 709,
+      "id": "dialogue-circle-39507587#cue-60",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 707,
+      "text": "可以的，可以的。好。"
+    },
+    {
+      "end_seconds": 735,
+      "id": "dialogue-circle-39507587#cue-61",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 709,
+      "text": "等一下我把我们的对话挪到另外一个桌面，这样我两边都能看到。OK，啊好，所以呢，其实我之前准备了一个小小的话题吧，然后Orca Team是怎么build Orca的，然后我是用英文写的，但是我会用就是中文把每一个就是流程给走一遍啊。"
+    },
+    {
+      "end_seconds": 752,
+      "id": "dialogue-circle-39507587#cue-62",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 735,
+      "text": "然后刚刚立正你也说到，就是第一个一个新的用户他是怎样用Orca的，就我要不我们就直接从第二个开始吧，因为我一开始想的是就是400个agents，我可以解释一下我们的400个agents。"
+    },
+    {
+      "end_seconds": 758.0,
+      "id": "dialogue-circle-39507587#cue-63",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 752,
+      "text": "你先解释，你先解释，我觉得这个确实是大家很好奇的问题，你就从你的这个第一个来吧。"
+    },
+    {
+      "end_seconds": 779.42,
+      "id": "dialogue-circle-39507587#cue-64",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 758,
+      "text": "哦，好的，对，我记得我们当时那个文章火了之后嘛，然后就有蛮多质疑声，讲那个400个agent，其实我觉得我当时说的那句话，它还挺有时效性的，为什么呢？因为这里我写了一点，就是400个agent，当时是9月份吧，我记得我们当时是9月份吧。"
+    },
+    {
+      "end_seconds": 804.45,
+      "id": "dialogue-circle-39507587#cue-65",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 780,
+      "text": "那个视频发出的时候，当时我确实是同时会跑400个Agent，为什么呢？因为我非常喜欢有一种叫LLM Council的一种流程，那个是Andrej Karpathy提出的，他的意思就是说你跑3到5个LLM，这3到5个它都做同一件一模一样的一件事情，然后它们之间互不干扰。"
+    },
+    {
+      "end_seconds": 828,
+      "id": "dialogue-circle-39507587#cue-66",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 806,
+      "text": "最后的话，然后你有一个这个council，有一个president，一个委员会，我也会有一个主席。主席就收集三这3到5个council的那个他们的方案，他就让这3到5个那个委员会又互相盲打分。最后再收集他们总的方案加互相的盲打分。"
+    },
+    {
+      "end_seconds": 852,
+      "id": "dialogue-circle-39507587#cue-67",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 828,
+      "text": "然后委员会不做评判，他就根据打分结果告诉你，这个是我评出来的最好的结果。所以我当时是非常all in这个council这种方式的。为什么呢？因为你做一个数学的分析就可以看出，比如说每家不同的最顶尖的LLM，它大概准确率是80%左右。"
+    },
+    {
+      "end_seconds": 872,
+      "id": "dialogue-circle-39507587#cue-68",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 852,
+      "text": "然后，如果你加上一个council的话，你其实是能把它的准确率提高到90%的，因为它可以互相的盲点不一样，以及同一个LLM它不同的round它的不同的跑的那一次它的盲点也不一样。这样的话，我做了一个数学的分析，它的概率是能，比如说从平均的80%能够提升到每一步90%。"
+    },
+    {
+      "end_seconds": 909,
+      "id": "dialogue-circle-39507587#cue-69",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 872,
+      "text": "就相当于我在没有新的最优的模型出来的时候，我已经做了一个最优的模型。但它比较agent heavy，我平均每一步都跑3到5个council。其实我算了一下，因为Orca的功能比较多，比如说一个功能也会检查五个不同的那个区域吧，比如说这个Windows上面兼不兼容，Linux上面兼不兼容，然后这样一相乘起来，就基本上以每一个feature就要15到25个agent同时跑，差不多你平摊下来400个，也就16个feature。"
+    },
+    {
+      "end_seconds": 938.49,
+      "id": "dialogue-circle-39507587#cue-70",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 909,
+      "text": "其实你如果看我们Orca的Shiplog，你其实看到我每天也就是几十个feature的Ship所以就是9月份当时的一个，这样的一个算法，很有趣的是，我现在其实卖了一个小关子，现在是12月份了，我们其实我的AI Agent总数其实同时跑的已经减少了很不少，我可以说大概就是100个。"
+    },
+    {
+      "end_seconds": 969,
+      "id": "dialogue-circle-39507587#cue-71",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 940,
+      "text": "其实有点反常识的，但原因是因为，我解释一下，因为就是最近的一些更加frontier的model，比如说6.3 Astra，它总体来说性价比非常高，它的准确率也很高。我发现基本上它能跟我之前，比如说跑那么多轮的council持平，就是说绝大多数的任务它并不需要我每一步都跑那么多council，一个就可以了。"
+    },
+    {
+      "end_seconds": 1006.84,
+      "id": "dialogue-circle-39507587#cue-72",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 969,
+      "text": "甚至它也不需要跑那么多轮，以前可能要跑上五轮，它才会就是叫Converge吧，就跑五轮它就没有问题了。现在基本上一两轮，它就已经能够converge到一个比较好的地方了，我现在唯一跑的council在最后那一个，就是要提交PR的时候，然后我还是不放心吧，然后我说那就Fable加Astra加Neon再加一个Opus，这样我来跑一个council，就这样都还不放心，那就没有办法了，对，所以呢，所以我总的agent数量其实是减少了很多的而且model它因为现在比较的，"
+    },
+    {
+      "end_seconds": 1037.34,
+      "id": "dialogue-circle-39507587#cue-73",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1007,
+      "text": "它比较的聪明呢，就是以前我会手动的给它就是分区，就说，哎，这几个区域你必须得检查，你仔细检查。现在model它自己就知道它大概会影响到哪些区，然后非常智能的，就相当于一个model能把很多的事情给解决了。所以我大概算了一下，可能我现在跑的agent，平均每小时吧，大概从400减少到了100个。"
+    },
+    {
+      "end_seconds": 1055,
+      "id": "dialogue-circle-39507587#cue-74",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1038,
+      "text": "鸭哥，你这儿没有问题，我这儿有一个问题先打断一下。你这100个agents肯定不是all equal的，对吧？不是all agents are equal。所以100个agents，你能不能大概分个类？给大家一个直观的理解，这100个agents你会怎么把它们分类？"
+    },
+    {
+      "end_seconds": 1057,
+      "id": "dialogue-circle-39507587#cue-75",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1055,
+      "text": "然后你会怎么样子去理解这100个agents？"
+    },
+    {
+      "end_seconds": 1079.69,
+      "id": "dialogue-circle-39507587#cue-76",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1057,
+      "text": "行，对，我一般的话，你看我这里写的，这100个agent是由几个bots和我来管理的，大部分的话是这种Bots它先管理这些所有的agent，然后到最后一步让我来review，然后如果我觉得不合格的话，Bots就接过去重新管理。"
+    },
+    {
+      "end_seconds": 1106.68,
+      "id": "dialogue-circle-39507587#cue-77",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1080,
+      "text": "怎么分类的话，大概是我想一下，是按流程分类的吧。第一步我还是会走，我看，design，这里可以写。很奇怪，突然一下不能写了。我不知道是不是因为我刚才接了一个Skydive，我让Skydive来试一下这个Excalidraw，然后现在他让我不能写了。"
+    },
+    {
+      "end_seconds": 1116.42,
+      "id": "dialogue-circle-39507587#cue-78",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1112,
+      "text": "你点一下上面那个文字的图标呢？"
+    },
+    {
+      "end_seconds": 1120,
+      "id": "dialogue-circle-39507587#cue-79",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1119,
+      "text": "还是没有办法写。"
+    },
+    {
+      "end_seconds": 1121,
+      "id": "dialogue-circle-39507587#cue-80",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 1120,
+      "text": "Interesting。"
+    },
+    {
+      "end_seconds": 1143.28,
+      "id": "dialogue-circle-39507587#cue-81",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1121,
+      "text": "对，因为我刚刚在想能不能live demo一个用Skydive来做Excalidraw，就比较酷。刚才试了一下确实可以，但是不知道为什么现在就没法写。没事，我口述。大概的话还是按职能划分的。第一就是有一轮design。"
+    },
+    {
+      "end_seconds": 1157,
+      "id": "dialogue-circle-39507587#cue-82",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1144,
+      "text": "一般design会用最smart的agent啊，如Fable和Astra，基本上看我哪个有usage我就会用哪个。然后如果是非常非常难的design，我一般会Fable Astra，也是用council的approach同时的design。"
+    },
+    {
+      "end_seconds": 1180,
+      "id": "dialogue-circle-39507587#cue-83",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1157,
+      "text": "然后完了之后呢，一般就是用Opus或者Hy的Neon有时候也会用Astra来做implement啊，再完了之后就会做几轮的review。现在review的话，就把console基本上减少到很少了，基本上一个Fable或者一个Astra，就是能做完大部分的review。"
+    },
+    {
+      "end_seconds": 1191.65,
+      "id": "dialogue-circle-39507587#cue-84",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1180,
+      "text": "然后到了最后一步，就会一个还是回到console的approach。然后同时几个review之后，然后给我PR差不多这样的分工。"
+    },
+    {
+      "end_seconds": 1206.459,
+      "id": "dialogue-circle-39507587#cue-85",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1193,
+      "text": "所以我理解一下，在整个并行的过程中，最关键的是使用多个agent进行design和进行review。至于implement，它可能是更多的是串行的，是这个意思吗？"
+    },
+    {
+      "end_seconds": 1238.93,
+      "id": "dialogue-circle-39507587#cue-86",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1209,
+      "text": "对，并行用得最多的是在做决定的那几个。因为大家都能看到，现在AI写代码是没有问题的，但是你让它design一个很好的system或者UI/UX，或者是那种跟你的产品的一些taste、品味比较相结合的AI还是Struggle，所以基本上那时间我们都会用上Console的这种approach。"
+    },
+    {
+      "end_seconds": 1263.58,
+      "id": "dialogue-circle-39507587#cue-87",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1239,
+      "text": "理解。然后，在这里面我们很容易能看到有一个瓶颈，在这里面60%的情况是human加上bot，人和bot之间的沟通是一个非常大的瓶颈。我的理解是我们是通过Console的概念来解决这个瓶颈的，比如会有一个汇总的agent把它变成容易理解的方式，然后人跟这一个agent对话，它再去把它dispatch，再进行并行修改，是这样吗？"
+    },
+    {
+      "end_seconds": 1285.662,
+      "id": "dialogue-circle-39507587#cue-88",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1264,
+      "text": "是的，其实很有意思，我们做了很多比较新颖的尝试。也是我们想要讲的第二个话题，我们怎么来review AI output。第一，就像你说的有一个汇总的，bot本身就算一个汇总的。比如说我这个bot，它是Jeff Dean大家知道Jeff Dean吧？"
+    },
+    {
+      "end_seconds": 1299.94,
+      "id": "dialogue-circle-39507587#cue-89",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1286,
+      "text": "我当时就选他做我bot，哎，这个能不能影响一下bot的personality，觉得自己很聪明。对，Orca的bot和其他bot不一样的，我其实可以点开看一下，我这里有很多个。"
+    },
+    {
+      "end_seconds": 1307,
+      "id": "dialogue-circle-39507587#cue-90",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 1301,
+      "text": "哦，By the way，你刚刚用的软件是Orca自带的Canvas对吧？评论区有人问。"
+    },
+    {
+      "end_seconds": 1326.07,
+      "id": "dialogue-circle-39507587#cue-91",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1307,
+      "text": "自带的Excalidraw。Orca有很多插件，因为Orca你可以装很多插件，然后你可以在这里搜搜Excalidraw插件，这应该是最受欢迎的插件之一吧。然后也带有Spreadsheet啊，还有什么Microsoft Word，还有很多Video Editing的都有在Orca。"
+    },
+    {
+      "end_seconds": 1327.515,
+      "id": "dialogue-circle-39507587#cue-92",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 1327,
+      "text": "对。"
+    },
+    {
+      "end_seconds": 1330,
+      "id": "dialogue-circle-39507587#cue-93",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1327,
+      "text": "简直是一个操作系统。对。"
+    },
+    {
+      "end_seconds": 1353,
+      "id": "dialogue-circle-39507587#cue-94",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1330,
+      "text": "全靠社区，你可以看到这些都是社区，就社区写的插件，然后我们经过一些安全评审，然后可以上线我们的插件Store对，然后回到这里，刚刚的Jeff Dean这里，对，第一个就是说，每个bot其实在Orca里面，它已经是一个汇总的一个，怎么说agent呢？"
+    },
+    {
+      "end_seconds": 1379,
+      "id": "dialogue-circle-39507587#cue-95",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1353,
+      "text": "因为你其实看到，可以看一下，找一个，对你，其实可以很清楚的看到，bot它是不直接自己工作的比如说Jeff Dean，他就他来就是掌控全局，但是他至于具体的话，他是会给下面的一些，我们叫worker啊，worker去做的。"
+    },
+    {
+      "end_seconds": 1401,
+      "id": "dialogue-circle-39507587#cue-96",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1379,
+      "text": "比如说我找一个有没有一个worker对这里，对。哦，OK，sounds like这个worker他已经结束了任务，所以我们已经把他的工作树给删除了。但是一般的话他会给下面的worker来做，然后做完了之后呢，他自己会做很多的汇总。"
+    },
+    {
+      "end_seconds": 1425,
+      "id": "dialogue-circle-39507587#cue-97",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1401,
+      "text": "最后如果他需要我的话，在Orca Bot里面有这样一个概念叫需要你啊。这些都会统一的，就是汇总到一个信息中心。他会比如说，他会把那些结果提供给我。至于这个结果是以什么样的方式提供给我的话，你可以自己跟就是写你的bot的那个指令。"
+    },
+    {
+      "end_seconds": 1456,
+      "id": "dialogue-circle-39507587#cue-98",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1425,
+      "text": "比如说，我会经常跟他说给我HTML的before and after啊。比如说，我看这个bot这个team UI/UX对，像这个UI/UX的这个包，我经常说你要找我的话，你要发那个它的before after，对，在不同的什么模式里面，然后这是我们因为我们支持不同的theme嘛，这个每个theme里面还有什么简体中文，它的前后对比。"
+    },
+    {
+      "end_seconds": 1473.37,
+      "id": "dialogue-circle-39507587#cue-99",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1456,
+      "text": "比如说这个是我们一个功能，因为我觉得这个不是很明显嘛，我就说能不能让它更明显一点，然后我就让AI给我mock up好，我就直接可以评审，就说，他就问我你要不要直接implement G，那我就有没有G refined，Where is G refined？"
+    },
+    {
+      "end_seconds": 1504.2,
+      "id": "dialogue-circle-39507587#cue-100",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1475,
+      "text": "那我可以问他，Where is G refined？对，然后又就又把这个活给打回给他了。然后另外一个就是除了就是让AI来管理的话，我们也做了一个比较创新的一个设计吧，一个这个AI活动中心。如果你到这里来的话，你其实可以看到，就像我们看Slack message一样，每个AI它就会把OK，G refined is here。"
+    },
+    {
+      "end_seconds": 1522.2,
+      "id": "dialogue-circle-39507587#cue-101",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1505,
+      "text": "就比如说，我就说，哎，那就行。我就再看下一个，然后我再看下一个，然后我再看下一个。对。基本上这我跟我们Bot和Bot它下面管的一些Worker的一个怎么说互动的方式吧。"
+    },
+    {
+      "end_seconds": 1535,
+      "id": "dialogue-circle-39507587#cue-102",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 1524,
+      "text": "我这儿可以给大家就稍稍解释一下背景，你给我们看的是你自己的Orca，然后对包括左边的这些未读信息都是你现在正在发生的未读信息。"
+    },
+    {
+      "end_seconds": 1564,
+      "id": "dialogue-circle-39507587#cue-103",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1535,
+      "text": "对，我今天已经扫了一轮了，然后但是还没扫完嘛，所以其实也积累了不少的我其实也怎么说？我每天，现在不仅是就是工程的一些行程吧，然后我每天也会有很多其他的一些会议，因为之后我会提到嘛，因为我们也有一些enterprise的怎么说企业级的用户，所以我有些时间也会花在跟用户的沟通交流上。"
+    },
+    {
+      "end_seconds": 1584.4,
+      "id": "dialogue-circle-39507587#cue-104",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1564,
+      "text": "所以我相对来说，我清理这个包括我review agent的速度没有我们team的其他人快。我相信我们其他team上的其他人他的这个活动的清理速度应该是inbox zero吧，可能会比较接近，没有未读信息。像我已经积攒了不少了。"
+    },
+    {
+      "end_seconds": 1597.88,
+      "id": "dialogue-circle-39507587#cue-105",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 1589,
+      "text": "小红书的同学们、YouTube的同学们、B站的同学们，你们的问题我都在看，我会综合一下一起来问的。鸭哥你先继续。"
+    },
+    {
+      "end_seconds": 1617,
+      "id": "dialogue-circle-39507587#cue-106",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1598,
+      "text": "我有一个比较新手的问题，这个和Claude Code有什么区别呢？比如说我在Claude Code里面可以手工开十个对话，每个对话它可以自己起十个subagent。然后每个对话好了，它会弹出来让我去做决策，我可以一个个review，然后给他用语音识别给他feedback，至少从表面上来看，它和Orca是一样的。"
+    },
+    {
+      "end_seconds": 1620,
+      "id": "dialogue-circle-39507587#cue-107",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1617,
+      "text": "那是不是里面产品哲学方面有什么不一样的地方呢？"
+    },
+    {
+      "end_seconds": 1659.52,
+      "id": "dialogue-circle-39507587#cue-108",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 1620,
+      "text": "哦，对，有几个不一样的吧。第一，回到那个之前说的Orca，其实是有两种模式的。第一个这个bot的模式，然后第二个呢，有这个叫work，workspace的这个模式。可能跟你刚才说的Claude比较相似，比如说我来关掉，对，我就直接跟一个model聊，然后model它也可以管理sub agent，在Orca里面一个model它还可以，比如说叫其他harness的model，比如说Codex，它可以叫Claude的model，可能跟你刚才说的比较像，bot跟Claude不一样，"
+    },
+    {
+      "end_seconds": 1680,
+      "id": "dialogue-circle-39507587#cue-109",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1661,
+      "text": "它有两个特性，一个就是说它有self learning它有一个soul，它有一个memory，soul的话就是说它的使命感比较强，它不是为了就是专门做这一个task而生。你像我，比如说我要做这种很集中性的task，我也会用worktree，我做完就把这个worktree给丢了。"
+    },
+    {
+      "end_seconds": 1717.35,
+      "id": "dialogue-circle-39507587#cue-110",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1680,
+      "text": "比如说，我就删除。但是bot它是长期，至少在我的使用方式中，它是长期在那里的Jeff Dean，他的使命就是说，我要把津晶所有的task给清空，我要把Orca做成最好的ADE产品，对，他会有一个proactivity，bot有一个功能，就说主动去找任务，所以大概每隔十五分钟，它可以根据你的那个给他的soul的goal，他会就是看你的GitHub，看你的Slack，然后就说，哎，你要不要做这个？"
+    },
+    {
+      "end_seconds": 1756,
+      "id": "dialogue-circle-39507587#cue-111",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1718,
+      "text": "在他经验很充足的时候，他甚至会就主动去推那个。第二点，组里协作吧。比如说我们这个Team UX Bot，你看到我们有很多Team的Bot，它就在我们的Slack Channel里面，然后就是所有的人都可以一起来操控这个bot啊，比如说我做到一半的活，如果我不想，就是说我今天可能忙，我在开会，然后我们teammate也可以随时捡起来，然后我们teammate也可以操控，就是修改这个bot它的soul以及它的memory等等的，所以它可能有这两个优势的差别啊。"
+    },
+    {
+      "end_seconds": 1781.17,
+      "id": "dialogue-circle-39507587#cue-112",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1756,
+      "text": "最后我想补充一个，第三Orca本身是一个跨harness，跨各个模型厂商的一个协作系统，就我们加了很多其他的功能，比如说，如果你现在跟Codex对话，但是你可能Codex没有subscription了，然后你可以，一键切换到我们就说Agy吧，对。"
+    },
+    {
+      "end_seconds": 1793.55,
+      "id": "dialogue-circle-39507587#cue-113",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1783,
+      "text": "所以我们在跨harness的协作方面会比这种模型本身好，因为它没有这个动力去做这件事情。"
+    },
+    {
+      "end_seconds": 1807,
+      "id": "dialogue-circle-39507587#cue-114",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1794,
+      "text": "我理解鸭哥刚才的问题还有关于你的Activity Center和Claude Code的那个小点儿有什么区别？因为你刚刚说这是一个比较创新的功能嘛。"
+    },
+    {
+      "end_seconds": 1818.48,
+      "id": "dialogue-circle-39507587#cue-115",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1807,
+      "text": "哦，创新的功能是它的每一件其实都是在这里track的，你不会丢失它。"
+    },
+    {
+      "end_seconds": 1820,
+      "id": "dialogue-circle-39507587#cue-116",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 1819,
+      "text": "I see。"
+    },
+    {
+      "end_seconds": 1825.84,
+      "id": "dialogue-circle-39507587#cue-117",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1820,
+      "text": "对，就相当于我们做了一个agent自带的一个task management system。"
+    },
+    {
+      "end_seconds": 1840.41,
+      "id": "dialogue-circle-39507587#cue-118",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 1827,
+      "text": "因为……Go ahead。我就在想，Claude、Codex这样现在还是session为主的，但是你们其实更多的是，Activity Center是一个……"
+    },
+    {
+      "end_seconds": 1846,
+      "id": "dialogue-circle-39507587#cue-119",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1842,
+      "text": "有点像是Codex内部他们会用Linear做project management。"
+    },
+    {
+      "end_seconds": 1866.64,
+      "id": "dialogue-circle-39507587#cue-120",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1846,
+      "text": "是的是的，是的，对，因为我其实我们用上这个Activity Center之后，我们Linear的使用其实已经减少了不少。因为以前可能，每样的活你得track先track到Linear才有人pick up进来。现在我们Slack的使用反而增加了，我们直接在Slack里面。"
+    },
+    {
+      "end_seconds": 1887.84,
+      "id": "dialogue-circle-39507587#cue-121",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1868,
+      "text": "发一条信息，然后因为我们是Slack Channel，会有Bot在那个主动的用webhook来听，然后Bot马上就把这个活给Pick up了，然后他也会就是自己在这里怎么说观察他的进展，然后我也可以在这里，我们Team都可以在Team Bot里面观察进展。"
+    },
+    {
+      "end_seconds": 1909,
+      "id": "dialogue-circle-39507587#cue-122",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1889,
+      "text": "那我的理解是，Orca似乎可以分成两代。第一代是类似于Session based，它的优势是跨Harness。第二代是Bot based，它的优势是Proactivity和Ambient。可能还加上Slack Collaboration和Project Management。"
+    },
+    {
+      "end_seconds": 1911.72,
+      "id": "dialogue-circle-39507587#cue-123",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 1909,
+      "text": "对。理解了。"
+    },
+    {
+      "end_seconds": 1917.58,
+      "id": "dialogue-circle-39507587#cue-124",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1912,
+      "text": "除了鸭哥刚说的这些，还有没有别的差别，maybe？"
+    },
+    {
+      "end_seconds": 1945,
+      "id": "dialogue-circle-39507587#cue-125",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1918,
+      "text": "哦，你说我们和Claude差别吗？对。我们和Claude的差别，还有一个怎么说吧，我对首先我想强调就是说，我们的philosophy和那个这种Claude和Codex的最大差别我们是跨agent跨harness的合作的啊。"
+    },
+    {
+      "end_seconds": 1979.6,
+      "id": "dialogue-circle-39507587#cue-126",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 1945,
+      "text": "因为这个说起来比较trivial，就是比较听起来比较小的一个问题，但其实是很大的一个问题。因为我之前跟立正的那个访谈也说了，因为他的模型这种厂商，他一般，我认识很蛮多的朋友都在这些大就是模型大厂工作，他们真的是unlimited token，就是无限的token，所以他们做很多就是产品设计或者选择的时候，他们是真的没有想到，一个比较实际的一个工程团队，一个人是怎么能最大化利用AI的？"
+    },
+    {
+      "end_seconds": 2023.68,
+      "id": "dialogue-circle-39507587#cue-127",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 1980,
+      "text": "但是我觉得这个跨模型的合作，对于一个我们这种怎么说普通的团队或者一个普通的个人来说，其实是一个可能说最大leverage，英文叫leverage，中文叫。杠杆，杠杆的一个机会，所以我觉得这个不能被忽视。就说这我可以说个比较夸张一点，我们其他功能假设都跟Claude一模一样，但是我们就是能让你跨那个模型，跨那个就我们加上一个Token Management，能让你就是说比如说三个Claude的subs自动切换，以及Claude完了，你切换成Antigravity，"
+    },
+    {
+      "end_seconds": 2039,
+      "id": "dialogue-circle-39507587#cue-128",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2024,
+      "text": "我觉得这个都已经是一个非常非常大的理由用Orca了。在它之外，当然我们还有很多其他产品上的就是优化和不一样的philosophy吧。所以我觉得总体来说，这一个，我们和它的产品的定位。"
+    },
+    {
+      "end_seconds": 2053.77,
+      "id": "dialogue-circle-39507587#cue-129",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2039,
+      "text": "那我又要来灵魂追问了，那这样的情况下，你们和T3 Code和Multica和其他的有好多个，鸭哥应该还有几个，这种支持大家跨Harness使用的这种竞品，主要区别是什么呢？"
+    },
+    {
+      "end_seconds": 2078.78,
+      "id": "dialogue-circle-39507587#cue-130",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2054,
+      "text": "对，我先说T3 Code吧，就因为我发现Orca和T3 Code肯定是被对比的最多的，相对T3 Code的话，Orca怎么说？我觉得更适合于专业性的用户。对我觉得待会儿这个肯定，我知道会是一个问题，Orca适不适合新手小白？"
+    },
+    {
+      "end_seconds": 2103,
+      "id": "dialogue-circle-39507587#cue-131",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2079,
+      "text": "一开始我们在设计Orca的时候，其实是给比较专业的，我们的你看，我们网站上写的是100x Builder，就是说你我们当时心里构想的是一个人就能对抗一个公司的那样的就是厉害的一个Builder，我们当时的一个Persona。"
+    },
+    {
+      "end_seconds": 2117,
+      "id": "dialogue-circle-39507587#cue-132",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2103,
+      "text": "所以你看，我们很多的独有的概念，比如说worktree，以worktree为主的而比如说像T3 Chat，它比较好上手，它是以session，就是跟Codex、Claude Code很像，以session为主的。"
+    },
+    {
+      "end_seconds": 2139,
+      "id": "dialogue-circle-39507587#cue-133",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2117,
+      "text": "但是当你可能就是同时并行的要管理的功能很多的时候，你可能得把你的AI的一些功能给分区啊。所以Orca跟他们。一开始的DNA可能有一些这样的差异吧，但是我觉得现在的一个好问题就是说，那Orca是不是适合就是更加走向大众呢？"
+    },
+    {
+      "end_seconds": 2160,
+      "id": "dialogue-circle-39507587#cue-134",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2139,
+      "text": "我觉得是适合的，我可以举个比较好的例子。其实一开始你看Claude，Claude它，在它没有出来之前，大家可能还是比较习惯于一种chat的base的方式，因为它比较简单嘛。但它Claude一出来大家会发现哦，原来你可以用这个agent harness这样一个概念，它可以做的这样powerful。"
+    },
+    {
+      "end_seconds": 2203,
+      "id": "dialogue-circle-39507587#cue-135",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2160,
+      "text": "一开始也是属于比较那种，pro user，power user，使用的。但后来我发现，我身边的朋友，他可能我认识一个朋友，他是历史系专业的，然后还有一个经济系专业的，还有一些就是做UI/UX设计的。后来他们都转向了Claude Code，然后我就发现一个，只要你的工具它是工具，它能就是达到能让你产出最后的结果达到maximum的话，你其实是可以吸引到很多就是不同，skill level的用户，并且呢，Claude Code和我们一样，它也会进行产品的迭代。"
+    },
+    {
+      "end_seconds": 2233,
+      "id": "dialogue-circle-39507587#cue-136",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2203,
+      "text": "我们现在Orca迭代的一些方向就是说，让我们的一开始的上手能够降低难度，一开始Orca其实是非常terminal focused，现在是我们两种方式都支持的非常好，所以你可以看到我们的Codex，或者Claude Code，你可以是以终端启动的方式，我们一开始的极客方式，哎，或者是现在的这种更怎么说更适合大众的一些方式。"
+    },
+    {
+      "end_seconds": 2233.67,
+      "id": "dialogue-circle-39507587#cue-137",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 2233,
+      "text": "对。"
+    },
+    {
+      "end_seconds": 2240.95,
+      "id": "dialogue-circle-39507587#cue-138",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 2236,
+      "text": "好呀，我在这边没问题，曲凯，你看你有没有什么就是好奇的地方。"
+    },
+    {
+      "end_seconds": 2264,
+      "id": "dialogue-circle-39507587#cue-139",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2241,
+      "text": "对我刚才听你们讲了很多，我总结一下，一听整体听起来都有点复杂啊。因为你们聊的过程，其实本身体现了这个产品的复杂性，所以我其实第一个想问的一个问题，它你觉得它到底是怎么火起来的？这里面最核心的一些原因是什么？是说你正好在timing上，大家有某种诉求，还是你正好切中了那个人群？"
+    },
+    {
+      "end_seconds": 2266.99,
+      "id": "dialogue-circle-39507587#cue-140",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2264,
+      "text": "他那群人其实不觉得这个复杂，他就很喜欢。"
+    },
+    {
+      "end_seconds": 2299.44,
+      "id": "dialogue-circle-39507587#cue-141",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2271,
+      "text": "我想一下，其实这应该是我做的第二个、第三个访谈，我们大部分时间都是比较专注在build，就是做产品的，所以对于火没有火不火，我们其实很多时候没有预期，也没有概念，我觉得可能让我的猜想就是说，我们从一开始到现在最。"
+    },
+    {
+      "end_seconds": 2331,
+      "id": "dialogue-circle-39507587#cue-142",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2300,
+      "text": "最专注的就是用户的留存，给我们已有的用户，让怎么让他们很开心。对，明白。因为就是非常专注，所以可能，我们因为我们一开始target的用户也是属于，就是比较从各方面的AI skill啊，以及是他们的那个影响力来说，比较算先行者的一群用户吧。"
+    },
+    {
+      "end_seconds": 2365,
+      "id": "dialogue-circle-39507587#cue-143",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2331,
+      "text": "然后这群先行者的用户，他们就是找到了使用Orca的方法，并且给了我们很多反馈，让我们就是能帮他们更加的成为先行者，然后我觉得这样是一个这样的好的正反馈，在可能有些社群里面形成了一些有机的怎么说影响力吧？我觉得我可能平时看或者大家看X或者小红书比较多，可能会看到Orca啊，可能是这样莫名的火起来吧。"
+    },
+    {
+      "end_seconds": 2389.64,
+      "id": "dialogue-circle-39507587#cue-144",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2365,
+      "text": "但其实我们之前很长时间都没有专注于这方面哦，我们其实最先火起来，我想说，可能大家没有察觉的是在各个公司、各个企业里面，然后就因为我在旧金山嘛，我会就是去不同的各种的活动，然后我会就有朋友跟我说，这你知道我们公司有好多人在推就是想办法推你们，我说我都不知道。"
+    },
+    {
+      "end_seconds": 2398.71,
+      "id": "dialogue-circle-39507587#cue-145",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2390,
+      "text": "对，所以总结一下，我们就很专注于用户的留存，以及这群AI先行者他们的使用体验。"
+    },
+    {
+      "end_seconds": 2421,
+      "id": "dialogue-circle-39507587#cue-146",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2400,
+      "text": "然后你看这几年，大家从最早的像LangChain到Dify到n8n，对吧？到OpenClaw到Hermes然后再到今天的本身有Claude、Codex呀等等各种各样的产品，包括你看从二级市场的反馈来讲，大家普遍觉得说，哎，AI Coding这条线好像是基本当大家当做结束了，对吧？"
+    },
+    {
+      "end_seconds": 2431.72,
+      "id": "dialogue-circle-39507587#cue-147",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2421,
+      "text": "大家在找下一条线。对我特别好奇，在这个节点，你觉得，你怎么看这个市场的一些机会？然后包括你们产品未来的一些走向会是怎么样？"
+    },
+    {
+      "end_seconds": 2449.0,
+      "id": "dialogue-circle-39507587#cue-148",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2433,
+      "text": "好的，对，在，确保我就是明白你的问题，现在，AI Code已经火了很多年了嘛，如果是从那个投资人的角度上来说，他们会觉得这个市场已经见顶了。"
+    },
+    {
+      "end_seconds": 2452,
+      "id": "dialogue-circle-39507587#cue-149",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2451,
+      "text": "差不多这个意思。"
+    },
+    {
+      "end_seconds": 2479.84,
+      "id": "dialogue-circle-39507587#cue-150",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2452,
+      "text": "对，是的。我对这个话题特别感兴趣。我非常不同意这件事。因为我觉得这世上分两种投资人，一个是有远见的，一个是没有远见的当然也不能说没有远见的投资人，他不，他做的不是正确的事嘛。因为投资人他比较看重ROI，那个投资回报嘛。"
+    },
+    {
+      "end_seconds": 2512,
+      "id": "dialogue-circle-39507587#cue-151",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2480,
+      "text": "从投资回报上来说，确实，好像现在有很多不确定性。因为你永远没法理解一个你不知道的事情。但是如果你是一个相信未来、相信一个比较有远见的投资人，你会你不会把现在看成AI coding已经到顶了啊？你会看成我们刚刚是在AI能让人类这种一个物种成为就是越来越成为一个神这样一个存在的概念的那个可能性的一个起点啊？"
+    },
+    {
+      "end_seconds": 2559,
+      "id": "dialogue-circle-39507587#cue-152",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2512,
+      "text": "就说，其实你看Anthropic，你看OpenAI都能看得出来啊。Anthropic它的主旨一直就是说coding就是呢，is the key to like solve everything coding就它就是相当于你对世那个把世间的逻辑总结成一系列的怎么说的tool，你可以用，然后以这种机器的方式把它给产出，如果你这种思维来看的话，你会发现，哎，世界上的很多未解的东西，比如说生物，不就是医疗，比如说，攻克癌症，以及就是怎样快速的进行制造业，甚至就是怎么快速的制造芯片，"
+    },
+    {
+      "end_seconds": 2590.0,
+      "id": "dialogue-circle-39507587#cue-153",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2559,
+      "text": "让AI它自己能够自己解决它的那个瓶颈。这些基本上可以说是百分之零点零一的solve啊，所以我觉得你看像Orca这样的tool，你其实不是看它是不是作为以前的SaaS的coding的market cap，而是看它作为一个就是让人类和AI一起来build的这样的一个很大的未知的一个market cap啊，比如说现在我们知道我们的用户。"
+    },
+    {
+      "end_seconds": 2628.88,
+      "id": "dialogue-circle-39507587#cue-154",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2590,
+      "text": "就蛮多用也不叫蛮多吧，因为没有这样这么多的公司。我们用户会用Orca做各种各样的事情，比如说有用户用Orca做很多那个生物的那个分子医药的设计，也有用户用Orca做芯片的设计啊。所以我们看到这个Building的市场，它其实是在以非常快的速度增加，所以我们就会看我们和其他的一些tool的作为这样一个的怎么说吧，一个小小的帮大家抛砖引玉的一个工具。"
+    },
+    {
+      "end_seconds": 2647,
+      "id": "dialogue-circle-39507587#cue-155",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2629,
+      "text": "明白。哎，正好接着你刚才讲的一个点，我看到网上有很多人在讨论和使用Orca的时候，其实有不同的用法，有非常多不同的用法。有的人说，我拿它当特别好的一个AI coding的工具。然后也有的人会说，你把它当做一个coding工具，那其实本身是小看了它了，对吧？"
+    },
+    {
+      "end_seconds": 2663.84,
+      "id": "dialogue-circle-39507587#cue-156",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2647,
+      "text": "它还有非常多其他的一些bot的功能什么的。我不知道你现在你们自己实际上是如何定义Orca，或者说未来是它应该是一个什么样的东西呢？我觉得甚至于它有这么多bot，我甚至于它可以被定义成一个personal agent，maybe啊。"
+    },
+    {
+      "end_seconds": 2700,
+      "id": "dialogue-circle-39507587#cue-157",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2665,
+      "text": "对，我们比较还是比较，专注很多的，就是100x Builder，它的定义一直在不同的变，因为每个可能每一年大家build的东西就是可能不一样，现在的100x并不代表明年的100x，所以但是我们的基本上的专注点可能还是在倾向于这个AI的，怎么说领路人的这样一个群体。"
+    },
+    {
+      "end_seconds": 2731,
+      "id": "dialogue-circle-39507587#cue-158",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2700,
+      "text": "所以其实你看到Orca，大家会说，迭代非常快。可能会有极少数用户说，我们可能产品的那个变化可能太快了但是我可能我们会就是继续延续这样一个路线，因为在外部环境，就是各个model它本身的性能，以及就是怎么最好使用这个model的方式，以及很多就是包括它的商业的一些因素都在变化。"
+    },
+    {
+      "end_seconds": 2758.6,
+      "id": "dialogue-circle-39507587#cue-159",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2731,
+      "text": "比如说今天这个model它会这个sub它会sub并不支持这样。明天这个sub它会支持那样。在这样的一个前提下，其实是有很多可以创新和迭代的机会。所以呢，基本上我们的vision会focus在以我们的最大努力，让那个100x的builder继续成为啊100x builder，不管它是什么领域的。"
+    },
+    {
+      "end_seconds": 2762.9,
+      "id": "dialogue-circle-39507587#cue-160",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 2760,
+      "text": "明白。你说。"
+    },
+    {
+      "end_seconds": 2787,
+      "id": "dialogue-circle-39507587#cue-161",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 2763,
+      "text": "那我邀请鸭哥来问一个问题，这个100x Builder到底是什么？因为鸭哥哈，我记得他也翻了，Orca从一开始的README到后面整个的历史，你们好像在定义这个100x Builder，一开始呢，可能大家会觉得100x Builder呢，我能同时操控很多个Agents的这样子，但是我们刚刚的对话似乎觉得好像并不完全是这样。"
+    },
+    {
+      "end_seconds": 2799.82,
+      "id": "dialogue-circle-39507587#cue-162",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2787,
+      "text": "那你正好可能大家感兴趣的也是这个东西，你在硅谷看到的那些真正的100x builder，你到底是怎么定义的和他们的behavior是什么样子？"
+    },
+    {
+      "end_seconds": 2851,
+      "id": "dialogue-circle-39507587#cue-163",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2802,
+      "text": "OK，这是个问题。OK，行，其实这是个好问题，是我跟我们组里我也会说很多，我们怎么10x，我们怎么100x，我觉得可能第一，第一成为100x builder的要素就是做正确的决定，对，因为在当你在一个如果你是一个无限的资源的一个情况下，那你可以就说，哎，我不想，我就干脆，各个方向都试一下，但是大家肯定都是资源有限的，所以你如果都是同样多的资源，比如说我同样有那个几个五个那个不同AI provider的subscription，我怎么最大化我的return这个五个subscription的return啊？"
+    },
+    {
+      "end_seconds": 2869,
+      "id": "dialogue-circle-39507587#cue-164",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2851,
+      "text": "所以就做正确的决定啊。包括我自己会用Orca的很多方式，让他来帮我，就是搜集信息。我的很多bots，我有一个叫PM的bots，我也有，我们也会有一些各种monitoring的bots。对。"
+    },
+    {
+      "end_seconds": 2891,
+      "id": "dialogue-circle-39507587#cue-165",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2869,
+      "text": "我们感觉直播间我看到B站、小红书和YouTube都有很多人在那个希望看更多演示，要不你可以先。再看你的Orca的使用，你在讲的时候给大家看一看，然后再去看讲你的那个观察。行，再打开你的界面看一看，就是甚至你甚至可以给我们稍稍展示一下你的一天。"
+    },
+    {
+      "end_seconds": 2894,
+      "id": "dialogue-circle-39507587#cue-166",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2891,
+      "text": "现在你们团队有几个人呀？还是四个人吗？"
+    },
+    {
+      "end_seconds": 2896.87,
+      "id": "dialogue-circle-39507587#cue-167",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2894,
+      "text": "没有，我们最近刚刚招了一个，五个。"
+    },
+    {
+      "end_seconds": 2915.82,
+      "id": "dialogue-circle-39507587#cue-168",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2897,
+      "text": "变五个人了。好的，你可以给大家展示一下，你的一天是怎么度过的，给大家一个直观的感受。因为我觉得，就是光描述呢，很多人还觉得抽象，或者说很多人就觉得，你哪有那么多需求可以让我去做这些事情啊？但是其实，你就给大家说你的typical的一天是怎么度过的，可能给大家一个直观的感受。"
+    },
+    {
+      "end_seconds": 2940.81,
+      "id": "dialogue-circle-39507587#cue-169",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2916,
+      "text": "好，OK，我的一天，我们的组我们现在是四个人，哦，五个人，然后我们一般早上会有一个Stand Up，就是晨会，然后下午会有一个怎么说Stand Down，一般在晨会和非晨会的时候，我们都会有啊。我可能因为一些……"
+    },
+    {
+      "end_seconds": 2946.89,
+      "id": "dialogue-circle-39507587#cue-170",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 2941,
+      "text": "早上几点上班？Stand-up开多久？晚上几点下班？熬夜吗？996吗？"
+    },
+    {
+      "end_seconds": 2973,
+      "id": "dialogue-circle-39507587#cue-171",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2947,
+      "text": "早上十点。我们996，肯定的。你看我们GitHub，你可以发现，像我昨天晚上工作到两点。对，我们有一个叫Team Triage的bot，具体内容我可能没办法分享给大家，因为会有一些，因为一些legal原因，我们没有办法把所有东西都展示出来啊。"
+    },
+    {
+      "end_seconds": 3019,
+      "id": "dialogue-circle-39507587#cue-172",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 2973,
+      "text": "但是我们这是个Team Triage bot，每天早上在我们晨会之前，它会用Grok去听我们Twitter上面的那些大家的反馈，还有我们GitHub issue，还有我们自己Slack，我们自己组里面Slack也会就是互相反馈一些bug信息，他会汇总，然后排个序，就说这个是P0，然后今天的话你们必须得先就把P0在下一个release之前解决，所以这是我们一开始的一天，我们首先讨论当天的P0，对，我可以举个例吧，比如说当Antigravity当时才火起来的时候，"
+    },
+    {
+      "end_seconds": 3040,
+      "id": "dialogue-circle-39507587#cue-173",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3019,
+      "text": "然后当时的P0，比如说每天的P0，就是说怎么来更好地支持Antigravity？因为我们其实跟Antigravity Team也有很多的连接啊、互动，然后在他们的指导下，怎么确保我们用户不会被ban啊？对，当天的P0每天都是会变化的。"
+    },
+    {
+      "end_seconds": 3044,
+      "id": "dialogue-circle-39507587#cue-174",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 3040,
+      "text": "等等，P0是谁定的？是AI给定的？"
+    },
+    {
+      "end_seconds": 3058.79,
+      "id": "dialogue-circle-39507587#cue-175",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3044,
+      "text": "AI给定的，但是这是一个Team Bot，他会跟我说，他说这是我们的第一版P0。不好意思，我现在没办法share，但是就这个bot它会定，然后我会跟他就是反复的沟通交流。"
+    },
+    {
+      "end_seconds": 3085.961,
+      "id": "dialogue-circle-39507587#cue-176",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 3059,
+      "text": "对，因为这个定得很好，很多人反馈，首先Orca确实就是弥补了Antigravity的很多短板，包括Remote，包括原生App，然后它也确实能帮助大家就是去access的更好。所以说我觉得P0定的其实还是就你因为你刚刚说到的决策是很重要的嘛，然后这个定团队优先级可以说是最重要的决策之一，但是这里边对还是不错的。"
+    },
+    {
+      "end_seconds": 3122,
+      "id": "dialogue-circle-39507587#cue-177",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3086,
+      "text": "是的，是的，我在想能不能给大家看一个例子，我再看一下，因为我不想翻屏，因为有些有很多是legally不能分享的内容，但是，我在想看一下Slack可以pop up一个这个可以分享图片吗？这里，直接分享图片哦。等一下，就这样吧。"
+    },
+    {
+      "end_seconds": 3125,
+      "id": "dialogue-circle-39507587#cue-178",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3122,
+      "text": "好，我刚刚截了一个图，大家能看到。"
+    },
+    {
+      "end_seconds": 3129,
+      "id": "dialogue-circle-39507587#cue-179",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 3125,
+      "text": "能放大一点吗？你这整个桌面放大一点。"
+    },
+    {
+      "end_seconds": 3160,
+      "id": "dialogue-circle-39507587#cue-180",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3129,
+      "text": "这样可以。对，但这个我们随时都还在tune它。刚才我说到bot它会自己learn嘛。我就会说，我觉得它优先级不应该是这样的。因为一开始其实它优先级定得很差，它不会说Antigravity是优先级，它就会把一个可能我觉得这基本上没有用户会用的一个功能吧。"
+    },
+    {
+      "end_seconds": 3183.17,
+      "id": "dialogue-circle-39507587#cue-181",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3160,
+      "text": "然后，可能是几个月之前我们当时加的，然后就说，哎，这个是今天的P0，把真正的比如说Antigravity的issue它会掩盖。但是现在我们全组的人给了它很多反馈，然后他也沉淀好了一个非常好的，就是知道我们的business的use case它的那个定义还是挺好的，对。"
+    },
+    {
+      "end_seconds": 3195,
+      "id": "dialogue-circle-39507587#cue-182",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3185,
+      "text": "P0以外呢，就有基本上每天会有几百个P1啊，然后可能也另外几百个P2吧。对。"
+    },
+    {
+      "end_seconds": 3221,
+      "id": "dialogue-circle-39507587#cue-183",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 3195,
+      "text": "我这儿也就是正好插一下说，很多人，我看直播间很多人在说提要求，就是尤其有很多人在提，你们为什么tutorial做的这么不好呀？怎么都是YouTube上别的人给人在做tutorial啊，或者说这个教程做的不好等等，起码以我在初创公司的经历，我们之前那个初创公司50个人，后来招了100个人，Statsig后来被OpenAI收购的嘛。"
+    },
+    {
+      "end_seconds": 3233,
+      "id": "dialogue-circle-39507587#cue-184",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3221,
+      "text": "确实很难做，因为大家忙着往前做事情，能有资源去做tutorial其实是个非常奢侈的事情，不容易照顾得到。"
+    },
+    {
+      "end_seconds": 3269,
+      "id": "dialogue-circle-39507587#cue-185",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3233,
+      "text": "哦，对，我个人觉得是，最好是不需要tutorial，这个产品本身够简单直白，所以，大家如果看我左边的工作区，这是我真正的工作区，我们在做很多，比如说Mobile Activity View啊，大家说我们的Mobile很混淆，我们就在做很多UI的改进，然后Bot的Grouping，最好可能就是让产品本身就很直白上手，以至于不需要Tutorial。"
+    },
+    {
+      "end_seconds": 3302,
+      "id": "dialogue-circle-39507587#cue-186",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3269,
+      "text": "所以，如果我们团队可能当天精力有限的话，我们会把可能就是90%的时间都花在啊让产品本身更好用，剩下10%的功夫，可能就是找到社区里面大家做的tutorial做的比较好的来分享，我们可能在X上面这件事情做的比较好，基本上如果X上面有很多写的很好tutorial，我们都会分享给其他的我们的X Follower啊，我觉得中文社区这个我们可以做的更好。"
+    },
+    {
+      "end_seconds": 3319,
+      "id": "dialogue-circle-39507587#cue-187",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3302,
+      "text": "我因为我看到中文社区超级多非常好的tutorial，我们应该把它整理出来。一个是原装分享给大家，另外一个我们也可以借鉴。tutorial的格式做一些跟官方的tutorial，我是同意的。对。"
+    },
+    {
+      "end_seconds": 3337,
+      "id": "dialogue-circle-39507587#cue-188",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 3319,
+      "text": "尤其你们其实本身是个开源社区，所以说大家给你提issue，我这儿稍稍插一个，我之前一个在腾讯的GM，他是一个纯粹marketing出身的，做营销的，光叔，然后他给黑神话做营销，然后他都给你们提了一个这个issue本来说，哎，你投Orca可不可以，请你提？"
+    },
+    {
+      "end_seconds": 3352,
+      "id": "dialogue-circle-39507587#cue-189",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 3337,
+      "text": "我说可以吧。然后说，哎，不对，感觉这是一个中国人的做法，所以说他在GitHub上给你们提了一下，你们确实还是蛮出圈的，他自己很喜欢啊。但是我们在这继续回答回到这个问题，大家还是想多看一些硅谷高手具体怎么用AI的，所以说你继续。"
+    },
+    {
+      "end_seconds": 3368,
+      "id": "dialogue-circle-39507587#cue-190",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 3352,
+      "text": "Stand up，然后你的Triage Bot给你就是提了一堆P0，然后大家开始埋头干活了。接下来，比如说你是打开worktree呢，然后还是打开这些Bot呢？你是直接坐在那里跟Bot说话，然后就说去给我的这些所有的AI小兵们、AI Worker们分活吗？"
+    },
+    {
+      "end_seconds": 3378,
+      "id": "dialogue-circle-39507587#cue-191",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 3368,
+      "text": "还是你自己开始就是打开这些东西去做？你只在Orca里边干所有的事情就行了吗？还是你还会去别的地方等等？我们继续多就多给大家讲细节。"
+    },
+    {
+      "end_seconds": 3414,
+      "id": "dialogue-circle-39507587#cue-192",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3378,
+      "text": "对，我觉得不同的天做的事情非常不一样。每天有不同的优先级。比如说，你可以看到我昨天的优先级，这些都是我昨天真正的，我已经删了几个了。优先级我们的mobile的怎么说分区比较混乱。我昨天基本上属于不是广撒网的那种，我可能两个都有吧我如果我随手看到的一个一个小的东西可以修改，那我就马上丢给Bot，他就帮我做就好了。"
+    },
+    {
+      "end_seconds": 3444,
+      "id": "dialogue-circle-39507587#cue-193",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3414,
+      "text": "但是如果我发现这是一个我们结构性的，Orca它的本身一个非常大的一个东西需要修改的话，我们还是会做非常深度的人工参与的一些修改，比如说我这个mobile，我就其实是把它跟我的手机连在一起，我在手机上试，然后我会给AI一些那个口头的feedback，所以每天做的事情不一样。"
+    },
+    {
+      "end_seconds": 3472.37,
+      "id": "dialogue-circle-39507587#cue-194",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3444,
+      "text": "如果当天的当天比如说我们有一段时间，大家的反馈是我们的GitHub PR积攒的比较多。那我们当天的就变成了，嘿，大家今天一起来把我们的PR给解决。然后我就会开很多bot，或者是很多的这个并行的worktree，就说，哎，用同样的方式给我PR的before after，然后呢让我来review。"
+    },
+    {
+      "end_seconds": 3483,
+      "id": "dialogue-circle-39507587#cue-195",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3473,
+      "text": "所以就偏比较灵活吧，然后我可以，如果大家想看的话，可以展示一些例子，对。"
+    },
+    {
+      "end_seconds": 3494,
+      "id": "dialogue-circle-39507587#cue-196",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 3483,
+      "text": "可以啊。然后我在这一部分也是说多邀请鸭哥来问一下问题，就是看到有意思的东西，或者想那个更深的去看一看的，你也可以随时打断提问。"
+    },
+    {
+      "end_seconds": 3495.43,
+      "id": "dialogue-circle-39507587#cue-197",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 3494,
+      "text": "好的。"
+    },
+    {
+      "end_seconds": 3518.73,
+      "id": "dialogue-circle-39507587#cue-198",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3496,
+      "text": "行好那就那我继续就我的一天吧。所以我们一般开会的时候会告诉我们的怎么说优先级别。我们还在开会的时候还会讲的一个东西比较多的，我们的release啊，我们有一个bot叫release manager啊，我可以给大家截一个Slack的屏，等一下。"
+    },
+    {
+      "end_seconds": 3570.18,
+      "id": "dialogue-circle-39507587#cue-199",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 3523,
+      "text": "我们在那个开会的第二个讨论的项目就是今天的release的计划，就是版本更新的计划啊。因为其实因为大家一般会觉得，你build就够了，但其实因为我们有这么多的用户，我们就是每天的版本发布，就是哪些怎么确保这个版本没有没有重大的regression其实是一个还是专门的一个要一个活吧，我看一下，好，我就在这里随意打开一个图片，大家能看到吗？"
+    },
+    {
+      "end_seconds": 3614,
+      "id": "dialogue-circle-39507587#cue-200",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3572,
+      "text": "可以的，可以的对，好，我们是轮值当release manager，我们组里的人。bot他其实是主的release manager，他每天的任务就是说，每一个小时他会把我们那一个小时的check in的PR都做一个非常详细的scan，scan是包括跑测试和那个在做非常非常详细的code review，然后code review，比理论上来说，它跟我们check in、merge PR之前的code review是一样的，但是因为每个人他用AI的方式不一样嘛，"
+    },
+    {
+      "end_seconds": 3638.74,
+      "id": "dialogue-circle-39507587#cue-201",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 3614,
+      "text": "我们得有一个就是全组统一的一个标准，所以这个bot release manager它的PR check就是一个全组统一的标准，就是会看哎这个会不会导致什么。移动端和那个电脑端，他们之间并不compatible啊，以及这个会不会导致什么Claude Code或者Codex他们的一些compatibility的原因？"
+    },
+    {
+      "end_seconds": 3668,
+      "id": "dialogue-circle-39507587#cue-202",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3639,
+      "text": "所以它每一个小时我们就会跑一个这个release scan，如果有发现release blocking，它会我们会track到Linear，然后呢Linear，我们组上每个人都会有一个Linear的listener也是一个Orca的bot，然后比如说我的Jeff Dean的bot就会listen到Linear，如果这个发现的是我的一个blocker，我check in一个bad PR，这个是在还没有release给用户之前，我的Jeff Dean就会收到一个alert，"
+    },
+    {
+      "end_seconds": 3704,
+      "id": "dialogue-circle-39507587#cue-203",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3668,
+      "text": "就说，哎，你这个PR不行，赶紧修，它就会马上开始修复，这样到了。可能我们需要release的时候，就可以随时从一个好的branch开始cut一个release，然后你也可以看到我们会讨论一些，就是哎这个是今天必须加入release的，比如说谁的bot或者谁在work on这个issue，那都赶紧的盯着他，要不是你的bot去盯他，我经常会用bot来盯。"
+    },
+    {
+      "end_seconds": 3722,
+      "id": "dialogue-circle-39507587#cue-204",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3704,
+      "text": "我经常会跟bot说，给我设一个定时，一个小时之后ping一下这个人，或者ping一下你自己，或者ping一下我。对，因为很多的issue它是没有那么紧急的，我今天和明天加入都差不多，我就可以让bot它比较自由的推进。"
+    },
+    {
+      "end_seconds": 3729.43,
+      "id": "dialogue-circle-39507587#cue-205",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3722,
+      "text": "但是有些issue是真正非常紧急的，就是需要一个还是需要一个盯的方式。"
+    },
+    {
+      "end_seconds": 3739.37,
+      "id": "dialogue-circle-39507587#cue-206",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 3732,
+      "text": "鸭哥有没有问题？然后我替直播间问，有人想看你的soul，想看你的bot的soul，可以看吗？"
+    },
+    {
+      "end_seconds": 3743.85,
+      "id": "dialogue-circle-39507587#cue-207",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3741,
+      "text": "我看一下，我想一下。"
+    },
+    {
+      "end_seconds": 3760.93,
+      "id": "dialogue-circle-39507587#cue-208",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 3744,
+      "text": "鸭哥同时也可以帮大家解读一下。我觉得津晶讲的，我们直播间观众的水平参差不齐，有的人就觉得好爽，有的人就说有点听不懂。鸭哥要不要给大家paraphrase一下，然后提一下问题？"
+    },
+    {
+      "end_seconds": 3786,
+      "id": "dialogue-circle-39507587#cue-209",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3761,
+      "text": "我现在能看到几个设计的基本原则。一大原则是尽量降低人和bot的沟通成本以及决策的成本。那具体来看，我能看见两个手段。第一个手段是定时巡检，就以前可能要人记得我去ping这个人，人要记得我去干这件事。现在完全从人的脑子中间移走了，由bot每小时自动去干这些事情。"
+    },
+    {
+      "end_seconds": 3800,
+      "id": "dialogue-circle-39507587#cue-210",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3786,
+      "text": "第二件事情呢是agent和agent，或者说bot和bot之间可以直接沟通。比如我们的release agent发现了一个问题，他可以直接跟Jeff Dean，就是和你的bot说话，而不用先经过你再拷给bot。就这一步把人给移走了。"
+    },
+    {
+      "end_seconds": 3811.64,
+      "id": "dialogue-circle-39507587#cue-211",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3800,
+      "text": "那经过这两个手段之后。很多体力活就可以从我们的脑子里面移出去了，我们只要做最后的审批就可以了。这个是我目前看见的一个设计原则。"
+    },
+    {
+      "end_seconds": 3839,
+      "id": "dialogue-circle-39507587#cue-212",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3813,
+      "text": "是的，对，是的，是的，就基本上，能就和人工作你怎么壮大一个team的原理是一样的，就是说能够。什么用人不疑，疑人不用，你相信他，你用开始用AI或者用bot就要就是全心的相信他，就如果有什么理由没办法相信他的话，就找到那个理由，然后解决掉，然后之后就开始相信这个AI。"
+    },
+    {
+      "end_seconds": 3846.39,
+      "id": "dialogue-circle-39507587#cue-213",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3839,
+      "text": "对，我可以给大家看一个，我搜看一下。"
+    },
+    {
+      "end_seconds": 3850.23,
+      "id": "dialogue-circle-39507587#cue-214",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 3847,
+      "text": "与此同时，鸭哥有什么其他的补充也可以补充一下先。"
+    },
+    {
+      "end_seconds": 3855,
+      "id": "dialogue-circle-39507587#cue-215",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3851,
+      "text": "与此同时，其实我有个问题，但是我觉得可能再往后问一些也比较好。"
+    },
+    {
+      "end_seconds": 3856.861,
+      "id": "dialogue-circle-39507587#cue-216",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 3855,
+      "text": "你问吧，你问吧，你问吧。"
+    },
+    {
+      "end_seconds": 3878,
+      "id": "dialogue-circle-39507587#cue-217",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3857,
+      "text": "我的问题是，我觉得产品哲学中间有一些矛盾的地方啊。举个例子，在我们刚才说的两点里面，非常强调的一点就是对细节的，也不能说掩盖吧，就至少让人不要直接去接触各种技术细节，而去消费由Bot产生的更加高层的直觉，这个是一个非常好的，我觉得是正确的设计原则。"
+    },
+    {
+      "end_seconds": 3893.38,
+      "id": "dialogue-circle-39507587#cue-218",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3878,
+      "text": "但与此同时，我们也看见Orca的一大特征是说，我必须要把底层的技术细节暴露出来，比如说worktree，worktree它是一个特别底层的技术细节。但是Orca就选择了说，我一定要把它作为一个一等公民，放在界面非常显眼的地方。"
+    },
+    {
+      "end_seconds": 3907,
+      "id": "dialogue-circle-39507587#cue-219",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 3894,
+      "text": "至少从我的角度来看，我觉得这二者之间似乎是矛盾的。那为什么选了worktree作为？透明度的一个，把它拎上来的一个东西，而把其他的东西给它按下去了呢？"
+    },
+    {
+      "end_seconds": 3951.89,
+      "id": "dialogue-circle-39507587#cue-220",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3907,
+      "text": "对，这是好问题。其实这也是这是Orca本身的一个演化的经历。其实如果你看Orca的最开始的版本，它是一个work完全worktree based的，因为当时那是最好的，就是能够跑并行AI的一种方式吧。Bot其实是我们一个月之前加的功能，就像我之前说的，我们的产品，可能公司的哲学就是说，我们对方式它本身没有很多偏见，甚至你会看到我们同时支持大家很多的方式，因为我们相信不，你做不同的任务，就同一个人做不同的任务，或者一个公司它不同的那个员工，甚至不同公司。"
+    },
+    {
+      "end_seconds": 3980,
+      "id": "dialogue-circle-39507587#cue-221",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3952,
+      "text": "它的那个需求确实是会有一点不一样的，它的100x是有一点不一样的，我们可能就是采取比较好的几种方式，几种比较好的英文叫Primitive或者底层逻辑，然后我们支持，其实很多用户现在包括我自己在某些天，我其实是把这个项目worktree完全给那个关掉的对，其实我很多时候我都没有看worktree。"
+    },
+    {
+      "end_seconds": 3987.2,
+      "id": "dialogue-circle-39507587#cue-222",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 3980,
+      "text": "怎么把worktree完全关掉？我现在只能去开一个，就是直接开一个东西。但是你这个功能可以直接关掉吗？"
+    },
+    {
+      "end_seconds": 3996,
+      "id": "dialogue-circle-39507587#cue-223",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3988,
+      "text": "没办法直接关掉。那你可以折叠啊。但是好好的问题，因为确实我们现在听到很多人说，我已经很久没有看过worktree了。"
+    },
+    {
+      "end_seconds": 4013.91,
+      "id": "dialogue-circle-39507587#cue-224",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 3996,
+      "text": "我，而且对我来说，其实上手是个巨大的成本。我直接就是对我来说，90%的时候是在用Codex这样的东西嘛。我对worktree这样的这架构是不了解的，所以说我要先学习是什么，然后才决定。就是今天不听你说的话，我都不知道是不是我用错了这种感觉。"
+    },
+    {
+      "end_seconds": 4016.47,
+      "id": "dialogue-circle-39507587#cue-225",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4014,
+      "text": "对，所以说就是带来了极大的理解成本。"
+    },
+    {
+      "end_seconds": 4035,
+      "id": "dialogue-circle-39507587#cue-226",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4017,
+      "text": "对，其实我们还有一个新的，我觉得最好的bots和worktree和这个thread，我们新的概念叫thread，跟你们扣就是跟大家用的codex的就是单条的对话，它非常相似。所以呢，这三个其实我们可以自由选择。我们现在bots是你可以把它关掉，完全关掉啊。"
+    },
+    {
+      "end_seconds": 4053.96,
+      "id": "dialogue-circle-39507587#cue-227",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4035,
+      "text": "我们会加，你可以把这个worktree也可以完全关掉，然后或者把threads也可以完全关掉，我们的三个。三个概念吧，就bot他管理项目，然后每个项目里面有很多这种threads，但是你可以随意选择，你要跟哪一个level，啊哪一个层级那个互动，啊对。"
+    },
+    {
+      "end_seconds": 4063,
+      "id": "dialogue-circle-39507587#cue-228",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 4054,
+      "text": "话说评论区已经吵起来了，就很多人说别别别一定要保留worktree，我们说的不是说要删掉，我们只是说就是增加一个可以把它隐藏的选项。"
+    },
+    {
+      "end_seconds": 4100,
+      "id": "dialogue-circle-39507587#cue-229",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4063,
+      "text": "可以隐藏的选项对，其实因为你看到我其实因为我做各种。非常多样的活嘛，然后我什么都干，然后基本上我是各种方式都会用，对，这右边，所以就是回答鸭哥刚刚说的产品比较矛盾的，对，因为，我们这叫选择性灵活性。对，包括我们组里也是一样，就我们组里的Neil，他是一个，他现在还用终端，所以他能保证我们终端的体验也是非常的好。"
+    },
+    {
+      "end_seconds": 4124,
+      "id": "dialogue-circle-39507587#cue-230",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4100,
+      "text": "我是什么都混着用。然后我们有一些team他就只用Chat UI，有些人只用Bot，所以就比一个我觉得我们team还是蛮折射出一个真正的一个大一点的公司，其实你去了解他们不同的组织，大家的工具的或者是各种工作方式还是比较各式各样的。"
+    },
+    {
+      "end_seconds": 4144,
+      "id": "dialogue-circle-39507587#cue-231",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4124,
+      "text": "我在这儿就觉得有一个东西，我想稍稍就是延伸去讲一下，然后也想邀请曲凯来一起讨论一下啊。这种，你刚刚说了一个关键词“选择性灵活性”这个词有点绕，但是大概什么意思呢？自己的身段特别柔软，因为做工具的人就身段特别柔软，自己没有一个说这是正确的方式，然后强加于所有人。"
+    },
+    {
+      "end_seconds": 4161,
+      "id": "dialogue-circle-39507587#cue-232",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4144,
+      "text": "大家如果大家每个人觉得自己的工作方式特别的，有这个opinion，有观点的话，可能你在评论区也看到了，有的人是什么是worktree然后有的人是说不要worktree，有的人说一定要有worktree，对吧？就大家的感觉是不一样的。"
+    },
+    {
+      "end_seconds": 4181.56,
+      "id": "dialogue-circle-39507587#cue-233",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4161,
+      "text": "那这个时候，作为一个这个工具产品，你既要能适配所有人的需求，同时你要是又是一个有自己有个性的，或者说自己有观点的东西，就会比较难。我的体验呢是，反而是我在国内工作的时候，会觉得国内的这个产品到最后都长成一个样子。"
+    },
+    {
+      "end_seconds": 4206,
+      "id": "dialogue-circle-39507587#cue-234",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4182,
+      "text": "你打开携程，打开这个美团什么东西，你看几乎没区别。但是美国的这些产品呢，就感觉反正就是每个人最后会发展出来自己不同个性。所以说我这个时候想邀请，就是曲凯帮我们看，你觉得是为什么？然后津晶，你觉得你的这个选择性灵活性，我们希望通过这个对话吧，不一定能得到答案，但是希望给大家一些信息，这怎么回事呢？"
+    },
+    {
+      "end_seconds": 4208.925,
+      "id": "dialogue-circle-39507587#cue-235",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4206,
+      "text": "这个选择性灵活性到底是个什么东西呢？"
+    },
+    {
+      "end_seconds": 4247,
+      "id": "dialogue-circle-39507587#cue-236",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4210,
+      "text": "对，那我先讲一下我的看法啊。对我觉得这个是一个很好的观察，就是国内我觉得很多时候大家去追求的是那个最大公约数，我希望做一个产品让最广泛的人群都能用起来，它的潜在的问题就是每个人都觉得这不是给我做的，它不是一个特别sharp的一个切入点，我觉得我自己的观察是，美国的产品很多时候它是从自身需求出发，然后它打一个可能先是一个很小众的人群，然后很务实，我deliver这个东西，重点是它能做什么，而不是它看起来长什么样子或者PR起来长什么样子。"
+    },
+    {
+      "end_seconds": 4249.66,
+      "id": "dialogue-circle-39507587#cue-237",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4247,
+      "text": "这是我觉得可能的一个原因。"
+    },
+    {
+      "end_seconds": 4317.36,
+      "id": "dialogue-circle-39507587#cue-238",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4260,
+      "text": "我想一下。我觉得可能跟两个地区用户的付费习惯不一样吧？可能，特别是从企业的工具来说，这边的企业还蛮愿意为一个比较特殊功能的一个工具付费吧。因为我没有在国内做过什么企业的就是采购吧，我也不是说完全清楚，但我之前可能会看到说，在国内就是企业的采购难度会比就是通过采购的难度会比在美国大很多，所以可能就是如果你的功能做的太小了，或者是太专一了，可能那个他的那个采购员还是采购部门会觉得，那我们干脆自己做一个好了。"
+    },
+    {
+      "end_seconds": 4329,
+      "id": "dialogue-circle-39507587#cue-239",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4318,
+      "text": "对，所以可能是因为这个购买的那个消费端，它的那个影响了，就是最后builder它build的东西不一样。"
+    },
+    {
+      "end_seconds": 4349,
+      "id": "dialogue-circle-39507587#cue-240",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4329,
+      "text": "对。我看立正在忙，我再补充一个问题。我其实刚才就一直很好奇的，你一上来你讲了说你从400个agents现在到了100个agents，后面你好像又画了个线，是说可能会再回到四百，是吗？我看那个图上写……"
+    },
+    {
+      "end_seconds": 4350,
+      "id": "dialogue-circle-39507587#cue-241",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 4349,
+      "text": "是的，是的。"
+    },
+    {
+      "end_seconds": 4372.99,
+      "id": "dialogue-circle-39507587#cue-242",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4350,
+      "text": "对，所以我想问的也是跟这个相关的，我再补充一个信息，我这两天刚看到一个报道说，YC现在里面的solo founder是特别多的。他们以前其实是反对solo founder的，对，所以你觉得未来到底？一个公司应该是几个人，然后大家是每个人要怎么用这些agents？"
+    },
+    {
+      "end_seconds": 4441,
+      "id": "dialogue-circle-39507587#cue-243",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4374,
+      "text": "对，其实哎，这个蛮有意思的。YC也是在一个这种曲线的那个过程中，我觉得未来还是会回到人越多越好。对，因为就是上次跟那个立正那个采访也说了，我其实挺看好人类的，为什么呢？我们当然觉得AI能帮我们替代很多，就是比较繁琐的一些事情，比如说我们刚才release bot还有我们的一些UI end-to-end test，就是都有bot帮我们解决，然后以及这种数据量处理比较大的这种，但是我觉得它就能给我们足够多的空间，让人做一些更加创新的决定，以及就是说就回到我刚才100x最重要的就是做好决定，"
+    },
+    {
+      "end_seconds": 4488,
+      "id": "dialogue-circle-39507587#cue-244",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4441,
+      "text": "我觉得人的灵活性以及人的创造性，以及人与AI，它智力毕竟是不同的。我觉得AI智力很高，但是人的智力可能说不一样的维度吧。就说未来还是需要很多人来，就给那个其他人和AI指明方向。所以我觉得，现在有一部分人、一部分公司通过AI走在了前面，以至于他觉得，那我可能少一些人，我都能达到同样多的效果，那我就少一些人。"
+    },
+    {
+      "end_seconds": 4535,
+      "id": "dialogue-circle-39507587#cue-245",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4488,
+      "text": "但是后来，跟那种跑步机还是什么原理一样的，后来大家都在同一条传送带上，大家都越跑越快，所以对你的期待也很高。所以你又回到了，哎，我发现我又得跟大家一起对比，我就是竞争的时代，然后我又得需要很多人来管理这些AI。所以其实我包括看YC，我也会发现，其实YC在经历了一个Solo founder啊，撑场子的一个时代，现在又回到了，还是要看一个founding team，就是人够不够多，以及他们就是能不能有人去做sales，能不能有人去做marketing，"
+    },
+    {
+      "end_seconds": 4542.76,
+      "id": "dialogue-circle-39507587#cue-246",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4535,
+      "text": "然后有人就是专心build，基本上跟没有AI之前的那种结构，差不多了，对。"
+    },
+    {
+      "end_seconds": 4576.4,
+      "id": "dialogue-circle-39507587#cue-247",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4550,
+      "text": "好呀，那我们继续。你的一天，我们可以稍稍快一点再过一下。刚刚我们讲到了，你收到了海量的需求，然后把它排，可能几个P0大家做掉，然后几百个P1呢，大家看着做。之后呢，会有这个release bot，然后去按照你事先设计好的人和AI的分工，去把这些东西给这个发布。"
+    },
+    {
+      "end_seconds": 4578.4,
+      "id": "dialogue-circle-39507587#cue-248",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 4577,
+      "text": "接下来的。"
+    },
+    {
+      "end_seconds": 4595,
+      "id": "dialogue-circle-39507587#cue-249",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 4580,
+      "text": "接下来的话，我想一下。我会做很多不同的事情吧。我可以分享一下，刚才有人说想看soul。对。"
+    },
+    {
+      "end_seconds": 4596,
+      "id": "dialogue-circle-39507587#cue-250",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 4595,
+      "text": "soul，灵魂。对。"
+    },
+    {
+      "end_seconds": 4629,
+      "id": "dialogue-circle-39507587#cue-251",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4596,
+      "text": "这是一个soul。其实我想说，这是我第一天看它。我一般都是跟它在对话里面，以及它自己每天dream的时候。这个是做UI/UX的design的，我知道大家的很多反馈是我们UI/UX做的不够好，确实是以前不够好，以前没有这个bot，bot是最近有的，他不背锅，对，所以之后的很多UI/UX会好很多。"
+    },
+    {
+      "end_seconds": 4660,
+      "id": "dialogue-circle-39507587#cue-252",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4629,
+      "text": "UI/UX bot它基本上你可以看到HTML出现了很多次。能大一点。然后还有一个比较重要的，我一般给AI就说，我不相信他提出的一种方案，就说一般来说不管是UI/UX也好，哪怕是后端，是做什么事都好，必须得有几种方案，然后他得告诉我就是为什么你要最后选了那个方案。"
+    },
+    {
+      "end_seconds": 4679,
+      "id": "dialogue-circle-39507587#cue-253",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4660,
+      "text": "如果因为他不告诉我这几种方案，我就没有信心，就是说他真正的做了一个非常全的那种收集吧。我觉得这是我个人绝对不能让步的一件事情，就是说跟人也好，跟我们组员也好，就是每次，有人提出一个，就说，哎，我们要不要这么做？我说，哎，那你得告诉我有没有其他方法做？"
+    },
+    {
+      "end_seconds": 4680.97,
+      "id": "dialogue-circle-39507587#cue-254",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4679,
+      "text": "为什么你最后选了这一个？"
+    },
+    {
+      "end_seconds": 4703,
+      "id": "dialogue-circle-39507587#cue-255",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 4681,
+      "text": "得有个why。对，好，我这稍微说一下，就小红书上说大家有没有，就是管没管小红书评论？有的，我一直在看，然后要有相应的问题会问的。然后有其他的同学会说这次聊的大家会觉得outline不清晰。我也说一下，因为津晶是很忙很忙的，你看到她每天要做多少事情。"
+    },
+    {
+      "end_seconds": 4727,
+      "id": "dialogue-circle-39507587#cue-256",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 4703,
+      "text": "她有更多时间，她产品可以花十倍的时间去做。我们能请到她也是占用了她非常宝贵的时间。如果大家觉得回头想要一个更organize什么更有结构的或者更清晰的梳理的话，我们也会发到这个超线性学院里边。我们今天是希望用这个进行有限的时间，给我们回答更多的重要的问题。"
+    },
+    {
+      "end_seconds": 4760.46,
+      "id": "dialogue-circle-39507587#cue-257",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 4727,
+      "text": "然后，如果大家一时觉得就是哦还没有听懂，或者说是觉得这个东西缺乏一些上下文，我们回头会把这个东西补上，然后会给大家来一些更多的解读。所以说大家放心，到时候回去看就是回放和解读的话，就会看懂更多的东西。但是我可以跟大家说，我们几个人和就是大家，如果在评论区里面去看的话，会看到很多人是看到了他们想看的东西，只不过不同的人想看的东西是不一样的，所以说不可能就是今天这场直播满足每一个人的就是从头到尾的需求。"
+    },
+    {
+      "end_seconds": 4763.6,
+      "id": "dialogue-circle-39507587#cue-258",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4762,
+      "text": "不好意思，大家。"
+    },
+    {
+      "end_seconds": 4773,
+      "id": "dialogue-circle-39507587#cue-259",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4764,
+      "text": "没有，很好啊！我们再打开你给大家准备的outline，看你有什么还就是提前准备的，想跟大家分享的东西。"
+    },
+    {
+      "end_seconds": 4784.56,
+      "id": "dialogue-circle-39507587#cue-260",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4773,
+      "text": "好呀，对，我看一下，是在OK，再分享一下屏。"
+    },
+    {
+      "end_seconds": 4811.923,
+      "id": "dialogue-circle-39507587#cue-261",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4785,
+      "text": "然后我还是想请鸭哥也从你先分享，你先分享完了以后呢，我想请鸭哥就是帮大家再进行一个100x的这个讨论，这个讨论我觉得对大家来说可能是最重要的一个话题，就是到底什么是刚刚说的是decision和怎么成为一个和你看到的这些人和他们是一些什么样的特质，他们出现在什么样的公司里边，然后他们每天的时间是怎么花的，等等。"
+    },
+    {
+      "end_seconds": 4836.05,
+      "id": "dialogue-circle-39507587#cue-262",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4812,
+      "text": "然后因为其实我和鸭哥天天干的就是这件事儿嘛，就是培养大家成为这种100x，所以说我们也特别希望在这里边多听一些，就是尤其包括硅谷的一些像你身边的founder朋友，或者说是一些其他的人，他们是怎么识别的？他们看到了什么样的特质会觉得这个人很厉害，我特别想招过来，我特别想花一百万美元把他招过来，这可能是很多人感兴趣的话题。"
+    },
+    {
+      "end_seconds": 4838,
+      "id": "dialogue-circle-39507587#cue-263",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 4837,
+      "text": "好。行。"
+    },
+    {
+      "end_seconds": 4839,
+      "id": "dialogue-circle-39507587#cue-264",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 4838,
+      "text": "好嘞。"
+    },
+    {
+      "end_seconds": 4863,
+      "id": "dialogue-circle-39507587#cue-265",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4839,
+      "text": "那我就先非常快速的过一下今天准备的内容啊。第一，当然刚才回答了400个agent，我们现在又回到了从400个回到100个，然后现在正处于一个train这个bot的时间。如果我们让bot更好地理解我们想要干的事情，我们相信它能够管理更多的agents。"
+    },
+    {
+      "end_seconds": 4892.06,
+      "id": "dialogue-circle-39507587#cue-266",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4863,
+      "text": "这是一月份我们的目标。第二个想说的我们就是工作的流程是，就你可能刚刚大家比较碎片化的看到了我，又用bot。我比较集中的一些活，我也会用workspace和worktree。同时我们的work，会从各个地方触发，比如说我在Slack，我们经常会在Slack里面就tag一个bot，它就开始干活了。"
+    },
+    {
+      "end_seconds": 4925.77,
+      "id": "dialogue-circle-39507587#cue-267",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4894,
+      "text": "我有时候也会就是用语音来干活。我个人还特别喜欢一个Command+E，然后就语音让它给我，比如说我可以说give me an HTML file that explains, you know, what happened in this entire PR. It must be very clearly, like, a visual indicator of the whole design, as well as what the user will visually see.对，"
+    },
+    {
+      "end_seconds": 4950.7,
+      "id": "dialogue-circle-39507587#cue-268",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 4926,
+      "text": "基本上我们派活就很快。第三个当时想讲的就是怎么来review这个AI的output。可能刚刚大家也看到了一些，一个是从这个Activity Center里面review，一个是让AI它本身review，另外一个我刚才没有展示到的，我看一下这个能不能分享。"
+    },
+    {
+      "end_seconds": 4998,
+      "id": "dialogue-circle-39507587#cue-269",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4956,
+      "text": "对，我们还会有一些就是有UI的review skill，我们整个team分享的，因为大家最近对我们的UI反馈很多嘛，然后我们就比如说有一天我会给一个AI一个prompt，就说，哎，大家说我们的UI不够精致，等等，你能不能帮我们看一个区域，比如说我们bot UI不够精致，你就想办法让它变得更精致，然后把你的结果给我们一个这种汇总，然后我可以就，直接在上面那个标注我的决定，好，它会让我很直观的看到，哎，这个是不是更好？"
+    },
+    {
+      "end_seconds": 5001.95,
+      "id": "dialogue-circle-39507587#cue-270",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 4998,
+      "text": "哎，其实也想听听评论区大家觉得这是更好吗？还是不是更好？"
+    },
+    {
+      "end_seconds": 5015,
+      "id": "dialogue-circle-39507587#cue-271",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 5003,
+      "text": "大家评论区里边可以打打字，觉得这个功能怎么样？这是你们第一方的功能还是第三方插件？"
+    },
+    {
+      "end_seconds": 5064.43,
+      "id": "dialogue-circle-39507587#cue-272",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5015,
+      "text": "第一方的功能。对，然后我们有时候组里开会的时候，就会一起来过一下AI做的proposal，因为很多时候它不一定是好的。这个我觉得可太不好了吧？对，这个就直接skip。对，这是我们review的一种方式吧。就大家可以比较有创意，一些我相信就是可能不光前端后端都有一种就是能让它很直观的，可能人还是一个偏视觉的一个动物，就说后端的话可以review它的architecture等等的，然后前端的话就这种UI的review方式，我们还就是会用蛮多这种的方式。"
+    },
+    {
+      "end_seconds": 5115,
+      "id": "dialogue-circle-39507587#cue-273",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5065,
+      "text": "好，最后一个这我本来计划的最后一个内容，大家很好奇，就这么让AI狂奔的话，token和machine怎么解决的话，token的话，我们有各种不同的subscription啊，具体就我就不说多少个了，反正我们就是有超级多的不同的subscription啊，每个subscription也是如果在允许的情况下，尽量的多，因为如果你有足够多的subscription，基本上就相当于每个月至少是几万美元的API cost，这是一个可能是就像刚才说的最大杠杆的一个东西。"
+    },
+    {
+      "end_seconds": 5127.29,
+      "id": "dialogue-circle-39507587#cue-274",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5115,
+      "text": "Orca有那个自动切换，当你的subscription一个用完了，它会切换到另外一个。我们还要再加了一个，就是说可以在两个不同的subscription切换，比如说Codex用完了，它就可以切换到Claude Code。"
+    },
+    {
+      "end_seconds": 5145.88,
+      "id": "dialogue-circle-39507587#cue-275",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5128,
+      "text": "这个还挺重要的，因为我们其实在没有这个自动切换的subscription之前，我的bot它基本上每天都会可能每一两个小时还会挂一次，挂了，然后我要手动去切换，然后手动切换完了，我跟他说，哎，继续继续。那现在就是毫无感觉，它就一直自己的在那里动。"
+    },
+    {
+      "end_seconds": 5166.47,
+      "id": "dialogue-circle-39507587#cue-276",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5146,
+      "text": "对，第二个就说，如果跑有时候跑的bots比较多，特别是它会进行一些什么TypeScript server或者Docker server啊，它会就是让整个机器都慢下来。所以呢，我一般，你可以看到我有几台机器连接在一起的。"
+    },
+    {
+      "end_seconds": 5198,
+      "id": "dialogue-circle-39507587#cue-277",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5167,
+      "text": "我们社区还有人做了一个非常好的插件，就是能让你看到你的每个不同的远程的机器的那个随时的内存等等的，对，所以我就会跟AI说，你要监测那个那机器的怎么说它的，CPU和内存，看情况，你就把每个Orca Bot它的Worker，它其实是可以在任意一台你相连的机器。"
+    },
+    {
+      "end_seconds": 5209.5,
+      "id": "dialogue-circle-39507587#cue-278",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5198,
+      "text": "然后Bot，我就说你监测它，你的worker，你就把它派在那个内存没有那么紧张的那台机器上面，内存和CPU，对。"
+    },
+    {
+      "end_seconds": 5230,
+      "id": "dialogue-circle-39507587#cue-279",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 5211,
+      "text": "话说我们这儿我发现有还有三分钟，但是我想问可不可以拖个堂啊？因为应该还有不少问题，包括刚刚说的这个100x Engineer，然后曲凯这边还有一些就是创业和这个公司发展，或者说是AI趋势，然后观众有些一些问题，我们拖个三十分钟可以吗？"
+    },
+    {
+      "end_seconds": 5236.58,
+      "id": "dialogue-circle-39507587#cue-280",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 5230,
+      "text": "太好了，太好了，可以行，因为知道你这个时间，好，继续继续，好啊。同时鸭哥也欢迎随时，你来。"
+    },
+    {
+      "end_seconds": 5280,
+      "id": "dialogue-circle-39507587#cue-281",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5237,
+      "text": "好，最后一个就是说，可能还有一个非常重要的就是说，即使有这么多token和模型，也我觉得就是项目本身也要就是代码要进行一些优化，才能不浪费这些。比如说我们就，我们会不停的删tests AI它特别喜欢加test，但是就是有人做了一个eval，就是说大大部分加的test它其实并没有任何作用，所以我们就我们有一个bot，它的功能不是加test，它的功能是删test，因为就是每个PR AI它自然而然它就会加很多test，就是即使我们告诉它不要加，它也会加，"
+    },
+    {
+      "end_seconds": 5312,
+      "id": "dialogue-circle-39507587#cue-282",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5280,
+      "text": "然后呢就有个单独的删test，以及呢我们把我们的lint就换成了Oxlint，现在就lint的话也会快很多，然后它相对你的那个机器的怎么说内存等等的压力都会少很多，所以就是定期就我看Potato就是土豆姐她也有很多Prompt就帮你定期就是检查一下你的项目是不是有多余的AGENTS.md，多余的各种。"
+    },
+    {
+      "end_seconds": 5326.56,
+      "id": "dialogue-circle-39507587#cue-283",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5312,
+      "text": "各样的MD以及你本身跑的那些script是不是啊？垃圾script就是并不需要的。这些都会损失subscription或者你的machine的time。对。"
+    },
+    {
+      "end_seconds": 5355,
+      "id": "dialogue-circle-39507587#cue-284",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5329,
+      "text": "我是用鸭哥的Context Infrastructure的第二课，它里边有很多就是教大家怎么样子去系统性的总结你要做的东西，然后删掉不该有的东西。我自己的一个痛苦经历是我那个问问立正嘛，然后总共花了可能不到两百美元，其中一百多美元是他一次test然后花掉的，就是所有用户加起来用了不到一百美元，然后剩下的他一次test用了一百，所以说这个很重要。"
+    },
+    {
+      "end_seconds": 5383,
+      "id": "dialogue-circle-39507587#cue-285",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 5355,
+      "text": "然后我刚刚看到评论区好多的问题，就是其中你在展示控制remote computer的时候。评论区说，原来还有这个功能。然后这个自动切换subscription的时候，评论区说，哎，还有这个功能。那从你这个创始人角度来说的话，你如果说给大家说几个你觉得Orca很重要，但是可能很多第一次的用户不知道的功能的话，比如说刚才那个控制电脑的，我觉得其实一个其中之一。"
+    },
+    {
+      "end_seconds": 5384.8,
+      "id": "dialogue-circle-39507587#cue-286",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 5383,
+      "text": "你给大家讲几个功能呗？"
+    },
+    {
+      "end_seconds": 5403.9,
+      "id": "dialogue-circle-39507587#cue-287",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5385,
+      "text": "好，行，我分享一下屏幕。对，可能第一个就是说，大家在看到，我们有一个插件store，可能现在大家已经知道了，就是插件store里面可以找到很多很好的，就是社区。"
+    },
+    {
+      "end_seconds": 5405.98,
+      "id": "dialogue-circle-39507587#cue-288",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 5404,
+      "text": "来，你说几个你喜欢的插件。"
+    },
+    {
+      "end_seconds": 5451,
+      "id": "dialogue-circle-39507587#cue-289",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5407,
+      "text": "我主题，我特别喜欢主题，我每天就是会就是尝试不同的主题吧。还有就是语言。当然可能编程的可能会用的比较多，你会看到语言在不同的不停的完善，有很多就是远程虚拟机的，然后比如说Instabox，他们也比较火，这个功能可能大家不知道，你如果用Orca新增一个主机，就是新建一个工作树，你是可以添加，不仅是这种远程的电脑，你其实可以添加一个远程的云服务器，对。"
+    },
+    {
+      "end_seconds": 5498,
+      "id": "dialogue-circle-39507587#cue-290",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5451,
+      "text": "然后这种远程的云服务器的话，你，我们没有，我们现在没有我们自己的云服务器，所以你就可以从这种，怎么说远程的各种虚拟机的这种提供商，他们都写了他们自己的，就是跟Orca能衔接的比较好的一个recipe对，你装上这个插件，你得有一个他们的那种，怎么说账号，然后你就可以在Orca里面的每一个，就是每一个worktree，都可以跑在一个不同的云机器上，你完了之后那个云机器它可以自动关闭，对，我觉得这个是一个非常非常更高阶的一个用法吧，对，就我们蛮多enterprise企业的用户他们是这样用的，"
+    },
+    {
+      "end_seconds": 5504,
+      "id": "dialogue-circle-39507587#cue-291",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5498,
+      "text": "因为他们有他们自己企业内部的那个云机器。对。"
+    },
+    {
+      "end_seconds": 5511,
+      "id": "dialogue-circle-39507587#cue-292",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 5504,
+      "text": "还有没有？或者就是介绍完了以后，我们可以直接到那个100x engineer的话题。"
+    },
+    {
+      "end_seconds": 5536.68,
+      "id": "dialogue-circle-39507587#cue-293",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 5511,
+      "text": "行，我看还有一个应该是我想找视频编辑，就说这里其实有很多视频编辑的小插件，我觉得还蛮惊喜的，我非常推荐大家去看一下。对，其他的功能就是，一定要用我们的这个账户管理和切换，真的特别好用。我觉得有它之后你有一种你实现了AI那个自由的错觉吧？"
+    },
+    {
+      "end_seconds": 5577.66,
+      "id": "dialogue-circle-39507587#cue-294",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5537,
+      "text": "对，还有一个比较好用的东西Orca的Artifacts，我可以看一下，是哪个？对，Artifacts对，你可以在那个设置里面搜索，然后它就相当于我知道Claude它本身有artifacts，但是那需要你的teammate他也是那个有一个Claude的账号，如果你的那个组员或者你想分享的人没有这个账号的话，你可以试下Orca的就是直接跟他分享链接，他就可以看到你的那个啊。"
+    },
+    {
+      "end_seconds": 5612.4,
+      "id": "dialogue-circle-39507587#cue-295",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5578,
+      "text": "分享的这个HTML就对我们组之间的就组员之间的协作还挺方便的。对，行，我觉得差不多就这些吧。大家可能，如果大家想看的更多，就去那个设置里面，其实有很多各种各样的功能。比如说，其实是Orca的浏览器也比较好，浏览器是可以有，我看一下，对，你可以自带你的Chrome的插件。"
+    },
+    {
+      "end_seconds": 5645.57,
+      "id": "dialogue-circle-39507587#cue-296",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5614,
+      "text": "对，如果你要做UI设计的话，你的那个不管是localhost还是你的远程的网站上，你都可以直接抓取这个元素，然后给AI，然后并且你可以在这个上面绘图，然后绘完了之后，同样的你就给AI我们还有一个视频的标注功能，然后有在你跟那个在chat里面，如果你AI有一个视频，你可以直接在视频上面每一帧标注，就说哎我要你这样，我要你那样，然后统一把标注发给AI。"
+    },
+    {
+      "end_seconds": 5657.97,
+      "id": "dialogue-circle-39507587#cue-297",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5647,
+      "text": "大家可以看一下我们的那个官网上的文献，在这好。那大概就这样。"
+    },
+    {
+      "end_seconds": 5675,
+      "id": "dialogue-circle-39507587#cue-298",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 5659,
+      "text": "好呀。接下来我等等。刚刚还有一个，我发现在B站和YouTube经常问的协作，而且好像大家去说，我没有用过Multica，所以说我不知道。大家说Multica的协作团队协作是比较好用的，Multica的团队协作这个支持吗？"
+    },
+    {
+      "end_seconds": 5679.41,
+      "id": "dialogue-circle-39507587#cue-299",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 5675,
+      "text": "或者说是好用吗？或者说未来打算更多的用吗？"
+    },
+    {
+      "end_seconds": 5712,
+      "id": "dialogue-circle-39507587#cue-300",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5680,
+      "text": "对，我们现在bot它是带团队协作的，你可以管理谁可以access bot，然后呢之后我们还有下一版的一个bot，就是说每个bot你可以分区的看到那个组员的那个对话，然后还有我们有更多的团队协作功能会加入。比如说刚才Artifacts之后的话，是可以团队在上面标注，标注完了，你的AI是可以读到团队在上面的标注。"
+    },
+    {
+      "end_seconds": 5729.57,
+      "id": "dialogue-circle-39507587#cue-301",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5712,
+      "text": "所以因为我开始也说了嘛，Orca有蛮多的那个企业级用户，然后对企业级用户，其实协作是他们一个特别看重的一个方向，所以我们也会在这方面就是做更多的支持。"
+    },
+    {
+      "end_seconds": 5760,
+      "id": "dialogue-circle-39507587#cue-302",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 5730,
+      "text": "好的，我觉得这些功能都很棒。在这个100x engineer，AI高手的地方，我想请鸭哥来bridge一个gap。我觉得观众想象的100x engineer和真实的100x engineer其实是不一样的，或者说观众的想象，很多观众想象的100x engineer呢是黑客帝国，对吧？"
+    },
+    {
+      "end_seconds": 5789.57,
+      "id": "dialogue-circle-39507587#cue-303",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 5760,
+      "text": "打字飞快，然后这边开很多个屏幕，然后这边啪啪啪三十个agents，那边100个agents，然后这边就是对吧？复杂的界面，然后就是好多个电脑，然后就是可以同时调度很多个AI，同时做很多事儿，起码鸭哥认为不是这个样子的，那我就想请鸭哥去描述一下他心中的100x Engineer是什么样子，然后再请就是津晶你来描述一下，然后我觉得曲凯，如果你愿意描述的话，也请你描述一下。"
+    },
+    {
+      "end_seconds": 5816,
+      "id": "dialogue-circle-39507587#cue-304",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5790,
+      "text": "对，这是一个我也一直都有的问题，我现在也确实需要把一个gap给填上，一头是Orca关于100x engineer的愿景，比如说我们需要去提升人类的决策质量。另外一头是Orca为了实现这个目标所做的事情。从刚才的讨论来看，基本上从历史上，包括历史可以分成三件事。"
+    },
+    {
+      "end_seconds": 5855,
+      "id": "dialogue-circle-39507587#cue-305",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5816,
+      "text": "第一件事是多agent多，订阅横向拓展。第二件事是提升技术透明度，比如说worktree。第三件事是利用Bot来隐藏实现细节。那其实这二者之间我没有看到一个特别大的关联。我的理解是，如果我们把它看成一个三层的金字塔的话，最顶上的金字塔是提升决策质量，最底层是那三条线，中间我会期待一件事情是说让人有选择的做事我如果想要实现100倍的效能提升，我必须要放弃很多的东西，我只专注在非常有限的几个点上面。"
+    },
+    {
+      "end_seconds": 5869.383,
+      "id": "dialogue-circle-39507587#cue-306",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 5855,
+      "text": "但是目前我这是让我比较困惑的，我没有看到Orca他是怎么做出这个选择的，或者说，也许我们我的这个观点本身就是有缺陷的。我就非常感兴趣，津晶对这个的看法，这三层，比如说我们到底应该填什么？"
+    },
+    {
+      "end_seconds": 5892.0,
+      "id": "dialogue-circle-39507587#cue-307",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5870,
+      "text": "OK，就说你看现在看到了一个从Bot worktree啊，然后以及Agent这几个层面，然后我刚才也提到了，就是要做100x，从要从决定开始，然后那你觉得这中间一个跳跃性，对吧？是这个意思，是。"
+    },
+    {
+      "end_seconds": 5914.62,
+      "id": "dialogue-circle-39507587#cue-308",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 5892,
+      "text": "或者我再用一句话概括一下，最终的目标是100x，是做出高质量决策。Orca选择的路线是多Vendor横向拓展，更好的技术透明度，比如worktree和利用Bot隐藏实现细节。这二者之间，我感觉中间好像跳了一个步骤，我就想请津晶把这个联系一下，为什么Orca选了这三条路来实现这个目标？"
+    },
+    {
+      "end_seconds": 5948.52,
+      "id": "dialogue-circle-39507587#cue-309",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5915,
+      "text": "OK，好，行，对，第，第一个就是说，首先为什么worktree被选择了？我们当时选择worktree的时候是，我们其实是从Cursor，其实我们在自己做Orca之前，我们是Cursor和Claude Code的用户，因为大家可能记得，去年12月份的时候Cursor还是比较火的。"
+    },
+    {
+      "end_seconds": 5977.07,
+      "id": "dialogue-circle-39507587#cue-310",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5952,
+      "text": "大家回忆一下，Cursor也算VS Code的一个差不多的版本吧。基本上就是同时一个时候一个feature就整个这个页面，现在你看到左边有很多feature，但之前Cursor是一个feature啊。基本上一年之前大家还是这样的一个工作方式啊。"
+    },
+    {
+      "end_seconds": 6000,
+      "id": "dialogue-circle-39507587#cue-311",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 5978,
+      "text": "我们之前也做了尝试，我们当时还没有Orca之前，我们就同时开三个Cursor的window。然后当时Cursor它是每个window都带了一个LSP，就叫language server。基本上language server是非常的RAM intensive，就说我基本上开了三个，sorry，Cursor的窗口，我的电脑就不行了。"
+    },
+    {
+      "end_seconds": 6040.23,
+      "id": "dialogue-circle-39507587#cue-312",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6000,
+      "text": "对，我也根本看不过来三个窗口啊。后来我们用上Claude Code就在Ghostty里面，Ghostty它也是没有原生的worktree啊，所以基本上我的我要同时做五件事的话，我得管理Work worktree的life cycle，所以就为什么我们一开始的创新是worktree，是因为，其实是一个很现实的创新，你没有worktree，你就没办法同时推进这么多的功能，比如说我要review PR，那我要review 20个或者100个PR同时，然后每个PR我要跑一个Dev Server来validate它，"
+    },
+    {
+      "end_seconds": 6064.15,
+      "id": "dialogue-circle-39507587#cue-313",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6041,
+      "text": "所以，可能这个现在看起来好像worktree就很莫名其妙，对吧？就是为什么worktree是一个primitive，但就是当时Orca的历史是，从Cursor到Claude Code在Ghostty，以及到worktree对我们来说是一个非常大的100x的Unlocker。"
+    },
+    {
+      "end_seconds": 6090,
+      "id": "dialogue-circle-39507587#cue-314",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 6065,
+      "text": "我注意到里面提了一个很有意思的东西，是说worktree它为什么要把它作为一等公民，是为了支持我们能够高效的推进和review20到100个PR。那我的问题是，为什么高效的review20到100个PR是100x，或者说这里面似乎有个隐含的前提，我review的PR越多，我的效率就越高，这是一个那大家发现高手都是这么用的吗？"
+    },
+    {
+      "end_seconds": 6091.94,
+      "id": "dialogue-circle-39507587#cue-315",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 6090,
+      "text": "还是说是。"
+    },
+    {
+      "end_seconds": 6114,
+      "id": "dialogue-circle-39507587#cue-316",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6093,
+      "text": "对，我觉得我们现在处在一个过渡期吧。我们不是最近一个月推出的Bot嘛？我觉得这一个月其实发生了很多事情。就这两个月吧，就是第一，我们看到Grok Bot，其实是看到了SpaceX team，他们就是将Bot作为一个他们主要的一个development的方式。"
+    },
+    {
+      "end_seconds": 6139.8,
+      "id": "dialogue-circle-39507587#cue-317",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6114,
+      "text": "其实，相信很多人也follow那个土豆姐Potato，然后我们也是从SpaceX这样先进的一个团队，他们身上学到了很多东西，所以，第二个是，这两个月发生的，我们现在有了更好的、更多的model，所以我觉得我们是在处于一个从worktree向bot过渡的阶段。"
+    },
+    {
+      "end_seconds": 6170,
+      "id": "dialogue-circle-39507587#cue-318",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6141,
+      "text": "对，在没有这个很好的AI model或者没有bot这样，就是更这么dev bot这种一个focused primitive之前，worktree就是基本上我们作为并行的一个颗粒度吧，如果你是一个engineer的话，那确实你要100x，看你干的活不一样嘛。"
+    },
+    {
+      "end_seconds": 6196.79,
+      "id": "dialogue-circle-39507587#cue-319",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6170,
+      "text": "如果你是非常design intensive，那可能你一天就专注把这一件事干好就行了。但如果你的任务是把这个你的GitHub或者Jira或者这个Ticket给清空，那就是怎么样让你高效的清空它，把Ticket给转化为PR，那对这样一个群体来说，它就是100x的一个方式，对。"
+    },
+    {
+      "end_seconds": 6206,
+      "id": "dialogue-circle-39507587#cue-320",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 6198,
+      "text": "鸭哥有没有follow up？我已经听到了好多点，我觉得我想帮大家弥补一些东西。对，鸭哥，你有没有follow up的问题？或者说。"
+    },
+    {
+      "end_seconds": 6207.28,
+      "id": "dialogue-circle-39507587#cue-321",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6206,
+      "text": "立正，你先来吧。"
+    },
+    {
+      "end_seconds": 6211.28,
+      "id": "dialogue-circle-39507587#cue-322",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 6208,
+      "text": "你先问，你先问，因为我想一起总结。哦。"
+    },
+    {
+      "end_seconds": 6235.13,
+      "id": "dialogue-circle-39507587#cue-323",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6212,
+      "text": "这边我想做的一个follow up是说，那为什么不去做evaluation呢？我的想象是，如果做好了evaluation，evaluation未必是unit test未必是integration test，而是可以是一个LLM，它去drive一个东西，按照既定的原则去做test，去操纵，去验收，是这样。"
+    },
+    {
+      "end_seconds": 6252,
+      "id": "dialogue-circle-39507587#cue-324",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 6237,
+      "text": "我们想解决的问题是这样，我们想提效100倍，那它有两种可能的方法，一种是我们把AI本身提效100倍，比如说你开发加速100倍。但是我个人的观点是，瓶颈可能不在AI上，瓶颈或者说不在开发上，而在验收上，这是为什么？"
+    },
+    {
+      "end_seconds": 6264,
+      "id": "dialogue-circle-39507587#cue-325",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 6252,
+      "text": "刚才我们也提到，如果一个人能够review七十个、100个PR，那确实他的效率可以有七十倍、100倍的提升。那我的问题是，为什么我们要做这么机械的改动，而不是去把review做好呢？"
+    },
+    {
+      "end_seconds": 6288,
+      "id": "dialogue-circle-39507587#cue-326",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 6264,
+      "text": "哦，对，这是个好问题。Orca的母公司叫Stably AI，我们Stably AI以前就是做用AI Testing来帮大家更好的review这个产出，为什么我们后面转向为Orca的原因是因为，我们觉得，就说你刚才提到的，就说，哎，能不能让AI把它做得更好？"
+    },
+    {
+      "end_seconds": 6309,
+      "id": "dialogue-circle-39507587#cue-327",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6288,
+      "text": "我觉得那应该是AI model lab做的事情，因为我们之前做Stably AI就相当于我们可能会花一两年，然后不停的tune prompt，不停的甚至fine-tune这个model等等做，然后做的很多努力，到了最后就发现，哎，其实下一个model它变得更好了，它的review，你甚至都不需要人review了，等等。"
+    },
+    {
+      "end_seconds": 6332,
+      "id": "dialogue-circle-39507587#cue-328",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6309,
+      "text": "所以，我们在做Orca的时候，之前跟立正那个采访也说到，我们就非常非常的特意的选择了，就是怎么说？你这种看起来非常机械，非常，看起来比较trivial，就是不太宏大。"
+    },
+    {
+      "end_seconds": 6332.655,
+      "id": "dialogue-circle-39507587#cue-329",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 6332,
+      "text": "小事。"
+    },
+    {
+      "end_seconds": 6343.56,
+      "id": "dialogue-circle-39507587#cue-330",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6332,
+      "text": "就是小比较微小的一些细节，因为我觉得这是我们这样一个比较怎么说？接地气的团队做的一件事情。"
+    },
+    {
+      "end_seconds": 6368.92,
+      "id": "dialogue-circle-39507587#cue-331",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6344,
+      "text": "对，实用主义。我觉得是时候我来总结一下我听到的东西，我觉得我打通了任督二脉。我来总结一下，然后你们三位嘉宾来给我看我说得对不对。我说观众心中的想象和真实的100x engineer之间有一个gap鸭哥的这个生活的现实呢，和津晶生活的现实也有一个这个gap。"
+    },
+    {
+      "end_seconds": 6395,
+      "id": "dialogue-circle-39507587#cue-332",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 6369,
+      "text": "这个是个什么现实呢？鸭哥的这个现实是什么问题他自己都可以解决，就是什么都是举一个具体的例子，就是鸭哥的车库有一个，他想在车库里边增加一个图像识别的功能，让他反正就是可以自动化一个东西。那鸭哥呢，就是搞了一个单片机，然后搞了一个就是很省电的这个摄像头，然后自己train了一个图像识别算法，然后去让这个车库自动化了。"
+    },
+    {
+      "end_seconds": 6409,
+      "id": "dialogue-circle-39507587#cue-333",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 6395,
+      "text": "然后他说，这个方案实在是太简单了，这个方案就是成本又低，然后动作又快。我也只不过是跟AI说说话，然后人家就帮我搞定了。普通人根本就不会这么想然后鸭哥就把这个东西做成了他的一个solution，所以说这是鸭哥的现实。"
+    },
+    {
+      "end_seconds": 6431,
+      "id": "dialogue-circle-39507587#cue-334",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 6409,
+      "text": "那我跟着鸭哥去学习呢，我就会发现哦，我用了鸭哥这个做出来的Context Infrastructure非常爽，用了鸭哥做出来这个skill非常爽，然后我也解决了很多问题。但问题是呢，就是鸭哥以为那个东西门槛不高，但是其实那个东西的门槛你真的去做了，门槛不高，但是实际的门槛是很高的所以鸭哥才会出来这个问题，就是说你何不把evaluation这个问题给解决了？"
+    },
+    {
+      "end_seconds": 6457,
+      "id": "dialogue-circle-39507587#cue-335",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6431,
+      "text": "这个是个解决不了的问题，evaluation呢，它是一个鸭哥看到任何的evaluation，它都是能想出来，在现在的技术条件下怎么样子解决的更好。且模型越厉害，它的这个evaluation就会越有效的。但是这个我不觉得是一个大众可以做的，或者说有一个general solution的事情或者说，可能也许对于创业公司来说，最general的solution就是依赖模型的提高。"
+    },
+    {
+      "end_seconds": 6478,
+      "id": "dialogue-circle-39507587#cue-336",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6457,
+      "text": "所以说有这么一个gap，这个是鸭哥说的那条路径是理论上成立，但是它一定是对小部分人理论上成立。那Orca它的这个设计哲学呢，以我的这个听呢。确实一个非常pragmatic，就是非常实用主义的一个东西。这个实用主义我打开三个cursor，然后我就卡死了。"
+    },
+    {
+      "end_seconds": 6498,
+      "id": "dialogue-circle-39507587#cue-337",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6478,
+      "text": "然后我看十个codex的这个session，我管不过来了。那我怎么把它变到一个窗口里边？怎么样子降低内存使用？然后怎么样子去把我的这个收到的这些tickets变成PR，对吧？然后怎么样子让我每天可以从交十个PR变成交一千个PR，而且这是一千个PR质量还都不错，都是可以进production的啊。"
+    },
+    {
+      "end_seconds": 6515,
+      "id": "dialogue-circle-39507587#cue-338",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 6498,
+      "text": "这个里边呢，可能最好的路径是像鸭哥所说的是把这个evaluation给做好，我相信鸭哥也能教会很多人去做好这件事儿。但是就是对于绝大多数人来说，真正实用的呢是我压榨我的脑力，然后压榨我的这个手上的工具去把这件事完成了。"
+    },
+    {
+      "end_seconds": 6534,
+      "id": "dialogue-circle-39507587#cue-339",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6515,
+      "text": "对，然后我觉得直播间的很多观众，我知道津晶你有这个想补充的东西，我一会儿邀请您去补充。我有一个东西我觉得还挺重要说的直播间的观众去想象100x engineer的时候，和津晶看到的东西很不一样的是什么呢？我们大多数人没有那么多事儿干。"
+    },
+    {
+      "end_seconds": 6555,
+      "id": "dialogue-circle-39507587#cue-340",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6534,
+      "text": "我们没有一天要收十个P0，然后几百个P1。大多数人是我拿着AI我不知道要干嘛的这种情况，那你在这种情况下就很难想象你的生产力怎么样子提高100倍了，是吧？你想要提高100倍的话，你要先有100个这个输入或者说要干的事情，然后你才能去提高自己的生产力。"
+    },
+    {
+      "end_seconds": 6580,
+      "id": "dialogue-circle-39507587#cue-341",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6555,
+      "text": "所以说这种生产力工具呢，它不能无中生有的帮你生产出来需求啊。所以说这是大家要注意的点，如果你是忙不过来的状况下，你可能用Orca你就会发现，用的好爽啊。我原来就是有很多这个小摩擦，对吧？然后我可以去一下子就解决了这些摩擦，我可以在手机上干很多事儿，我可以自动的干很多事儿，我可以用bot干很多事儿，然后我可以收集很多模型干很多事儿。"
+    },
+    {
+      "end_seconds": 6589,
+      "id": "dialogue-circle-39507587#cue-342",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 6580,
+      "text": "但是如果说我天天打开Codex不知道干啥的话，我可能觉得Orca这个东西真能让我100倍生产力吗？不是的，你前面还有一步。这是我想补充的东西。"
+    },
+    {
+      "end_seconds": 6612,
+      "id": "dialogue-circle-39507587#cue-343",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6589,
+      "text": "我觉得说的非常有道理。对，我刚刚想到一个就是忘记补充的，就是为什么我们没有做evaluation的原因是，我们Orca其实已经算做了一部分吧，我们提供了一个底层的一些工具，比如说Orca自带的orchestration，这也是Orca这个名字的来源，叫orchestration for agents，那个编排工具。"
+    },
+    {
+      "end_seconds": 6644,
+      "id": "dialogue-circle-39507587#cue-344",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6612,
+      "text": "如果其实通过这个编排工具，你就可以调用，就是不同的AI agent Harness，然后你可以写你自己的一个Eval的Workflow，等等，然后还有一个原因，我们为什么不做Eval？因为，这也是我们在做Stably的时候学到的一个，就是每个组、每个公司自己的一些商业需求，和它的技术的流程都是不一样的啊。"
+    },
+    {
+      "end_seconds": 6666,
+      "id": "dialogue-circle-39507587#cue-345",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6644,
+      "text": "就说我们可以提供越底层越基础的这样一个小的一个组件，让他自己去组建他的eval流程，而不是说就刚可能之前大家也提到了什么Matt Pocock的skill或者PS Stack这种，这种都算一个比较有自己的怎么说啊。"
+    },
+    {
+      "end_seconds": 6670,
+      "id": "dialogue-circle-39507587#cue-346",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6666,
+      "text": "偏见也不叫偏见吧，就自己的一个意见的一个框架。这样的话，它不一定是。"
+    },
+    {
+      "end_seconds": 6671,
+      "id": "dialogue-circle-39507587#cue-347",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 6670,
+      "text": "Perspective，视角。"
+    },
+    {
+      "end_seconds": 6702.42,
+      "id": "dialogue-circle-39507587#cue-348",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6671,
+      "text": "它不一定适合所有的组，因为Orca的用户是我刚才讲的有各种就各行各业各个部门都有，因为它太就是广泛了，所以我们就倾向于就找最又接地气，但同时呢又比较能，就是支持大家的灵活度的这样一个组件，所以我们的编排，其实是一个蛮重要的，在如果自己写eval也能用上的一个工具。"
+    },
+    {
+      "end_seconds": 6703.88,
+      "id": "dialogue-circle-39507587#cue-349",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 6703,
+      "text": "对。"
+    },
+    {
+      "end_seconds": 6720,
+      "id": "dialogue-circle-39507587#cue-350",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 6703,
+      "text": "对，orchestration非常的重要。我这儿想邀请鸭哥，你如果要给一个constructive feedback在Orca现在的这个界面之上，或者说是这种foundation之上，让Orca能更好地做verification。"
+    },
+    {
+      "end_seconds": 6735.45,
+      "id": "dialogue-circle-39507587#cue-351",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "reported-other",
+      "start_seconds": 6720,
+      "text": "我觉得YouTube评论区有一个人很好地指出来了，鸭哥说的是verification，不是简单的eval，我同意。可以帮助Orca让大家的决策质量更高，attention这种有限的资源得到更好的使用，你会提什么样的建议？"
+    },
+    {
+      "end_seconds": 6759,
+      "id": "dialogue-circle-39507587#cue-352",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6737,
+      "text": "我可能短期内没办法提出有效的建议，原因是刚才津晶的回答特别有启发。在这里，它不仅仅是如何让verification更高效，它有另外一个非常大的前提是如何让它具有适当的抽象度或者说颗粒度，让它又能作为最基本的像乐高积木一样搭出大家能用的东西，又能保持足够的灵活性。"
+    },
+    {
+      "end_seconds": 6769.78,
+      "id": "dialogue-circle-39507587#cue-353",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6759,
+      "text": "这件事情是特别难的，需要对领域有非常深的了解才可以。所以，我能给出的回答只能是，这是很难的一个问题，但是暂时可能没有太精确的答案。"
+    },
+    {
+      "end_seconds": 6775.46,
+      "id": "dialogue-circle-39507587#cue-354",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 6770,
+      "text": "那如果不提升verification，你觉得有什么东西特别值得做吗？"
+    },
+    {
+      "end_seconds": 6811,
+      "id": "dialogue-circle-39507587#cue-355",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6780,
+      "text": "目前我对Orca最大的痛点是，我其实花了很长时间去调研它的不论是历史、产品哲学、网上宣传的文章，想去理解有怎样的场景能让我最快的体验到它的魅力，包括我自己也现在老实说，我已经是Orca的重度用户了，我每天基本上只用这一个agent，但是我还是花了很长的时间才大致理解哦它的好处在这些方面，而且在经过今天的对谈之后。"
+    },
+    {
+      "end_seconds": 6832,
+      "id": "dialogue-circle-39507587#cue-356",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6811,
+      "text": "这个理解又整个也不能说推翻，但是有了很大的深化，所以我觉得至少在用户教育方面，Orca是还是有进步的空间的。最好能够有一个特别直观的方式来让我知道：第一，它什么情况下好用；第二，它能让我如何进行效率的提升；第三，它和周围的竞品的差异在哪里。"
+    },
+    {
+      "end_seconds": 6834,
+      "id": "dialogue-circle-39507587#cue-357",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6832,
+      "text": "如果能实现这三点，我觉得会特别有用。"
+    },
+    {
+      "end_seconds": 6858.25,
+      "id": "dialogue-circle-39507587#cue-358",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6834,
+      "text": "我觉得这个说的非常好，我这个非常在理。我觉得在那个不管是X还是我们Reddit，反正就是还有我们的反正就各个地方的社区，基本上可能我们最大的对我们最大的critical feedback我们的上手难度太高了。我非常同意，我觉得没有必要这么高，我可以跟大家讲一下背景。"
+    },
+    {
+      "end_seconds": 6904,
+      "id": "dialogue-circle-39507587#cue-359",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6859,
+      "text": "刚才立正说了我们为什么火起来。我们还是没有火不火的概念，最多的概念就是说，哎，今天活突然多起来了。其实大概两个月之前，我就说，我们这个onboarding，用户新手入门，是不是太复杂了？我要不要重新做一个，然后当时心里在想的时候，然后突然一下，反正就每天都是不知道为什么，然后突然一下，P0又来了，就比如说我刚才举到了一个例，Agy嘛，然后当然看到Antigravity他们就是又有一个新的模型，一个新的Harness我们可以用，我们非常高兴嘛，但是可能就是突然一下，"
+    },
+    {
+      "end_seconds": 6936,
+      "id": "dialogue-circle-39507587#cue-360",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6904,
+      "text": "然后感觉每周或者每天都有一个就是突发状况就为了支持大家，然后我刚才也说了，我们现在是比较偏向于就是一定要全力支持我们的已有用户，所以每天就处于就已有用户怎么让他们就是用的更好的一个阶段，然后以至于我们的那个新用户的上手的被耽搁了很久，所以这也是我们做的非常不好的地方，希望这个周末一切顺利，然后我们可以把那个新用户上手做的非常简单。"
+    },
+    {
+      "end_seconds": 6962.65,
+      "id": "dialogue-circle-39507587#cue-362",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 6962,
+      "text": "对。"
+    },
+    {
+      "end_seconds": 6979,
+      "id": "dialogue-circle-39507587#cue-363",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 6963,
+      "text": "好呀，我觉得技术方面我们时间有限，聊到这里吧。我多给曲凯一些时间来问一些。然后，但是我这个transition我觉得一个特别好的transition。PMF，为什么会投Orca，因为一看就有PMF是什么，有PMF的特质是什么呢？"
+    },
+    {
+      "end_seconds": 7007.83,
+      "id": "dialogue-circle-39507587#cue-364",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 6979,
+      "text": "你这个产品特别难用，但是大家还求着你用。这个时候就是所有的这个早期的PMF产品是这种感觉，所以说我觉得难用反而是让我对这个产品更有信心，因为真的要把体验做好的话，在一定程度上是，怎么说呢？如果团队真的把这个事儿当成一个事情去解决的话，它是比较快的可以做好的，反而是那些核心的东西，你要取悦那些真正的硬核用户是很难的早期的PC啊，早期的就是各种东西，包括互联网等等，都是那个样子。"
+    },
+    {
+      "end_seconds": 7026,
+      "id": "dialogue-circle-39507587#cue-365",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7008,
+      "text": "它的价值如此之大，以至于这个界面还不是那么好用的情况下，大家都是重度使用了。然后就大家自来水，Orca非常符合这个特征。以及其实我和鸭哥在讨论的时候，我们也去分析，就是说Orca它是怎么出圈的。然后有的时候解读大家就会觉得说这个Orca是做了搭上这波营销，搭上那波营销。"
+    },
+    {
+      "end_seconds": 7043,
+      "id": "dialogue-circle-39507587#cue-366",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7026,
+      "text": "但是以我的了解，就是不是搭上的，是这个营销的自然找上来的这种感觉。这是我的一些这观察，然后接下来就是咱们把时间给曲凯，可以聊聊商业，这个增长，或者说是就是对中国的创业者有没有什么借鉴等等的东西。"
+    },
+    {
+      "end_seconds": 7063,
+      "id": "dialogue-circle-39507587#cue-367",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 7043,
+      "text": "对我看时间其实也挺有限的，我们聊了蛮久了，我就问一个问题，对，但这个问题可能发挥空间会比较大，对我就想说一下，我理解今天你其实是在那个湾区那边一线嘛，你看起来最近湾区市场大概的一个情况是怎么样的？大家比较多的讨论，关注点在哪里？"
+    },
+    {
+      "end_seconds": 7082.46,
+      "id": "dialogue-circle-39507587#cue-368",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7063,
+      "text": "以及因为马上就是二七年了嘛，你觉得明年会发生什么事情？对，大家可能够提前去关注的一些东西是什么？因为最近几周其实OpenAI什么的发了非常多又很爆的东西嘛，大家又会觉得说变化又特别快，但有点摸不着头脑的感觉。"
+    },
+    {
+      "end_seconds": 7120,
+      "id": "dialogue-circle-39507587#cue-369",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7084,
+      "text": "行，我可以分享一个大大的方向吧，一个就是大家可能体感到Anthropic和OpenAI他们可能在就是走的方向越来越不一样，就当然Coding或者Enterprise这部分他们两个肯定都不会放弃的，OpenAI也会非常抓Enterprise，like Anthropic也是Enterprise，基本上是他们收入的大头嘛但是Anthropic的话，你可以看他们最近发布，都是比较朝生物、医学、医药这方面看。"
+    },
+    {
+      "end_seconds": 7132,
+      "id": "dialogue-circle-39507587#cue-370",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7120,
+      "text": "然后旧金山最近比较火的一些startup，他们做的叫wet lab，怎么解释呢？你的代码……"
+    },
+    {
+      "end_seconds": 7133,
+      "id": "dialogue-circle-39507587#cue-371",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 7132,
+      "text": "线下的实验室。"
+    },
+    {
+      "end_seconds": 7171,
+      "id": "dialogue-circle-39507587#cue-372",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7133,
+      "text": "线下的生物实验室，对。然后甚至有些wet lab，他是说我用上的机器人帮你们，把这个Petri dish那个培养皿，什么挪过去挪过来，等等的自动化的那个这一套，所以这是一个新的方向吧？可能因为Anthropic带火的这样一个赛道，然后OpenAI它本身它的盘子撒的比较广，它什么都有做，就robotics吧，OpenAI还蛮看重robotics和怎么说硬件，就他也在做自己的那个操作系统嘛。"
+    },
+    {
+      "end_seconds": 7217,
+      "id": "dialogue-circle-39507587#cue-373",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 7171,
+      "text": "但是主体就是说他们两个正在找就是分化，因为之前他们coding方面来说相当于比较同质化了，然后现在的话可能他们就是两个那个公司的CEO都有不同的看法吧，这是第一个。第二个就是说，大家的可能就我之前刚才也说了，大家的期待，就是对任何东西的期待也会就是都是在水涨船高的，所以，我觉得，如果从就业来说的话，我个人觉得，我相信会有更多的，就怎么说？"
+    },
+    {
+      "end_seconds": 7260,
+      "id": "dialogue-circle-39507587#cue-374",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7217,
+      "text": "之前可能前几个月会听到比较多的，甚至就是有些投资人，如果你听他们的podcast，他会说，以后会没有人，就一个人指挥一群agent就行了。但是我觉得现在，我看到的还是就是大家都在疯狂招人。对，就像我刚才说的，因为大家期待也很高，就说以前觉得，我一个人用上了100个agent，那我可牛逼了，然后我盈利很高，然后你发现，周围的人都是一个人用上了100个agent，然后你就跟大家一样了，然后突然一下，投资人对你的期待就越来越高了，因为他们现在都会把任何一个startup和Anthropic给就是对齐。"
+    },
+    {
+      "end_seconds": 7270,
+      "id": "dialogue-circle-39507587#cue-375",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7260,
+      "text": "以前觉得，我做成了one billion two billion可牛逼了，现在就说你能不能达到one trillion？one trillion是多少？一万亿，对。"
+    },
+    {
+      "end_seconds": 7273,
+      "id": "dialogue-circle-39507587#cue-376",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 7270,
+      "text": "一万亿，对，这样慢慢去，就这样了吗？"
+    },
+    {
+      "end_seconds": 7291,
+      "id": "dialogue-circle-39507587#cue-377",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7273,
+      "text": "对，因为很疯狂，因为以前，我十亿公司billion嘛，就行了可能前两年就说，你必须得是百亿公司，然后现在你必须得千亿，DeepSeek是千亿公司嘛，然后现在就是投资人就说，你不是Anthropic的话，那我不投了，对，就。"
+    },
+    {
+      "end_seconds": 7295.0,
+      "id": "dialogue-circle-39507587#cue-378",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7291,
+      "text": "那只能说感谢Orca带我拿大结果。"
+    },
+    {
+      "end_seconds": 7324,
+      "id": "dialogue-circle-39507587#cue-379",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7296,
+      "text": "没有，我觉得，怎么说？这突然让大家看到了上限能有多高吧？但是，我觉得就是不管是投资人来说，还是就是普通人来说，这个突然的区间会被拉到很大。就其实对我们来说，我们就觉得这中间有很大的一个区间，就没有必要就说，哎，要么你就什么都没有，要么你就是万亿公司啊。"
+    },
+    {
+      "end_seconds": 7343.62,
+      "id": "dialogue-circle-39507587#cue-380",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 7324,
+      "text": "我觉得这中间就是对大家个人来说，公司来说，其实发挥的空间就超级的多啊。但是我想说的就是说，就总体来说还是一个比较积极的一个市场吧。还有什么？"
+    },
+    {
+      "end_seconds": 7346.506,
+      "id": "dialogue-circle-39507587#cue-381",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 7344,
+      "text": "曲凯，欢迎你来问follow up。"
+    },
+    {
+      "end_seconds": 7357.18,
+      "id": "dialogue-circle-39507587#cue-382",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7347,
+      "text": "对，那对于builder来讲，你觉得明年大家应该往哪个方向去做些事情，可能是比较有机会？而就是小公司或者builder吧。"
+    },
+    {
+      "end_seconds": 7378.92,
+      "id": "dialogue-circle-39507587#cue-383",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7359,
+      "text": "这是个好问题。我记得之前我跟立正聊的时候，我说的是硬件和软件结合，以及consumer我现在可能，如果让我选的话，现在可能更选就是硬件和软件结合吧。"
+    },
+    {
+      "end_seconds": 7407,
+      "id": "dialogue-circle-39507587#cue-384",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 7379,
+      "text": "哦，那我这正好是一个机会插入广告，我们在我们办了AIE上海嘛，然后AIE深圳会在明年四月份的时候办，然后就是办硬件软件结合AI硬件这些东西，就是还没有宣布，还没有官宣，我们还在讨论中，但是基本上会去做，欢迎到时候大家感兴趣的话去关注我们要做的时候，就会请很多美国的人，然后硬件，要深圳嘛，中国硬件之都，去做一些这个实际的讨论和demo，应该也会非常精彩。"
+    },
+    {
+      "end_seconds": 7407.85,
+      "id": "dialogue-circle-39507587#cue-385",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 7407,
+      "text": "是。"
+    },
+    {
+      "end_seconds": 7414.39,
+      "id": "dialogue-circle-39507587#cue-386",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7407,
+      "text": "的，是的，非，希望有时间的也能加入，对，但我，你说。"
+    },
+    {
+      "end_seconds": 7417,
+      "id": "dialogue-circle-39507587#cue-387",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 7415,
+      "text": "没有，非常欢迎，会非常增色的，对。"
+    },
+    {
+      "end_seconds": 7448,
+      "id": "dialogue-circle-39507587#cue-388",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7417,
+      "text": "希望到时候有机会可以去，对，刚才说到硬件软件结合，比如我想到一个很好的场景，因为我现在觉得AI的软件，就是特别是大家看到Skydive嘛，因为软件就是到了一个非常好的地步了，把它的如果就明年我觉得AI的cost和latency，如果能把算力这个问题解决了，cost和latency都能解决下来，那这样的话，其实有很多就是可穿戴的一些AI的一些东西可以实现。"
+    },
+    {
+      "end_seconds": 7468,
+      "id": "dialogue-circle-39507587#cue-389",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7448,
+      "text": "比如说我就觉得像Meta他们有那个叫什么Ray-Ban，MetaGlass嘛。其实我当时在想，哎，Orca是不是也可以放在Meta Glasses上面呢？对，你想，不一定是Orca嘛，但是你的AI其实就可以各种各样的形式存在于你的生活中。"
+    },
+    {
+      "end_seconds": 7481.0,
+      "id": "dialogue-circle-39507587#cue-390",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 7468,
+      "text": "我记得鸭哥还是拿着Vision Pro去开好多个屏幕，然后去vibe coding，在其起码在一年前，我不知道现在还是不是这么干的。也欢迎许愿一下硬件，鸭哥。"
+    },
+    {
+      "end_seconds": 7493.582,
+      "id": "dialogue-circle-39507587#cue-391",
+      "speaker_id": "guest:ya-ge",
+      "speaker_name": "鸭哥",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7483,
+      "text": "现在还是会这么干，但我用的是Open Code，因为自己可以写客户端。但是，我确实应该试一下Orca能不能在Apple Vision Pro上跑起来。"
+    },
+    {
+      "end_seconds": 7495,
+      "id": "dialogue-circle-39507587#cue-392",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "acknowledgement",
+      "start_seconds": 7494,
+      "text": "对，欢迎反馈。"
+    },
+    {
+      "end_seconds": 7525,
+      "id": "dialogue-circle-39507587#cue-393",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7495,
+      "text": "对，欢迎反馈。对，所以，我可能因为我现在听到的可能国内的蛮多朋友也更都很了解，大家现在都在想办法把那个算力紧缺这件事情给解决。一个当然就是疯狂的囤那些硬件，什么几就各种chips的算力。但是大家很多人都在软件，inference stack上面，就是极大的提升性能。"
+    },
+    {
+      "end_seconds": 7542.23,
+      "id": "dialogue-circle-39507587#cue-394",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7525,
+      "text": "然后包括这个Skydive也是OpenAI，他们就是专门写了一个非常好的inference stack就告诉大家可能性吧。我觉得像这种大公司，一般他们会告诉大家什么是他们有那个足够的那个研发经费去尝试兴起的东西，然后告诉大家什么是可能。"
+    },
+    {
+      "end_seconds": 7557.43,
+      "id": "dialogue-circle-39507587#cue-395",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7543,
+      "text": "就会看到很多创业者把他们的可能性变得更加推广。所以，我个人是非常乐观，就觉得明年AI的latency和价格都会下来，会有很多不一样的产品体验的，对。"
+    },
+    {
+      "end_seconds": 7566,
+      "id": "dialogue-circle-39507587#cue-396",
+      "speaker_id": "guest:qu-kai",
+      "speaker_name": "曲凯",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7562,
+      "text": "好呀，对我这边没什么问题了，看立正那个评论那边。"
+    },
+    {
+      "end_seconds": 7587.16,
+      "id": "dialogue-circle-39507587#cue-397",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "introduction",
+      "start_seconds": 7566,
+      "text": "好，我们再拿十分钟的时间问一下观众的问题吧。我这儿B站有一个观众问，就是之前跳过了一个问题，就是硅谷投资人怎么或者说是就是一线公司是怎么判断这个人的是不是一个100x engineer的或者100x anything，marketer啊，这个运营等等。"
+    },
+    {
+      "end_seconds": 7638.85,
+      "id": "dialogue-circle-39507587#cue-398",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7589,
+      "text": "OK，我可以简单讲一下，对，听现在反正大家招人都挺难的，就是不知道怎么interview人。我见的比较多的trial，现在trial，至少硅谷这边trial比较流行，就是大公司我不知道，我说的是小公司，小公司在各个渠道上，就是找人GitHub上面或者X上面，如果聊得拢的话，就是试两周，然后包括我们招的engineer也是这样的方式找到的，然后就在这两周之中，基本上你就要expect他可能就可能第二天第三天就能当一个全职的工作人员了。"
+    },
+    {
+      "end_seconds": 7731.12,
+      "id": "dialogue-circle-39507587#cue-400",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7685,
+      "text": "如果你做marketing，那你就得把marketing从搭一个pipeline、tracking啊，ads的转化和那个创意，以及真正的把这个实现，然后跑成一个飞轮的一整套，你得自己做好，就不是说我只做一部分，然后呢还要去主动的去外面找点子，就基本上一个人可以当成一个CEO的这样的人才，所以就这两个吧，就他们在找一个可以当CEO的人去招，同时，就是招的过程他们会通过这种两周的一个试用期来做评测。"
+    },
+    {
+      "end_seconds": 7737.68,
+      "id": "dialogue-circle-39507587#cue-401",
+      "speaker_id": "yuzheng",
+      "speaker_name": "立正",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 7733,
+      "text": "小红书上有同学问Orca走开源路线，未来是什么营收计划？"
+    },
+    {
+      "end_seconds": 7781,
+      "id": "dialogue-circle-39507587#cue-402",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "question",
+      "start_seconds": 7738,
+      "text": "OK，这是好问题。其实大家去我们网站的话，orca.dev/enterprise，你可以看到我们其实一直都有一个企业版的。所以这是我们的第一个营收计划。可以直接说英文，我刚刚点开评论，看到一条说可以直接说英文。不好意思我的普通话不好，我是四川长大的，我说话非常川普，对，就你可以听到我的那个平翘舌在反复的那个纠结当中，对，OK，回到就是怎么盈利啊？"
+    },
+    {
+      "end_seconds": 7824,
+      "id": "dialogue-circle-39507587#cue-403",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7781,
+      "text": "第一就是卖那个企业的license，因为企业他对那个合规性以及他的管理的要求还挺高的，比如说就大家用Orca，你可以不用登录Orca账户，你想用什么agent harness都可以，但企业基本上都是他要一定要管理每个人用了哪些agent harness以及就是哪些功能，Mobile如果要开通的话，你得通过它企业的那个它的那一套的那个叫Device Management的那个模式开通，所以这对我们来说也是额外的一些工作，所以这是就企业它也需要付费才能使用，"
+    },
+    {
+      "end_seconds": 7851,
+      "id": "dialogue-circle-39507587#cue-404",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7824,
+      "text": "这个企业版，然后呢？另外的盈利方式我们其实也会上线一个叫Orca Cloud的功能，其实大家可以看到我刚才说到，你可以在Orca上面直接选各种的云的VM啊，然后我们有，但是也有收到用户反馈，就是说他已经有Orca账号了，他可能觉得去注册其他多家。"
+    },
+    {
+      "end_seconds": 7870,
+      "id": "dialogue-circle-39507587#cue-405",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7851,
+      "text": "都比较困难，所以我们就相当于把其他很多家的这个VM给集成起来，然后我们自己有一个，就是相当于给大家最优价格的一个VM吧。但这都是非常optional的，就没有必要选用Orca的，只是有用户问到，然后我们其实最主要目标还是说怎么让大家使用。"
+    },
+    {
+      "end_seconds": 7898,
+      "id": "dialogue-circle-39507587#cue-406",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7870,
+      "text": "比较简单一点吧，现在来说就这两个盈利的方式，其他还有各种各样的盈利方式吧。我看就比如说像Freebuff，我不知道大家听过一个这个公司没有，他们有一个就是广告盈利的方式，我们不是非常确定就FreeBuf他的方式就是说，你可以在他的Harness里面看广告，然后看了广告之后，你可以免费用他的一些Token。"
+    },
+    {
+      "end_seconds": 7920,
+      "id": "dialogue-circle-39507587#cue-407",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7898,
+      "text": "我就觉得这是一个蛮有意思的一个盈利方式吧。我不是说我们一定要用，但是就是各种各样，我们都可能会尝试。但无论什么方式，我觉得就最重要的还是就是要Open Source，要Open。我们是怎么都不会改变的，因为我们还是很感激这个整个对我们社区的支持。"
+    },
+    {
+      "end_seconds": 7959.53,
+      "id": "dialogue-circle-39507587#cue-408",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7920,
+      "text": "其实没有这个社区，我们什么都不是。然后，在这几个月和大家一起build的过程中，觉得非常的开心。也看到了，我们大部分的功能都是来自于open source的contributor的点子，所以我觉得这个市场这么大，然后我们就是也没有特别大的Monetization的追求，所以就只要，保持那个社区的Open Source的版本。"
+    },
+    {
+      "end_seconds": 7971.62,
+      "id": "dialogue-circle-39507587#cue-409",
+      "speaker_id": "guest:jinjing-liang",
+      "speaker_name": "梁津晶 Jinjing Liang",
+      "speaker_status": "reviewed-source-attribution",
+      "speech_act": "statement",
+      "start_seconds": 7960,
+      "text": "一直会是我们的主要目标。同时能够有机的通过企业版和这种额外的服务，盈利的话，我们会觉得就已经非常好的一个方式了。"
+    }
+  ],
+  "yuzheng_stance_weight": "not-evidence"
+}

@@ -1,0 +1,225 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-sm9QlmP7wKA",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-20T01:19:13.755384+00:00",
+  "published_at": "2026-12-19",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "f95c6756fd683dbc55aad0ca62fef770ec2314eef35d1d117d86719fbd117cea",
+    "caption_units_sha256": "e7e6d6cde03b5352657c3122382e16fe4a74116de54462a5aa113b14dff749f6",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "f95c6756fd683dbc55aad0ca62fef770ec2314eef35d1d117d86719fbd117cea",
+    "shorts_receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+    "unresolved_count": 20
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 49,
+  "source_family": "https://www.youtube.com/watch?v=sm9QlmP7wKA",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=sm9QlmP7wKA",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "别只问“程序员还有什么出路”，先放下这个身份",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 2.128,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.068,
+      "text": "AI时代的程序员出路在哪里？"
+    },
+    {
+      "end_seconds": 3.488,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.148,
+      "text": "数据科学家出路在哪里？"
+    },
+    {
+      "end_seconds": 6.113,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.508,
+      "text": "设计师出路在哪里？\n管理者出路在哪里？"
+    },
+    {
+      "end_seconds": 8.288,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.388,
+      "text": "所有的这些东西，都是问错了问题"
+    },
+    {
+      "end_seconds": 9.968,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.308,
+      "text": "就是当你问这个问题的时候"
+    },
+    {
+      "end_seconds": 12.688,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.988,
+      "text": "你就预设了自己是一个程\n序员的身份、数据科学家的"
+    },
+    {
+      "end_seconds": 13.873,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.708,
+      "text": "身份、管理者的身份"
+    },
+    {
+      "end_seconds": 16.484,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.264,
+      "text": "但是没有人天生下来是这些身份的"
+    },
+    {
+      "end_seconds": 17.749,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.504,
+      "text": "这些东西都是你学来的"
+    },
+    {
+      "end_seconds": 19.844,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.024,
+      "text": "那时代变了，你当然可以学新的东西"
+    },
+    {
+      "end_seconds": 22.149,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.864,
+      "text": "你可以放下自己以前\n的身份，然后去看看"
+    },
+    {
+      "end_seconds": 24.942,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.344,
+      "text": "什么东西是真真正\n值得做、真正赚钱的"
+    },
+    {
+      "end_seconds": 28.397,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.137,
+      "text": "就是这个东西，它未必跟\n你过去的岗位有关，对吧？"
+    },
+    {
+      "end_seconds": 31.342,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.417,
+      "text": "那你应该大胆地去做那\n个真正赚钱、值钱的事儿"
+    },
+    {
+      "end_seconds": 34.462,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.617,
+      "text": "然后可能看看自己有\n什么优势是可以发挥的"
+    },
+    {
+      "end_seconds": 37.437,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.657,
+      "text": "但是千万不要被这个身份给限制死了"
+    },
+    {
+      "end_seconds": 39.946,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.457,
+      "text": "你要从赚钱的地方去看自己"
+    },
+    {
+      "end_seconds": 42.841,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.061,
+      "text": "而不要从自己去找那个赚钱的地方"
+    },
+    {
+      "end_seconds": 46.681,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.861,
+      "text": "因为大概率，你就被自\n己的这个框给限制住了"
+    },
+    {
+      "end_seconds": 49.146,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.701,
+      "text": "没有看到真正赚钱的、值得做的东西"
+    }
+  ],
+  "video_id": "sm9QlmP7wKA",
+  "yuzheng_stance_weight": "not-evidence"
+}

@@ -161243,6 +161243,2850 @@
         "video_id": "jBBQPBtvhBQ"
       },
       "video_id": "jBBQPBtvhBQ"
+    },
+    {
+      "video_id": "9nyJhlu_tGA",
+      "programme_type": "short",
+      "corpus_path": "corpus/dialogues/youtube-9nyJhlu_tGA.json",
+      "sha256": "62df060d1fbf3d8c15d715065666622c55f7a6511766a0eb501ff150ec887ffd",
+      "cue_count": 40,
+      "anonymous_evidence": {
+        "video_id": "9nyJhlu_tGA",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "availability": "public",
+        "is_live": false,
+        "is_upcoming": false,
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "8ae5523e0d347330cb830fc8f22aca8365badff2beaf4b5f420e214b861710cc"
+      },
+      "shorts_evidence": {
+        "video_id": "9nyJhlu_tGA",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+        "present": true
+      },
+      "caption_evidence": {
+        "video_id": "9nyJhlu_tGA",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "caption_sha256": "a7885bf15baad82d69cd5ccfe3616ff7735212ea8cc12a0d230c30293888902f",
+        "info_sha256": "8ae5523e0d347330cb830fc8f22aca8365badff2beaf4b5f420e214b861710cc"
+      }
+    },
+    {
+      "video_id": "sm9QlmP7wKA",
+      "programme_type": "short",
+      "corpus_path": "corpus/dialogues/youtube-sm9QlmP7wKA.json",
+      "sha256": "0bd81af1627c516ba47849a61373c88f43e11c3a47e61090280563426a40dcb9",
+      "cue_count": 20,
+      "anonymous_evidence": {
+        "video_id": "sm9QlmP7wKA",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "availability": "public",
+        "is_live": false,
+        "is_upcoming": false,
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "f5cc8e36b3226b7ed0e238608231899dedc3b29dd78f3abb08afeb5660aa7c20"
+      },
+      "shorts_evidence": {
+        "video_id": "sm9QlmP7wKA",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+        "present": true
+      },
+      "caption_evidence": {
+        "video_id": "sm9QlmP7wKA",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "caption_sha256": "f95c6756fd683dbc55aad0ca62fef770ec2314eef35d1d117d86719fbd117cea",
+        "info_sha256": "f5cc8e36b3226b7ed0e238608231899dedc3b29dd78f3abb08afeb5660aa7c20"
+      }
+    },
+    {
+      "video_id": "1R3sZ316GGk",
+      "programme_type": "short",
+      "corpus_path": "corpus/dialogues/youtube-1R3sZ316GGk.json",
+      "sha256": "df4a60c6c77c7989bcaaaff39101ddd0f775385f3aea9f0efc64ff37a4fc4bae",
+      "cue_count": 56,
+      "anonymous_evidence": {
+        "video_id": "1R3sZ316GGk",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "availability": "public",
+        "is_live": false,
+        "is_upcoming": false,
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "ae6984ffbd0ce070123d8e24b35f072a20e27d6860f8e67813ff2a80e4c0247e"
+      },
+      "shorts_evidence": {
+        "video_id": "1R3sZ316GGk",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+        "present": true
+      },
+      "caption_evidence": {
+        "video_id": "1R3sZ316GGk",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "caption_sha256": "8832217a0a2549175d94e00db08ee5abdcc30853904c87b2b6cd7322aec11b5c",
+        "info_sha256": "ae6984ffbd0ce070123d8e24b35f072a20e27d6860f8e67813ff2a80e4c0247e"
+      }
+    },
+    {
+      "video_id": "iaik1GPDZno",
+      "programme_type": "short",
+      "corpus_path": "corpus/dialogues/youtube-iaik1GPDZno.json",
+      "sha256": "0eb779a1937e4068ea7be17d1793c0d767fbe538e063c46a384d2d8571d8ec4c",
+      "cue_count": 12,
+      "anonymous_evidence": {
+        "video_id": "iaik1GPDZno",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "availability": "public",
+        "is_live": false,
+        "is_upcoming": false,
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "d97983527f7015f0e340cfd4a9de830b6acc57e61b80a5e7e2b1598406a75d0f"
+      },
+      "shorts_evidence": {
+        "video_id": "iaik1GPDZno",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+        "present": true
+      },
+      "caption_evidence": {
+        "video_id": "iaik1GPDZno",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "caption_sha256": "8b670e92ae902fba6d8750b73eac19e87fe557f43270eee771c0262443f6b41c",
+        "info_sha256": "d97983527f7015f0e340cfd4a9de830b6acc57e61b80a5e7e2b1598406a75d0f"
+      }
+    },
+    {
+      "video_id": "rPF9CRxgNIU",
+      "programme_type": "short",
+      "corpus_path": "corpus/dialogues/youtube-rPF9CRxgNIU.json",
+      "sha256": "713ebfb3c8a6e4b19e0ed6166d6242ec47fad9c3d288b4fcaff68acaa505500d",
+      "cue_count": 86,
+      "anonymous_evidence": {
+        "video_id": "rPF9CRxgNIU",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "availability": "public",
+        "is_live": false,
+        "is_upcoming": false,
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "e1488842ecf097231c187966d112f19753a6437f21d19f88848885ee0cfe0f96"
+      },
+      "shorts_evidence": {
+        "video_id": "rPF9CRxgNIU",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+        "present": true
+      },
+      "caption_evidence": {
+        "video_id": "rPF9CRxgNIU",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "caption_sha256": "7c37696766160ca70faaaf14b7ab36a6b7f734a6de3ccafbc35010c922c179ae",
+        "info_sha256": "e1488842ecf097231c187966d112f19753a6437f21d19f88848885ee0cfe0f96"
+      }
+    },
+    {
+      "video_id": "-kWUhJ26rBc",
+      "programme_type": "short",
+      "corpus_path": "corpus/dialogues/youtube--kWUhJ26rBc.json",
+      "sha256": "e2cb56ed4f6088153f904bfbda2142af095c13b44391fde84213d4a583f766f2",
+      "cue_count": 78,
+      "anonymous_evidence": {
+        "video_id": "-kWUhJ26rBc",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "availability": "public",
+        "is_live": false,
+        "is_upcoming": false,
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "e8034f46701115cb056b767f3a138c77300bdd400521c1d47d36f62bf246aaf9"
+      },
+      "shorts_evidence": {
+        "video_id": "-kWUhJ26rBc",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+        "present": true
+      },
+      "caption_evidence": {
+        "video_id": "-kWUhJ26rBc",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "caption_sha256": "724c252122159d93707e654514e44b74e66d2ae3262ee7a913ef5c58eb49e7f3",
+        "info_sha256": "e8034f46701115cb056b767f3a138c77300bdd400521c1d47d36f62bf246aaf9"
+      }
+    },
+    {
+      "video_id": "FzALTuM1n5w",
+      "programme_type": "short",
+      "corpus_path": "corpus/dialogues/youtube-FzALTuM1n5w.json",
+      "sha256": "9a42633f578c1e88551503039045a684789a3ae9255d0a8fae3a4dc3d5e615aa",
+      "cue_count": 28,
+      "anonymous_evidence": {
+        "video_id": "FzALTuM1n5w",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "availability": "public",
+        "is_live": false,
+        "is_upcoming": false,
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "5d77b997b783f08d769928084b5e8fb21d18d533c8e801a76406d1dad8264550"
+      },
+      "shorts_evidence": {
+        "video_id": "FzALTuM1n5w",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+        "present": true
+      },
+      "caption_evidence": {
+        "video_id": "FzALTuM1n5w",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "caption_sha256": "4178802a149e9cfc850993b2a0974cf9b469839db6bc19f4891cb1207b5ce567",
+        "info_sha256": "5d77b997b783f08d769928084b5e8fb21d18d533c8e801a76406d1dad8264550"
+      }
+    },
+    {
+      "video_id": "BI2nTwYptcE",
+      "programme_type": "short",
+      "corpus_path": "corpus/dialogues/youtube-BI2nTwYptcE.json",
+      "sha256": "c6e9a934d8bd180cad9e0175f1411abed64ce90250f66f7919cc3e8234ff8442",
+      "cue_count": 92,
+      "anonymous_evidence": {
+        "video_id": "BI2nTwYptcE",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "availability": "public",
+        "is_live": false,
+        "is_upcoming": false,
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "373a763c0d68297beb4da446e870d7cdc3493920eaa90fdc0e1619ff0f91c5c5"
+      },
+      "shorts_evidence": {
+        "video_id": "BI2nTwYptcE",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+        "present": true
+      },
+      "caption_evidence": {
+        "video_id": "BI2nTwYptcE",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "caption_sha256": "0d61b080c2ed0f251424473baaef767d89f15af5773bcbb84eacb64e7d6d8be9",
+        "info_sha256": "373a763c0d68297beb4da446e870d7cdc3493920eaa90fdc0e1619ff0f91c5c5"
+      }
+    },
+    {
+      "video_id": "pq4MP6SGMsY",
+      "programme_type": "short",
+      "corpus_path": "corpus/dialogues/youtube-pq4MP6SGMsY.json",
+      "sha256": "f213d475916262921f7ce8b72ff42874bbe368417687d0bf22235ef1cb9ba28f",
+      "cue_count": 80,
+      "anonymous_evidence": {
+        "video_id": "pq4MP6SGMsY",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "availability": "public",
+        "is_live": false,
+        "is_upcoming": false,
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "ed0b0fa25aa5defdfb079e71067e4dbd9990785e5250ecbd2480f3567c0233c2"
+      },
+      "shorts_evidence": {
+        "video_id": "pq4MP6SGMsY",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "source_url": "https://www.youtube.com/channel/UC_5lJHgnMP_lb_VpIiXV0hQ/shorts",
+        "verified_at": "2026-12-20T01:19:13.755384+00:00",
+        "receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+        "present": true
+      },
+      "caption_evidence": {
+        "video_id": "pq4MP6SGMsY",
+        "method": "publisher-captions",
+        "origin": "platform",
+        "caption_sha256": "5b8599224bc6b088fe4c5a9acb0f767b63ac8ee7822a2163947946aea2ce0589",
+        "info_sha256": "ed0b0fa25aa5defdfb079e71067e4dbd9990785e5250ecbd2480f3567c0233c2"
+      }
+    },
+    {
+      "video_id": "vsDo2MUE6Aw",
+      "programme_type": "interview",
+      "corpus_path": "corpus/dialogues/youtube-vsDo2MUE6Aw.json",
+      "sha256": "4caf06ecfb6d3bbfd8beda88846eaf0f39ec8819af19d63bbb47af261338e8e8",
+      "cue_count": 1130,
+      "anonymous_evidence": {
+        "video_id": "vsDo2MUE6Aw",
+        "channel_id": "UC_5lJHgnMP_lb_VpIiXV0hQ",
+        "availability": "public",
+        "is_live": false,
+        "is_upcoming": false,
+        "verified_at": "2026-12-20T01:24:36+00:00",
+        "receipt_sha256": "0a58690558ad98560dc18659ee5c2326b7bb75af737937b7e671e68387c3e7aa"
+      }
+    },
+    {
+      "source_id": "dialogue-circle-39507587",
+      "source_url": "https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218",
+      "corpus_path": "corpus/dialogues/dialogue-circle-39507587.json",
+      "sha256": "f3e99a06d01d7fd5113cf8433271325d7a28ec7f11ea09e59f620aca5e8a33df",
+      "cue_count": 362,
+      "review_units": [
+        {
+          "id": "dialogue-circle-39507587#cue-46",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "9d7db357bf5c5c06b2c170e046bde2ec8481b207ec50344ed22bdad3e35bd8dc"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-47",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "reported-other",
+          "content_sha256": "f64291fc07c486062570de6b369f34bf2a7fd156831feccb1cf565ba51aee072"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-48",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "c9a1ca8cd54c65db647e8727580eb559603a9d60c051877f4f542084576183cf"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-49",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "b4f6129946e6337b5483381271e3dd87b3268fef42b69d8f75dc4782850a3aff"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-50",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "introduction",
+          "content_sha256": "abe0a4f3b108624631c11a16f15823b5bc05891e5966c9c6590064f1af973f2d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-51",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "34885324e70ecf6332cc68c8f66c839cf5e74f9d2627b6eececf27d90576de99"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-52",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "c14d0e4796a0df592e7f3249dcb9c8f21e053e335315f70c8a72f096f06519dd"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-53",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "c28c42280a9bd0543ed99b34dbcb1569de78c2eafb07737c07f0241760650291"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-54",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "e66eab4683456d97707d6a13e700ebed304dcc79b07e5c2a4b3ae099436b2ad4"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-55",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "7a176a9c0e60c845b08254b58e5e581165afa196b3015fb5351cf6766995f5fe"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-56",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "7f08021db2399108c2d62d2dcb2143c4f6aee4dbfa5afc6db292d25aa5b3203a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-57",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "72ba640ed0ca80b08e66672fc252e5bb2b4d64cffc2bf20b86aef74761060145"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-58",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "e6629c687f789f3c587d36d25943c9f6f291b57939c346d3eaedf59123268969"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-59",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "bb53bb2dd57553ff89f7cd260507a33cd91a2d40330b6d71735f3ca739b75317"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-60",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "47c8a95e90f0ac26d41660902492652afc7695d8c5fe1239e30d1aab619cda9b"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-61",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "9b3ad3bfdf4e8bf2cd74defee5fea8c2c98602a90a9567e35242b71fb3d321b1"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-62",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "c31f517efa6d9f2ff20afa4e59db0708d3cb8d2fb82789228ecb4c3c57def634"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-63",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "053b184978c29ec0d28c84ec85a38cdc91af32cb000dec1724fa973d03de45cb"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-64",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "463adf1e4630864e9a19f9027d54f29f9e9a46dbfa301597773c8a641f162e7a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-65",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "993ed9027a927c77ac80dfca9942659e007af1a627de9bea7aa1ed390823576e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-66",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "0801a0eeb64be32c63be132ab69e3cc999946fd239b9e260b8c135ca6b8c700c"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-67",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "6ef6663baae136b366a7ea4d3fd7a36ac447c43949ace709b120feaebc103989"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-68",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "939ed31b2434bbed6dbc9a7bdcbb4d2e8a40f40e82d3dcedf006b42f97334c7d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-69",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "f70cfa6366c1bbc1b2c3a44a083f1f0420646634e5f04e70801cb63c8144c05c"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-70",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "cbf298d75ca4503357bc5954cbeb9ac9f7dba2fd6deb85d7a998a79b60e52d3e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-71",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "3dbc07ec651978025b1b76b86bf2e955a0ffc13c38b87dc9ca61a84fa0638114"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-72",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "fde29147211cc0e870fe0e45b498107a059cef2828d89c993a8ced4c5c1069f3"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-73",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "2fa7dbe32ec51e6035582a2050f2ca656e63a45e3ab448f0ab2321f3bdd1191e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-74",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "bc465f66b0594dd8da033d83648ee3d8d5dda9679875e5fed3c9e40a18b202fb"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-75",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "c3d0284866727a5de8f89d422083559fb492481100e47c805276e2db611284d2"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-76",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "b00ee567047da9b44a630bd5b47c3a8bf5f14cb368a47dda657e6458b4eeb6b5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-77",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "23fde8e259742245f26a60417676f2ecfbf86d59c6ccc147a66fa425b619801a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-78",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "2a71239e2ca07fa75d08c913222bbc98fdbc5d3db1e968143fe43a3b87fc1a4a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-79",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "3a00575c9cbf2d9577ca8d2ac9b8a25b3de324e39eca346f66be44821601186d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-80",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "1be86329f694dc267b180c594d1971cbd39108c7df2e0575c4597648aba31838"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-81",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "e7ca5bf2ead12bab82f3acd4b61f172d19c829ea760ddd75d0cc15eb6c103364"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-82",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "51fe635f9ed87e57a5fe820d06b2a18d526ab28390eb69a839c87108c1f6ab7f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-83",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "96a203817f5b8357f8952e4c27d01af96b6a7cb5c7dfb2c04d4c69d4a579bee7"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-84",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "141d13f3dfb93e82f6d62d7abea8e425167f7832a49082aa4fd5ee46c2b3ec59"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-85",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "question",
+          "content_sha256": "37897858588f1adc14ddbf230facea32654adaac0bb56f264f1d064e67d5f46d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-86",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "1bd9f33e56b58ebc0ee1f2aab2b46fe4de08a6857accc60ec38b19fbcd86b5b9"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-87",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "question",
+          "content_sha256": "ef9152f298c118117822bc26c0a3ff132cad20e257788f1f605434a6f233d5a9"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-88",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "f0d8243e4befef5dd01968227988bed192c15fd991eee614bcfe885038671b85"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-89",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "886aa68cb342ee8686247ed7c9b6dbaed97a31e0a89fde0a84d857b6c0b70ba8"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-90",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "reported-other",
+          "content_sha256": "09eb3a552d7c72ba00b126557b2c5ce74bb0cbeabb7f57c24272c9b761930f95"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-91",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "aa16feeae6213a2c0bce9f7db91270fac44378a2df91bab81f2ebcef5be77494"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-92",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "acknowledgement",
+          "content_sha256": "a81f962a62ff843adb25b7f02b8d5384cfa3faa016fa5a001fafa6074ab8f306"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-93",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "04e6f8e9aadc0096e05be49066077b8c0ab2706e40ba252280f14d112880af26"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-94",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "6e5322229c20e6b4727803ca8d9993fd6ace18e342711ab245e38cfbc1d89fda"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-95",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "d39b9dc3cbf2513fab39511d4b061eb0fcf06ada1b9ed4b3ad2414698682f6d5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-96",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "40fd0fd6ca9ac4064781e81571e0222526dfe91f70401c1fa158fdca4b41661e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-97",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "2e315cb30a0b1e502765c9bf02550598bcf898f8405bbee47f902785310c3f05"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-98",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "b226a1e8468e362ee5a0d4abf9e8a62cd8834b569d3facb29c1db13f8d7d1cd0"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-99",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "6085dd6ba13ed75f0311e4d997803133142cb2f5cc80213a2749be319d04601c"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-100",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "4ae50e6fb687daead9eb03f545fcdf733a1610b40c078a1ac9d36654f9fe6837"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-101",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "243f4a9bf313232742b93ec305483614cc6acef2476daf3be3777ef981de35ac"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-102",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "41be9a9c01824ee82afbc106486c72606dcfa91720a0172d176507858b44d053"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-103",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "ebf0d2f67936e9845b1d8bf72c4fd2c3fc604f87f36f391321aed21a2392d064"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-104",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "cf3cea760fd463e510ea3e87a8126a76129fc3f7c81e510a354af9e80823609e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-105",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "74251861b35469ee11c71706d6636df8775eaf454114b86b981963c5abfaef52"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-106",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "265740728e9500de00192baeaab0fd88f1338cef04f6257e2af6bec1c892ec68"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-107",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "question",
+          "content_sha256": "fac570f00a2892391531ba71e0fc27ae149988681762c6dea1bdd44f2dabe6ea"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-108",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "reported-other",
+          "content_sha256": "82b6a44e87b04b7028505b8b6551fa29b4a75bd0dfa8880b4c3a965915481adc"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-109",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "857b0ce62d516dd1d4f6c1d0630fe0c563dacd2d3a43391a8393c1920b83cd06"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-110",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "150ac84d3238d96f41b20b4ebdbfd92c6c0ffe835859cfb37aaed7f8234c444b"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-111",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "9423cc58a9145d86453cd30d3103b778377210cb2d5c30c9ed18c4822db7dc6c"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-112",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "f3e6a502526588c6970bb8c3019816642fff026befedcbedc584988c2c999b77"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-113",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "d448b7475ddd667aa50cc04781c479c65eb4166d299f5f0261fe43046a088d99"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-114",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "916075ea02c6373f2ab71c6bb5b5e8adf8aad064a03de1b2c146fd7a9a96effe"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-115",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "20cd165ad4b2070cf4e16bbd3259096413f8c3e3b2b8637ef266df90c6023493"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-116",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "ddcff8ea262e58e68423dfe9b0041c95e8ec54ca2977c8e580757c7dea3d4b32"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-117",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "d6d0b373e68b40250b961f95cb8e67289e9f14f73b2df887119d4235504d6eba"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-118",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "d2545f6a1c879ffb14003fbd25cdfd36276e969445dd66158353df32a5eb7f77"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-119",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "2371d9873f59ff79f12c7467cf3e3854c748fa7427461aab22eda604e7cdb3a4"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-120",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "cabd0a99b91e28fadc60657b3a3268930627ee37f83e62c351b571cfab377d00"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-121",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "e0f7ceb4f06b79d5d1702c0fa646b570ec77fd19adad24a2c62a311c416c05a5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-122",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "2c45a0bb2f95f6bdc35cfee1183a44f3f6c70cd3a6b7d4a4c7652be7696a6505"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-123",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "acknowledgement",
+          "content_sha256": "f496ecb7e7b7ef729f6e9f8bb72030ca9b012cb96a2a609bad47f05d44a7f1d0"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-124",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "b2502547c35db8980c7f0073b313b9cfa031c76f950fb4bc8229c5a7175fcf6b"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-125",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "b5866be9cc9a0de0c021423741a545e41f3b2f4e95699607ea81615ecb21eb80"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-126",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "2955134c1dbab435f835659aa9bb3fc22fa5d4f9718a116890d118aba58e6853"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-127",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "df7f1b1db6579707c76c13c4362d40addb0929167955fe68fcc0f2aac47797ff"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-128",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "23eb1f60e76d9ff348be6f389441c78aafb5f4ef7d2272467ed8a0b34c692233"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-129",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "ae2686de90f628211fdea59ece4fe19f7aa20542516fec698aa1dc735a79cb64"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-130",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "71c34313c09dbbe0f620db944256ee1c8815dcd63d76facbe3a6e552e89e1a1c"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-131",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "afda8d0efc9fe6afba1c58d7ca34d56518c6d36d3439bddc0482f27000e66f53"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-132",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "c4dd533d9c787d41f16e6df6f0dc6a57822337905f1d305ee5382bea91ebf1de"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-133",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "fa9964b9aff6df7f09ccf7d90d95ec5beb4f0d795ac5eb22d88d250c59011cda"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-134",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "1b43e2fabf8700365636797dd213aecc20e9391e6b4df348887e331a02ddea2a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-135",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "70d59a8370a32ab9d846df57cfa06880e9211daaff843925cf32eab735ec400b"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-136",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "574e64460d219496bf81aa577f36a50303f910b8b70c89d7df54fd131637e9f7"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-137",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "acknowledgement",
+          "content_sha256": "e3705f9f0720c48d32e498e46051b6a5c2bab138a9b56bdc2569ff811ee1d8c2"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-138",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "6700f2e544d1dfa6237a4b0dfa2aa5af9db6b6539fee4fa45e19d2eeecc11415"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-139",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "question",
+          "content_sha256": "9d9136af9fe1f20bbce431268fa78a0859d0331624968b62433fe9ad1a568749"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-140",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "statement",
+          "content_sha256": "d0e0678d9d3efeb4b169d3221471eb5357c889c81fe0041400bd2f9d7f78d6dc"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-141",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "829e8e09538a9801d831a94a51743add524a88ebc30ee36d4c3b0fae8d6f73c9"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-142",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "8b721826b104622564dfc6c7d3be4a992881abfde60582f43fb52aeaca4c9557"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-143",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "3a951efd4b5a056c303fbc884f7834179c731d9a8d6318639f4bd2a779645c09"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-144",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "ab2b3b5efff1c3988d35e8e80cbca76dae127ad315fe9454815c0f0861eda242"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-145",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "7ac25c9ba9d4f6b0f5251dd5b9a69b4c4314a2713596786609e8db8d8aa0394a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-146",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "question",
+          "content_sha256": "17f0407eb5f3a85a79024df13c814025427ab4c7172f286302c6882b9dbff900"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-147",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "question",
+          "content_sha256": "62bb979d255347f0113990dd49617b93e49e0ed850bac9ca464aaaa6bd00b91b"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-148",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "9ee224d7463070a8f32fa1d7f10fadd9c0f6a724d0eed75cb6daa5f001238a68"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-149",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "statement",
+          "content_sha256": "1ff9847ac7df1eddb1d9d9e308396302eb5a34d9c20c9a854a02eda3f47e6ea9"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-150",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "7868042f130057f2fd5e52b0befaa94ddc69a5223ce93c6e3a86f8876cdf0551"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-151",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "506b9d28a6483f3dcc8bbd37559b30d7dcbf66d5d0a2b958fd151dbb4998eae2"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-152",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "30e5aeba4ed6aa8310ba31870a368d9dd64051bfc8b20116f09b34012ad74476"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-153",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "3227373cbfd06a542e32b39d1f1567c1172932e713365359c63a22dd64c2a5a2"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-154",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "b659b8da248a9ea09d45cb2e125a8e338928d5e2cd6d74a6b55c1b88b057c2fe"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-155",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "question",
+          "content_sha256": "1d6974f5b0c51f153187d8c8ffb9f2c62ce4444911fe19b3de7fe35733a045db"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-156",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "statement",
+          "content_sha256": "72dc0c33a5f50b4aca5e42206445f188c682e1071e75e019f3e2b4e0a9de1692"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-157",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "bd723b5011de13f47bf8642b6e168e34d9db9c6c755db87bd00c3ad68894fa63"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-158",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "6ed99c2d7589caeb8f2127ec2c91492ccd37b3c274094d8416763a984a3948c3"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-159",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "3d70a57398c1f023c5ebf69bcff7108d3089effdf1168c56b8e32d089d945120"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-160",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "acknowledgement",
+          "content_sha256": "73cb6c6767c664a976b32e4272393d352b7aea0cca1a77daceb87c420bb9ba21"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-161",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "5d244ea4348b1a2f8f40291e479b0a854b0653757e4545ec52d492933a5792c7"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-162",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "c0f16795be2708ccf7ddc1ca0d05bfc3c113ab906bf09ce79aa0dee06fab82cb"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-163",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "6e3068e2e758bd0cf5cb8b8a8f3dd6d7ec0d7e5f71a8bb752b1f94dbb20e793e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-164",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "fb8e25411ad4e6050e92b28174fa9bc4a9ebf1c185f460e7e1862565b02e4eba"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-165",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "209964a632b026ad1062027edcb5ed612813aa89125a10fa9740ad8f7ba7eb96"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-166",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "e89ea940adf385d5631b835678681160a52a51b361e41a74dd1165cfcab74a09"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-167",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "c6808a716a7a3665c81e1bd6b4cf14d232a4cc0581a49cf1787393acbb29c133"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-168",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "79189729ffaa0be3de12b1a2f09b596a2e28436c1e9cfdd393611fe10b7d0780"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-169",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "fa8a63bc0a70cf4560874b674cd14fea44cddb796c24dba51e9fc9597a88e785"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-170",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "29b219d59f5a576b7e5b88acfada40e26a22ad5eb678db0dbf3109d14ba0fa26"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-171",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "b93ea201d17a7610a72067dd0770eede0655bce5e65ce9fdc44703fd93d6efc5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-172",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "20d93046ab1ca0a1e865a9501acf9a7247e97eaeb8d26c2ff4e0af6ae89b171d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-173",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "e3ed9b57a1418c6554306e1a6920fd79088c42b3e2337420a20a2dc114c3087a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-174",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "409063b4c2ea4b71e0077cad80a89e6ba76e34fee62767218c16bd71b0e2841b"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-175",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "9c645b3faa03ae1d310b8483d5c072f06dcbdbdfa32935271cd542204128755d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-176",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "reported-other",
+          "content_sha256": "4618c04ecc9300431b221e48a43458f4cf07d4401916ce62ba83fd4ddb0d3a2e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-177",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "c29ca913ae57265b11af0dda2f2798b60948b8d54948c0f6a3a351f1d832169d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-178",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "b903c0913a3df4bdc39e20cc496454cacffc746be118f8830bd94cef836230b2"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-179",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "9bc465a9c3c7d8f85067033f6e48c60e3d41e00a5194307c3439aafd9516d825"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-180",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "e2e334cef07b864d7bb3a449bc5e5e119e882425e9cdc45151ca89bb1fddd509"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-181",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "e4c0bd14986ea6a9c5eec287caf589f8f3f6c1ff667fa4a29dad5dac149bde2f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-182",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "59186adb0c35d55c00e135508039a4057db6b0fa49671795fb053892eb98d939"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-183",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "reported-other",
+          "content_sha256": "63d5009d6e8492dcd8c1bfa7f537225fe1d40b9a3d0f0fac640c0ef249227d2f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-184",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "e9d618a548988077249cfd76fdda3059cda426cdfdf68b7bd9f7e96e4b855e29"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-185",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "7b6f9ec1f0f36912aeb1301a029e1a1af71ee8ff462379f972237155f353d33f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-186",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "632a5ddf891e16458765d9e781c26a4fee8ee1e6151754e18aefad17a64e11a9"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-187",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "9c061bf4ea370606ca1c15af8e8e3d913fefb57930f364aedc2ef477cdf25abb"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-188",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "86694088eb3509cadb8d05aa3ffcda892b61b6437fd90c4d7260a136b10ed810"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-189",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "reported-other",
+          "content_sha256": "e4fd215d6378c844a2774459d1e8b4e6fc42558b3c3b3660b8ee1ea3e513c527"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-190",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "0ef214bf9bba8b3844e66008f0e02e18347547da398d14d311e46e72c775cbe8"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-191",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "65a04d57a29931386afd196156b782edc7123cca7364677a1a6517c84754bf5b"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-192",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "677845c31baf2cc3f3e09a92dce38095a9523e36461e0faabe125fc2c527e5b4"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-193",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "42de106c40b912b1bdd690872f05b51ea8b91df52bf45f2cfadaca7ca5ff6898"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-194",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "869935bcd2a454214f2d733b4da337585e6264829aa593610aa13c69f7559678"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-195",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "0f5804d2f55700249e9528deb12400af6e97b13ea0ee4db936d47e5aca406b87"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-196",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "a1c2604a1078c97f8098c70376b011230a4ca52c05db6d016dacf2e155deac12"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-197",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "acknowledgement",
+          "content_sha256": "0c9af120766db9e2582935a7641d1021b760a2ef3cd8dcaf148737c19cd9f170"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-198",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "f5a2f4b9e67e30209fd6da6748bad3d39be836e0045699522fd86f6dffd15102"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-199",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "2223409a2b17be30060b26f2f6010783e6609587159be672bbda27af14e78902"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-200",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "25cd0c1d74bd2c55ce227e5edf312c6ec9364b06c0f3bd1116ae28e8d40374c1"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-201",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "0f882df96d69188eaf2ed61d460e53d9cc1641f865c93be43a60029ad282d515"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-202",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "ccddf3948cee10eb0074ce31b5c96ad9c428b2de2c544b238ae617c2606352cd"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-203",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "c0ceb1abf4f9733f4a8ad8746c655f182aff4d5524c940b1d0a6ab1167647199"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-204",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "d9cc66b5d6248599faf141780264dfccafaa673ebc2606bb93e52ad85a56f919"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-205",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "113cbf0eac555707400c10170086efc7fe4445b4d41376a4cf76d13cd45b01bf"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-206",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "d777fe831342ea8442dc1b431aa85645f0bc7c0b2b4ef2fcde3ce3b0a1702bee"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-207",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "16c45b907b82962c115bc20d80ba8c4c9e7519f01e59425da7dad30687fa889c"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-208",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "9f9bf8daf6f1bfd0d436681418d8ec3b4d5335d1262787035cc2d11e00190ada"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-209",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "449a2e23a0acc74d08c991cc65c6680c66440edb48d3607ef13d57f99b49950a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-210",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "cf004b60fb87ac5bc2b74d6e73d864ca83aa7f2d41fbe889e53dec9a9ca07b35"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-211",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "12d8e9820d22a7569ac9fbbf7e522c627cdc7046621d870b7f7b8693d3cf744c"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-212",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "ee802596b0cf7b4d83b435b945601e869ee14cab1242342967d9d62b2e383c90"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-213",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "40fcf5aed3a5b3b2c297953f39455d2f7924a2e3974c91c1dfd6b506666d546b"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-214",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "abee3fe0be3ea0a50ae74249de5d74fcae34090dc4a8e1cffd8249636d0a6607"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-215",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "47a358ace04d4dcb942b32ca04271076fb2d032b0ae0f11bc287f46f3a3687b6"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-216",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "ef43b5b1ef307c27a5df86e323438bebc44bf6004ec2282dbf342e2f9c3eba7e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-217",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "41afb19d9d4ed0c0f4a1f9c47e29432a6d7cab019b9c42cd57cd922af1835be7"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-218",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "81fcf317911e620e2a0454b691a0b1a9358bb83d7a784763208e0a68ad5352f8"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-219",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "question",
+          "content_sha256": "99c55af4178ad6823405d75676337494d57fc89656915dff44eae58668da7a7a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-220",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "025c99c7e5bcd79f67cb6221f8602ef47af8ccabb1baf94849ae0aab2fbe0c20"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-221",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "07f5aac6b69a504881122f274960aba805654363d70a6085a74a48814c25df57"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-222",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "7567f910dd5c00f3cae767f5560e92459d6c5c374127894e1e5f93db92286567"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-223",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "194abb3ed7950f612328aa9cc20db13514173abe86a74258969522b81be2368c"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-224",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "645cbe8cb814c84fd75ff59a1dc18fb0b7d5a6c10672eb3894ac5768607f265c"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-225",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "2cb46e0d45c57d88ff7a9e786afd9aca0493332a1dff65c9eecec17c383cf490"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-226",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "f652f607d6c42e1a7510820fbafe98528b309f1b00ce651b832cd72d5feabe6e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-227",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "2fc8c3338e012cff631f6ef3236b0807dcaf20e41d0933c2f3c35c747c18e6d7"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-228",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "reported-other",
+          "content_sha256": "fa24da230cd1cfd6bb05043f57024abf22f34563995b3272fc48087310c13e87"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-229",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "1776531faae631801a6ac5a534bf8d7916274bf6f192c801dcbe91504eb1818f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-230",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "8b0d695baee0e2669c9a95953232cb03b6b1858a1d1c683228b4f5c8842cfbeb"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-231",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "afae8bff92809cdb501918af321bf7ecc1dac6301efa456abbf2514d47d5f0e5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-232",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "cd7d27c37e9a0b69488e03f023d6702ef9442e182587b12944c7fab4e29d5e22"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-233",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "06e0734026e4b5426abd3c1932a01098f03dac0077bcf5245371f9947ec713d5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-234",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "135b29a8e2ab2272545f51c76b8f57823157a92bf74a7e8ac29df201663a0ce2"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-235",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "46117fd9d98c38a0f24661d2b8478b14ab4894adcffd3bb3b80f6c66d9b26962"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-236",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "statement",
+          "content_sha256": "ba248a709a3dd7732897f13eac555d77f6cafe2ba82a6f93e789e4c875898315"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-237",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "statement",
+          "content_sha256": "d1a492b08bd7ceb242e5eba4c6f514565436166ac26e74f362565dbfa34851a1"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-238",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "57276eace7de45853387cb0ac7141879a8036de94b54ed6b1467e7f7562d6db9"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-239",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "25abf5d4281188f372a88cd12aa622bdd7b3c493056da6e8631f7237e22626e4"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-240",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "statement",
+          "content_sha256": "b221315683be0f4810fa38ffa85604f556402dfb56502f37b6657283713b2ab4"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-241",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "acknowledgement",
+          "content_sha256": "aea2d3fe54ce3aefd950a2b044684c5ea81f403591438a981845bcf6d67656e8"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-242",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "question",
+          "content_sha256": "c231754c6532af2d2a76e7ca6e117278f457e139b3881a9ae2182770d4bf4b91"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-243",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "952545011c6f16583e8ae8bd28552c741c264fad1c830461b9a19aecdbd4ff7e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-244",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "77889cafff2465bec7f8dc7d64ce1a66d95e0310ac4e1d21c9ef604c95c5d8dc"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-245",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "223ce92441bd188e86b47a2664ba8ac1d6cae5af0581793f4f7b700bba796ace"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-246",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "76e66c81b7596d2fcede13dec8eeb12ca5a3d902d876313d055e7bd63fede262"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-247",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "d0092f58f6006dd98dc7c33141ef632d52d59077771b7f02dd0ebacff4f0082d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-248",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "17f289d01c4bcac3e2b8d177c5075b7ce4e796579b0582f14ccb56df13f3d088"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-249",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "reported-other",
+          "content_sha256": "007c606505fbe19c3f185d1cdc24d09f29adda218971d753fe22c82c6b1e0bfb"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-250",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "76801914c2dbb4498d72ec97dff89496b8cd4ec2f1a38c77a26cf9a5e78d9386"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-251",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "71ba41614bf7a0bdc0f4e552bfac463b470f8b1a80318825d385d7e98e224b9e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-252",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "6bf38801de2830f748dbeb27a0d7732c5e66dd491777d1e9c546e4e9d06ac600"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-253",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "c2df91f877781ac38d10fe38d89f850ec4135603108305f3aa7a1a83be0748e4"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-254",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "2614a40f6c30ee71fee606aebea2873dd3f77a292be4a2c5c1de583dd2839884"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-255",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "reported-other",
+          "content_sha256": "eb83ffd151946e464e014d0d18ae35a4e617c91acddc0073d5b7ed23a946778f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-256",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "6ddc2ebf7d1e810d897889b42a507543e736619ced8c3c535f3efee260790cc6"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-257",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "0f2a3b3a79ca0baacd224d82f97c5f86593ed6572dad222d374b5b923fe171bf"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-258",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "be541822501c507f70320259320d30fe64e6ade9928edb81faa7e6f4738df17e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-259",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "d9dc65a0d39e200816d875774b3d056585c0fb59a264ea0cc9edd2c258557e1f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-260",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "d862d0ba82f825d1ae30cda9450abd8fd07acf716603b4a401044a106f0fd16a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-261",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "286380de5ae3a0664bff8aca018ed570d94972f7aa51cc94e0a56b7f50a31272"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-262",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "16148d9fc443f6655e2c58e2354e71aa46078c71d9760d74b7e08e5022a108e3"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-263",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "acknowledgement",
+          "content_sha256": "f60316dede760102cbf57753f1aed7984fa20e2ee5bca3bd72d1ee8046c3aef8"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-264",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "28938c86e78ade40e0e8ee69e4f2c10f64bee6dedeaa4cf0b87d8aa9031446f2"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-265",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "6a3463451f36b9dc7e4fe2ac962f0b0a7b742dba42cfae91d1e58c36b0fcaf56"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-266",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "525f7beea42d7be81953fae1b537221fa7e2012b2ce493fa853655b236861211"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-267",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "49e5a815cc7924356d2c709f5f716358e31e9d3edd4207f6b7c0ebe18c0d2c0f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-268",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "711292bb5f584778d0b55da7f97a3c0b8ee91cb1e8ed099c0746694c6779af0d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-269",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "5efa9a84b4dd746c243847dfea2cabccb9dbe98a05c1394e0b68b06d184d8ffc"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-270",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "c0a7fdc423a6620f28e56b395c2c3e2087e21c704a6bed2ec6051bae65774ba2"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-271",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "278de226640bf57dfe469f1e9f8701363492d32b5ad57b138d947a3e510cebab"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-272",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "44e955d03f803d856334d19b1913d7aa9506c77438d5f824bfc59884d27a2ff5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-273",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "ef4e1dba4a363f0726137e8b9ef1bd677eff27b8eb0573f67079de18e896306a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-274",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "ec5996a52c1a90a3f5de7747599f791e4c45b8d9a41ae1cc8963cbef8ad31378"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-275",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "22ad959374d543954893e820cbc2514762ea1975d350dea46777dbd62129bc35"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-276",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "ea949daded0b2da237dfa09500c1c0bf74aab2d3f1c0856505cc3e936397f071"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-277",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "6ddba67dead480a87fb851124af3b318064ec3883187acf183425c3ad913279a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-278",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "6d1e300d320df467525799f40d3fad0313d53739d35588818637f20ff6289053"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-279",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "e87d9a77a8e1a080e9497f860ec1d66374e9fd1413da3d9c7b90275d38c44a26"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-280",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "36e6a9cc8a9881da93b44f91cf8020b103f41d712104d2c881e43779e10fa44f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-281",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "c688018f937279ad4573f198d9dd883094468b194fbbc39b637a6e76f4fe5442"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-282",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "282a51b94c62e24c0c4b59d5bb47e293c1f651ad53cc613acc7e2438014aff15"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-283",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "8eda654a6232580f7783d5deccaf15cf5b41100683c74b4acda1d770801a1608"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-284",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "d28f15627b0215f57e14a645fb09b898c6b7b092694770cf9dffdc8b3236d32a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-285",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "reported-other",
+          "content_sha256": "43900470a8ec87d22c189d8f0360d237ee9bcc10afe97650fe823a96935d4f0a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-286",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "7a05af704987fa92e2facd8317e1167597114e8f1906bd28b02d2bf2482602f2"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-287",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "6c93925f0406317f268840cec2c63ed30d2db8f149f17f517f7a41d62a8239d7"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-288",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "50e13befc213942732a551e250073e690b1100994d01935611ca259eac7a6bb9"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-289",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "02e1c8c41f3e5cc19a5ffba271c6cceb8d92cf17becef6ad8c04b6c0f8816b13"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-290",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "f8ca290ffa24802349741db30d8e34d2ddfc86296e67dc26a33ccb82fc71dcd3"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-291",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "f1c617a58ffa707e2d48128fc35fced8d1132df2d37db0d11cc85fc7df2abc42"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-292",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "ac6e5b8568b9a79d5677beb780dae8206118b8a8ee3b2a5aa7d91702f6464ab4"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-293",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "249ddae26cc7c59153ac5729f19fb5c753d6af2f00f81c43116c22271e6ff95e"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-294",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "a2501423a2c93dd0972cd0a86f3806b6f2bc2f1a047f3cdf770d1c9d020c7fe9"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-295",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "5318404f7d648bd1603cd429ee2c7597628e3a84983b0d4ec8e1607f411e32a0"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-296",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "5f8a9322faab5f285ae18fc2890beb328292ee6430284cab8131393f3d0a620f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-297",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "58581e27bf13bc37f24154c3774c2969ce79f8e0129f7de3e05c53b04178771a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-298",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "8ea333e6aff321249a8aa8fec6e9112b3b6cceacfaaa565da22f763e7ea9c040"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-299",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "18a0cfbb965cce9f1402b0b3ad5299eb93242a5e75fbaf87121b586d9fb8d855"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-300",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "51a4f7c8f11bbb84fa7fbf24cdb1ba265c5364673af06b787e86f4c801c5a832"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-301",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "b7eb27fa47faf01a1d587d39a58e03422e70b38438e7588c5ccc27d2396b24dd"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-302",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "1400a2b7291c50d6eb65e8963728ea7be3334262f7d920379d616a1bcfe6c795"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-303",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "7d72c67466c097dd8961366430030cced5f1febf71029f5df2635d67b143fbb8"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-304",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "08255f515f209aa3a218efeeb972ad5872bcc2296a1b106dc94e64e6fdb121a5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-305",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "44444febdc74c5d7743032699774916b9702e06c474b4fc207207b93f0be29e8"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-306",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "question",
+          "content_sha256": "f9d512d091cf51ba0a491fcbc16d051bc60e6a0d005a9ff8b1e129bec2163f2b"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-307",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "590bc0508228f563a5dddfeee0441c7a033818e889f27efd7d226a348f87c6da"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-308",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "question",
+          "content_sha256": "413d8c593a42befe986835d7afc65e3124bb4ecd23b27a8062c539eb8875af9b"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-309",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "e87ead0f5ebf0d17bd417977e8fc4eeb4eba49a946d2f4b9bd1e0465d3b4db27"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-310",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "215eb153348aabfcfd42417984dd7d5479570d681f22a353905039d019c365b0"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-311",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "056ff9aa3df5588a2fe28ff07836306186142eac476a6aeda3ecd98864d57f53"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-312",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "4eff90ef8759d79eb060d26300548b57f73b9732b25171112b05ab6a585592c2"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-313",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "b6222061faea0a68ae15c98e6aa73abeef175f199adde62e2b6b11f5cf497b26"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-314",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "question",
+          "content_sha256": "e27620fff1e32bfc62b8fc1f4f7ea3699007a159ab882eea2917c842718f4946"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-315",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "acknowledgement",
+          "content_sha256": "884830ffb2c5ec2e04e60ce4f5e5b72a02090f067caa3d8f262abade43524400"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-316",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "0e07a630f25373117a6834642d4ad550d5e91cdcf0873bdb425a055b04a3cc2a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-317",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "ce68838516001a80a04d6a30d78d9a7a2deb75267ab57339179430c6a6a29cbb"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-318",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "50eb5fbacecedef035d4c76f6241adcb9986ed21aea525034aac96045f4784d6"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-319",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "0570bc55b71dc8d8febb46b41020efe77787d89f349de2b684177c0d3dcebfb2"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-320",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "d4b56b8e2d0a1d1fb3b4c595d563490782ae3473783fa54088b54240df54ac8c"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-321",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "acdf65b9d5cd647b89e665e9472c5e243766f227ac0eca7874882b0502f7b8a3"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-322",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "c0b72e5441e86e6fedb1843bf7ee186f1e55155f2a815125a1748d23481a5f36"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-323",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "0aac59e31558970da0bcc9caf4d4e257d60dbfc5bc9cf44e56ef3c02a48edd57"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-324",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "question",
+          "content_sha256": "f81b57390963c6a847ba2122ec63ba00f11524ad2ead60cd2c4b0219ca679bd3"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-325",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "question",
+          "content_sha256": "caa01c1bd3406ef7ef126d0237b683d5ffcc76e4414f341db08fe1a7132e6aeb"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-326",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "reported-other",
+          "content_sha256": "b071014b7c4cec3fd99d91b3252717740d5ce0a24cc9896629be929a82609699"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-327",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "bd77bc0f006defecf4fe2f4dff8da1db9ee14c7b30a681f154b4a35f41a7c5ad"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-328",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "9cfc9e3ef183b19942f0e060e2a344572f8150b53d5dfc0bf198bb51c2f8577d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-329",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "4a47713a6e8205527e310fbfc6c45edb2fb525650c491842ab695117f8ec9a6f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-330",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "11af30ece68ff48fc18424312a07308584d42d1d23485f6791101e5df4e4b734"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-331",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "775e5d93fc3ae8951fc37719cbd3ed722364861b9bd9a2bfe6eaaf8017b89306"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-332",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "reported-other",
+          "content_sha256": "065a059817cb826940b8d33d5dfe1576ead5a50bc75ec15959074785b54122cd"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-333",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "reported-other",
+          "content_sha256": "a5fba74e929c81be9f68d500c05dfa3625ddaab5e16473a5388d4a482f9a1cd5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-334",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "397f17c8d3d6d1d47daecf840729219bf65121a223c49b82b379f949ca509cc1"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-335",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "dcfa6647c21f1feee0d7767e4bde547afadfc690f47bebc454cc877e6230c0c3"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-336",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "dc8def33d0361c32cc2d2c73eb40e656ec05f46bec1bd7d46601c1a05f0010a1"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-337",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "0127e49574f56c1ff2f9fd50c1febe581c7a5172731567247122dbf517e0e136"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-338",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "f68d2a60c1738a5ceba3430c784eacca2c63b8bea3e0fb0adccae506d97d2bbf"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-339",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "d371602926c9fff06db714c9bcee37d8303b9f379d4c641c373923eff7f4fad8"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-340",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "8f5ff500d81babdb00ce8f470643c1e44c434b969fff2c9916bd0dcc7d04df51"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-341",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "7203bf5dea408cf5851f4daba36cc0f15610bffa42dac7c7b283da996dd070dd"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-342",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "1a32c2b1356ffbdebaaeb5af53e486ed4c44b7ec187cbe71c22a62919a8b67c7"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-343",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "62287259af1db1218d22c94014b29ed9264b803d7dd36625f9f02aafa16e9b9a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-344",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "123d41d6319a77c3d120f8ddebd5ade72f604b4e2c713d29409172d6a33d3087"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-345",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "88627b18137b0289011c7978d0daf3598acdd7e6a8c64b53bc0ec90544f084b1"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-346",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "fe32d90ac0a31002ac506e6e57332fcdc25608e1025ca801f0b6c08a543b7c14"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-347",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "118e94f1a9378b75cc584d696b131ed6fba2e7115c792e9f05945832be516aa4"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-348",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "708c2b249e5549f82a4a74014c547e4c7a27a17fe10e1f12d8595e6a4babd04d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-349",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "acknowledgement",
+          "content_sha256": "51c215bd07be70530e6f626b8d68199f51ef0045f9405f5cdf0b46ab7acd9756"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-350",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "948421f543d4765b4c2f2bc1c7a57598b29d16cbcb30d8d50a7f9c131d27de89"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-351",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "reported-other",
+          "content_sha256": "56967a07bc796454511f30beafb9aa16976e1c787a17a6d07d098cd755887d66"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-352",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "7f927739ecd3cba69f10b6bcbb203642825d3dd60f20a0bb4b3acc10a6273d80"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-353",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "4ad1f52f94c6c6825aa6b9b85c47addc12ccf4a6fa9262caa106f77e8221e219"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-354",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "167ea55a30ea25860b2fad9415aec1b8929a98ac3e77f0f9b32396db6d9d252d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-355",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "da7a4b918109c8d3d290dc02fbe1165cf922add4c1d7bedf5f70f42de1bd7d14"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-356",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "4de612e36be4b39436decd73e6740897826ab9016c380af6b77c3b5a998634a8"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-357",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "edc86068d39408d2e9f7ca340afb4325a0b8fe9762ab80f2339526060b9888cc"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-358",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "ba367d2bae92d8acb628f76db71814b3199af38a9f525109a1ada7e51eabf0bb"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-359",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "831866cd9af38b701c14a6bdb4d4e96a31b04e8d539c5738e58891dd38313229"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-360",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "e081f44d0b4fb38e780483593950a16a1e1a5b6d04d6ab92f7d3e25b6aa06273"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-362",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "acknowledgement",
+          "content_sha256": "48b5cc72303079a974ab343867800b189b5af242ee718d05aa5c532e2184970d"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-363",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "ea723ff1dbe88748b28caa9f659edba43e246ce58420300fb42a411a0a6b42bc"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-364",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "104ca1332b07fe90fa0245113e9782f4a02d720676295b009c87f150f3badf7c"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-365",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "70debce6e8c53014d37772e91a23b96b7c3d1c55f194972cbf7f87d39194783f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-366",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "37b818255aaf5f9b3cbd0b53e1c02ce1adadfc6ee0ef46d3ce58844cfaeb3eaf"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-367",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "question",
+          "content_sha256": "1bd853bb483975d64351618a8a6377431d6ec5ce46e80a61d3b08a0678dad360"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-368",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "statement",
+          "content_sha256": "c80dceb278f93167088e5c7098c8f05a5864c681de227307c14034cec936a527"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-369",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "2843e4fc4b4713fdcd529abe50ca370d643cc41427d8d94784fd105d6b0e9104"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-370",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "4ba4479fb14451c8f308adfe85cb15aa105f1d8334ce861eb58a249b3feaa5b5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-371",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "acknowledgement",
+          "content_sha256": "d67aa791f93f49f19dae01c3ad2fa130823ede83125a29fb596b28d54019c6d5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-372",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "605c825148bf4e86f977f11d97744ad2f7031a9fe88c346a73f5b6f0fa5e59ba"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-373",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "850fa8d363df4a222c97f93d447d0f79a9f975e4ccc8e553fd19b1dc812649eb"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-374",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "c08f05a86c5524ca6da287608a3b90266a19210f5e37f6deef4df718409053d2"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-375",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "c469cf456477774bc339ac289bd5beb7e650aac008ec6175158d558e0f24ca68"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-376",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "2fbaa8e62c01f23e43294f4d103c594b7c88dec4facca6b4fff5add7b0b79b61"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-377",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "da93a3f6046c82edbd2275799fafbd58f43cb13aafbac740b224368be0682754"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-378",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "statement",
+          "content_sha256": "6e8d098e94dbbc1a1e001109e452601853f83b89af7e79c15390ebd3c12dcc0a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-379",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "810e1a32fb6d73e360e7cd2c779b668f1724dd6f5a659c11f23e065ac964d139"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-380",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "1512bd5cc825b9b0d09cd062c6b620b9a22436e89eea34b37ab72807b737ab9f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-381",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "2cbeeafbbb4f57a6cb2be98e8442ab691a224deb093504b0c933e795114358b6"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-382",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "statement",
+          "content_sha256": "367c61e3950001011d5d57e3c2201a1ea9e389c14ee616afc216f4d2064e216b"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-383",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "61aee328e227f81000e72b9b307f1ed0739489057199d12eaea504ca0b3c97dc"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-384",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "d484b869f9e00617b70db079fa6aefd796c16e9f83d8101ecc7e1da76ea52f63"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-385",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "2f44ef5396d5818e182a432bc9f7b7c033405acb7d753279300338cade276058"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-386",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "93d5838d7f0f501fbea10074904b7b9b0ef7b6d61256136fbb7a547730fcb7d5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-387",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "475d4d4aea4879606759668cf39bc1136d6da4c25075791d51ee81d4d3565556"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-388",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "df1ae6bdfd437c54d9f80c9bb01c59f24ddff09bb95178e1f93ca4f286990219"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-389",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "2f80322c428a9189e33e375cc5e9d8ed96ab1ab56fbb2fd668572fd5a5f15463"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-390",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "db9cfc5fd76f20df370cbf304b00b06d16bd7ec97e43f1957ca57d3d817e705f"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-391",
+          "speaker_id": "guest:ya-ge",
+          "speaker_name": "鸭哥",
+          "speech_act": "statement",
+          "content_sha256": "b13c9c124068e18ec13f6d2f70500090db61ebbd6dba7a1bd4a1b2bbc69ca767"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-392",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "acknowledgement",
+          "content_sha256": "395be6c5de36edf4119685097af098ca00b1622d0b6f1798d9667d58d9e05fa3"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-393",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "5e52886f1b1a5c5320af8418cd9e90f5f3e330d09aebf011fa19376c10cb3477"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-394",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "f085edb2a2c26fc5d2e14931ed5e063e2dc12d3949d489611d95ef671eda8131"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-395",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "faddfba556e22c6ab5f203b71e60e2ca5ca0ee42c2895807bef0a87a3f4d2171"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-396",
+          "speaker_id": "guest:qu-kai",
+          "speaker_name": "曲凯",
+          "speech_act": "statement",
+          "content_sha256": "615ce8f07ad253957e9e8771d721498b60b233308d120432a83ebf78349938ed"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-397",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "introduction",
+          "content_sha256": "ddeb7eac66ddd96017b287cc8430ada03f0fff5017ac63216347ab1cab19303b"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-398",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "602e695426bdf0accfe978442a3b4108657e1d5c05ccae076105b45eed1de648"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-400",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "b2dae5e1764a77e3087864b03595867c8006f839314680357307f7847125b971"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-401",
+          "speaker_id": "yuzheng",
+          "speaker_name": "立正",
+          "speech_act": "question",
+          "content_sha256": "6751f5001440f7996646408d55f1c86175f12e280264b009fdd8f21d1b29be80"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-402",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "question",
+          "content_sha256": "1405fd524a708b0d3df9f427a341ed28b112c79911fac9d25cd9d64af3e5024c"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-403",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "2391892484ac946d4f64c0aab3e532fc910e75a7e7685a816ebb3771ee7d0100"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-404",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "1313c11fd8a6b102b556c04a8ad693a4b90336cfaa04c44e47f44395fa59d7eb"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-405",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "68f6c2d954fac0833536532faaf077bdd8d048c89e3d285357b16c69a5fc7c5a"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-406",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "17b67d96942b4b63cdd9964bbac3b1004c1c934bb50cd6de2984595d70cb8ed3"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-407",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "3f1bb6d7e148d8e6132b36c38c3474060606aadba427942646dca2a3aedfcef5"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-408",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "a3e202051cffe5c2d5d2d8446762d14fce0263e5b1160174543533da8fcf78ef"
+        },
+        {
+          "id": "dialogue-circle-39507587#cue-409",
+          "speaker_id": "guest:jinjing-liang",
+          "speaker_name": "梁津晶 Jinjing Liang",
+          "speech_act": "statement",
+          "content_sha256": "bdf8077b449fc14d8a3b27292316d605355c1e62f53f02367e03f8ce4249041e"
+        }
+      ],
+      "anonymous_evidence": {
+        "source_url": "https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218",
+        "availability": "public",
+        "receipt_sha256": "80ca0a6356928a26650099ca56eef64e2b1e7e3b371d3bc5c1f9ad22f8d1df08",
+        "verified_at": "2026-12-20T01:20:55.998451+00:00"
+      }
     }
   ],
   "removal": "https://lizheng.ai/contact",
@@ -161251,6 +164095,6 @@
   "scope": "public-dialogues-only",
   "turn_attribution_policy": {
     "path": "config/raw-turn-attribution-policy.json",
-    "sha256": "423ea4fb537ebf41946627a1202d113210867378d4010afd4f38562cb49b59f1"
+    "sha256": "4e0889fa56aaf94f54e93c1d020e9a7a526f500c3e60f5451d7ae6740d059015"
   }
 }

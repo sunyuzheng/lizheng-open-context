@@ -5862,6 +5862,23 @@
       "thumbnail_url": "https://img.youtube.com/vi/8PNz1BPTiZU/hqdefault.jpg",
       "community_resources": [],
       "guest_title": "播客《提钱退休》主播"
+    },
+    {
+      "entity_id": "guest:qu-kai",
+      "entity_type": "person",
+      "display_name": "曲凯",
+      "aliases": [
+        "曲凯"
+      ],
+      "slug": "qu-kai",
+      "alias_slugs": [
+        "qu-kai"
+      ],
+      "primary_source_id": "youtube-cNn7L4-tmKs",
+      "community_resources": [],
+      "thumbnail_url": "https://img.youtube.com/vi/cNn7L4-tmKs/hqdefault.jpg",
+      "guest_company": "42章经",
+      "guest_title": "创始人"
     }
   ],
   "sources": [
@@ -10500,6 +10517,38 @@
       "published_at": "2026-12-07",
       "metadata_verified_at": "2026-12-11T18:22:25.250658+00:00",
       "thumbnail_url": "https://img.youtube.com/vi/8PNz1BPTiZU/hqdefault.jpg"
+    },
+    {
+      "source_id": "youtube-cNn7L4-tmKs",
+      "video_id": "cNn7L4-tmKs",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=cNn7L4-tmKs",
+      "title": "【直播】Orca CEO梁津晶现场演示：硅谷AI高手如何调度数百个AI为自己工作",
+      "published_at": "2026-12-19",
+      "metadata_verified_at": "2026-12-20T01:20:04.338320+00:00",
+      "thumbnail_url": "https://img.youtube.com/vi/cNn7L4-tmKs/hqdefault.jpg",
+      "description": "最近聊Orca的人很多，那不如直接听听他们CEO本人怎么说。\n\n这场直播，Orca的CEO梁津晶会打开自己的屏幕，给大家看硅谷的高手现在是怎么用AI的。我主持。提问时间留得很宽裕，想问她的可以留在聊天区。\n\n时间：美西12月18日（周五）下午4:30–6:00｜北京时间12月19日（周六）早上8:30–10:00\n点“通知我”，开播时YouTube会提醒你。\n\n我想请她回答这几个问题：\n· Orca到底解决了什么问题，为什么这几个月这么火\n· 4个人的团队，是怎么把它做出来的\n· 硅谷的高手，现在一天是怎么用AI干活的\n· 她在Orca的用户里，见过哪些最厉害的用法\n· 同时用这么多AI，一个月到底花多少钱\n· 刚开始用的人最容易走什么弯路，该从哪一步开始\n\n不用装过Orca，也不用是重度用户。平时用过Claude Code、Cursor或者ChatGPT，想知道走在前面的人在怎么用，就可以来。\n\nOrca是一个让你同时调度很多个AI写代码的工具，GitHub上已经有17万多颗星：https://github.com/stablyai/orca\n8月我访谈津晶的那一期（67分钟）：https://youtu.be/LZlbXApG60E\n\n梁津晶是我在Cornell的学妹，在Google做过工程师，后来出来创业，进过YC。\n利益相关：访谈之后我投资了Orca。"
+    },
+    {
+      "source_id": "youtube-vsDo2MUE6Aw",
+      "video_id": "vsDo2MUE6Aw",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=vsDo2MUE6Aw",
+      "title": "2027，拉开差距的是AI之外的3种能力",
+      "published_at": "2026-12-18",
+      "metadata_verified_at": "2026-12-20T01:20:04.064598+00:00",
+      "thumbnail_url": "https://img.youtube.com/vi/vsDo2MUE6Aw/hqdefault.jpg",
+      "description": "这期给大家介绍一门一流的AI课，叫AI Builders 2027。\n\n过去两年多，我和鸭哥边教边改，开了14期。3,000多位付费学员里，有在OpenAI、Anthropic工作的同学。我们的英文直播班在Maven上的公开评分是5.0分，满分5分。\n\n今年8月，我们更新了四个核心模块的录像。11月，又把教材从头到尾重写了一遍。新版教材455页，带你从整理一条语音备忘录开始，一直做到把产品交给真实用户去用。\n\n课程大纲和报名 https://ai-builders.com/\n\n如果你正打算学，现在买是个好时机。北京时间2027年1月1日零点（美西12月31日早上8点），这套课会从1,048美元涨到1,299美元。现在买能省251美元，以后课程更新也不用再付钱。老学员直接打开原来的课就能看2027版。\n\n想先试试这门课怎么教，可以直接看13:50和19:44这两段。\n\n13:50，两段会议录音，中间有40秒是重复的。我们写好步骤让AI照着做，跑了6次，6次都把后面的时间戳弄错了。删掉步骤，只给5条验收标准，同一个AI自己去查了波形，找出了那40秒。6次全对。\n\n讲到这儿，你学会了怎么把活交给AI。可下回你改了一句提示词，怎么知道它没把原来做对的事又做错了？把55分钟的录音再听一遍吗？\n\n19:44，鸭哥接着教你拿真实录音出一套带标准答案的考题。每次你发现AI犯了错，就拿这个错给它出一道题。以后每改一次，AI自己把整套题重做一遍，分数确实提高了，才让新版上线。\n\n你看，连每天替AI检查的那份活，也可以慢慢交给它了。\n\n嘉宾：鸭哥，超线性学院联合创始人，哥伦比亚大学博士\n\n这期的文字版，没空看视频可以先读\nhttps://www.superlinear.academy/c/ai-resources/ai-builders-2027\n\n想试试训练一个决策模型，可以先看模块7公开课\nhttps://ai-builders.com/resources/jev/\n\n没有技术背景，可以先逛逛社区项目库，不买课也能看\nhttps://www.superlinear.academy/c/share-your-projects/\n\n片里讲的四个项目\n给外婆做的助听App https://www.superlinear.academy/c/share-your-projects/ai-architect-ai-app-42\n为了不陪孩子下国际象棋 https://www.superlinear.academy/c/share-your-projects/63d613\n睡前放不下手机，给自己做了个App https://www.superlinear.academy/c/share-your-projects/app-cae0cc\n守望者AI https://www.superlinear.academy/c/share-your-projects/ai-f240fa\n\n片尾口播有两处更正，画面上也标了出来。现含三门课，人民币价格为¥6,999。最新价格和课程内容以课程页为准。\n\n不怕AI天天变，就来超线性学院。学点真本事，做点真东西。\n免费加入：https://www.superlinear.academy/ （也可以在App Store搜「超线性学院」）\n\n章节\n00:00 用AI这么久，问大家两个问题\n01:39 天天用AI，一年下来到底帮上了什么？\n02:24 demo效果不错，为什么还是不敢让AI每天自己跑？\n03:10 十分钟做出来的东西，两周后为什么连自己都不用了？\n04:41 做了很多，学了很多，怎么知道有没有用？\n06:53 学了三类AI课，为什么还会卡在原地？\n09:11 科班出身的优势到底在哪？两本错题本\n12:37 2027版的四个主线模块\n13:50 同一个AI，这次怎么自己找出了重复的40秒？\n16:05 不会写代码，能做出能上线的东西吗？\n18:37 从语音备忘到能上线的VoiceFlow\n21:08 四个社区项目，从给外婆做的助听App讲起\n24:05 团队的账号买了，培训上了，两周后为什么一切照旧？\n25:38 写了多年代码，进了生产环境还会遇到哪三个问题？\n29:55 AI变得这么快，会不会学完就过时？\n30:57 455页的教材，三步读法\n33:30 加入课程包含什么\n35:09 价格，和两条免费试水的路"
+    },
+    {
+      "source_id": "https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218",
+      "video_id": null,
+      "source_type": "circle",
+      "url": "https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218",
+      "title": "Orca CEO梁津晶直播回放：400个AI降到100个，硅谷高手到底怎么用AI？",
+      "thumbnail_url": "https://img.youtube.com/vi/cNn7L4-tmKs/hqdefault.jpg",
+      "published_at": "2026-12-19T16:12:59.571Z",
+      "metadata_verified_at": "2026-12-20T01:20:55.998451+00:00"
     }
   ],
   "appearances": [
@@ -13208,6 +13257,48 @@
       "source_id": "youtube-8PNz1BPTiZU",
       "index": 0,
       "is_primary": true
+    },
+    {
+      "entity_id": "guest:jinjing-liang",
+      "source_id": "youtube-cNn7L4-tmKs",
+      "index": 9,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:ya-ge",
+      "source_id": "youtube-vsDo2MUE6Aw",
+      "index": 3,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:qu-kai",
+      "source_id": "youtube-cNn7L4-tmKs",
+      "index": 0,
+      "is_primary": true
+    },
+    {
+      "entity_id": "guest:ya-ge",
+      "source_id": "youtube-cNn7L4-tmKs",
+      "index": 4,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:jinjing-liang",
+      "source_id": "https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218",
+      "index": 10,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:qu-kai",
+      "source_id": "https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218",
+      "index": 1,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:ya-ge",
+      "source_id": "https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218",
+      "index": 5,
+      "is_primary": false
     }
   ],
   "redirects": [

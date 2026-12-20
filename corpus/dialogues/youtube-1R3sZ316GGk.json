@@ -1,0 +1,549 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-1R3sZ316GGk",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-20T01:19:13.755384+00:00",
+  "published_at": "2026-12-18",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "8832217a0a2549175d94e00db08ee5abdcc30853904c87b2b6cd7322aec11b5c",
+    "caption_units_sha256": "2cd3f2e3ea327a4d654679fb9f101837c6a6994d48f52e61f6ff06027d0448a1",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "8832217a0a2549175d94e00db08ee5abdcc30853904c87b2b6cd7322aec11b5c",
+    "shorts_receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+    "unresolved_count": 56
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 144,
+  "source_family": "https://www.youtube.com/watch?v=1R3sZ316GGk",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=1R3sZ316GGk",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "孩子还要学编程吗？先把写代码和软件工程分开",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.428,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.088,
+      "text": "孩子要不要学编程？"
+    },
+    {
+      "end_seconds": 4.308,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.448,
+      "text": "这个答案就是不要，\n或者说不要学那种狭义的编程"
+    },
+    {
+      "end_seconds": 6.453,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.328,
+      "text": "可以学广义的软件工程"
+    },
+    {
+      "end_seconds": 7.973,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.888,
+      "text": "这个区别是什么呢？"
+    },
+    {
+      "end_seconds": 9.268,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.008,
+      "text": "而且我说这话不是白说的啊"
+    },
+    {
+      "end_seconds": 12.228,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.288,
+      "text": "我其实初中和高中\n都是打信息学奥赛的"
+    },
+    {
+      "end_seconds": 13.734,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.248,
+      "text": "我是拿全国一等奖"
+    },
+    {
+      "end_seconds": 18.999,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.754,
+      "text": "学编程其实一定要把写代码\n这件事儿和软件工程分开来"
+    },
+    {
+      "end_seconds": 23.639,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.274,
+      "text": "软件工程学的是解决问题的能力，\n这个是非常值得学的"
+    },
+    {
+      "end_seconds": 27.574,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.914,
+      "text": "然后软件工程呢，其实也分\njunior、senior，对吧？"
+    },
+    {
+      "end_seconds": 30.214,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.594,
+      "text": "就是一个刚入行的初级的软件工程师"
+    },
+    {
+      "end_seconds": 33.079,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.234,
+      "text": "和一个高级的软件工程师，\n其实是两个工种"
+    },
+    {
+      "end_seconds": 36.519,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.434,
+      "text": "不是说你写代码写得更快，\n然后你就从初级变成高级了"
+    },
+    {
+      "end_seconds": 39.572,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.647,
+      "text": "高级呢，讲究的是怎\n么样子设计一个系统"
+    },
+    {
+      "end_seconds": 41.732,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.767,
+      "text": "然后怎么样子去架构一个系统"
+    },
+    {
+      "end_seconds": 46.307,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.927,
+      "text": "然后怎么样子去做不同\n的技术选型，和不同的"
+    },
+    {
+      "end_seconds": 49.812,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.327,
+      "text": "我们叫technical trade-off，\n就是去做取舍等等"
+    },
+    {
+      "end_seconds": 53.987,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 50.727,
+      "text": "然后你会根据用户的需求，\n看这个东西到底是要快呢"
+    },
+    {
+      "end_seconds": 56.212,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 54.007,
+      "text": "还是它是要更可规模化"
+    },
+    {
+      "end_seconds": 59.987,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 56.407,
+      "text": "如果可规模化的话，什么东\n西你现在做一小部分的工作"
+    },
+    {
+      "end_seconds": 61.972,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 60.007,
+      "text": "就能省未来很多的工作，等等"
+    },
+    {
+      "end_seconds": 64.052,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 62.247,
+      "text": "这些东西呢，其实是非常值得学的"
+    },
+    {
+      "end_seconds": 66.612,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 64.632,
+      "text": "尤其在AI时代，它是很值得学的"
+    },
+    {
+      "end_seconds": 70.997,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 66.632,
+      "text": "它能帮助你调度AI，\n让AI去再调度编程"
+    },
+    {
+      "end_seconds": 74.197,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 71.112,
+      "text": "把很多你之前无法实\n现的想法给实现出来"
+    },
+    {
+      "end_seconds": 76.532,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 74.392,
+      "text": "但是那种语法呢，\n是完全不需要学习的"
+    },
+    {
+      "end_seconds": 79.717,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 76.552,
+      "text": "因为语法本身其实\n就是一种方言，对吧？"
+    },
+    {
+      "end_seconds": 82.364,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 79.839,
+      "text": "小学其实我也有学计\n算机啊，就学Pascal"
+    },
+    {
+      "end_seconds": 84.898,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 82.758,
+      "text": "或者什么QuickBASIC、\nBASIC这种东西"
+    },
+    {
+      "end_seconds": 88.403,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 84.918,
+      "text": "C，它其实都是方言，\n它有各种各样的语法规则"
+    },
+    {
+      "end_seconds": 91.203,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 88.598,
+      "text": "然后你少打一个分号，\n这个程序就跑不出来"
+    },
+    {
+      "end_seconds": 92.908,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 91.743,
+      "text": "其实是很麻烦的"
+    },
+    {
+      "end_seconds": 95.523,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 93.023,
+      "text": "包括我们之前长大\n了以后，要学Python"
+    },
+    {
+      "end_seconds": 96.683,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 95.543,
+      "text": "Python这件事儿并不简单"
+    },
+    {
+      "end_seconds": 98.348,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 96.703,
+      "text": "因为Python它有很多样的环境"
+    },
+    {
+      "end_seconds": 99.403,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 98.463,
+      "text": "然后它有很多不同版本"
+    },
+    {
+      "end_seconds": 103.148,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 99.423,
+      "text": "你要把这些依赖啊，\n全都给做好的话，并不简单"
+    },
+    {
+      "end_seconds": 105.403,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 103.183,
+      "text": "然后把更多时间浪费在这上面的话"
+    },
+    {
+      "end_seconds": 107.308,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 105.423,
+      "text": "完全就打磨了一个人的心性"
+    },
+    {
+      "end_seconds": 109.323,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 107.743,
+      "text": "你没有去学那些真正重要的"
+    },
+    {
+      "end_seconds": 111.628,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 109.343,
+      "text": "然后把很多东西放在这个琐事儿上"
+    },
+    {
+      "end_seconds": 113.323,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 111.743,
+      "text": "记一些完全不需要记的东西"
+    },
+    {
+      "end_seconds": 116.748,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 113.343,
+      "text": "AI可以把这个syntax给写\n得非常好了，不需要人去记"
+    },
+    {
+      "end_seconds": 118.003,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 117.478,
+      "text": "所以说"
+    },
+    {
+      "end_seconds": 121.858,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 118.678,
+      "text": "如果你的孩子还是去上那\n种Python的编程班的话"
+    },
+    {
+      "end_seconds": 122.963,
+      "id": "cue-46",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 121.878,
+      "text": "完全没有必要"
+    },
+    {
+      "end_seconds": 125.363,
+      "id": "cue-47",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 123.078,
+      "text": "你跟AI学的还是这\n种高级的编程思想"
+    },
+    {
+      "end_seconds": 127.283,
+      "id": "cue-48",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 125.558,
+      "text": "如果你是一个成年人想要学习的话"
+    },
+    {
+      "end_seconds": 129.363,
+      "id": "cue-49",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 127.318,
+      "text": "直接来上我们的AI\n课程那门课就好了"
+    },
+    {
+      "end_seconds": 130.163,
+      "id": "cue-50",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 129.478,
+      "text": "一个晚上"
+    },
+    {
+      "end_seconds": 134.874,
+      "id": "cue-51",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 130.974,
+      "text": "保证你就可以调度AI\n去实现你想要做的事情"
+    },
+    {
+      "end_seconds": 137.172,
+      "id": "cue-52",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 134.894,
+      "text": "我们有具体的案例，你直接上手去做"
+    },
+    {
+      "end_seconds": 138.532,
+      "id": "cue-53",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 137.207,
+      "text": "教你背后的这些思想"
+    },
+    {
+      "end_seconds": 139.974,
+      "id": "cue-54",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 138.714,
+      "text": "上过我们课的同学就知道"
+    },
+    {
+      "end_seconds": 141.799,
+      "id": "cue-55",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 139.994,
+      "text": "这个东西是不需要学任何的syntax"
+    },
+    {
+      "end_seconds": 143.959,
+      "id": "cue-56",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 141.834,
+      "text": "你就完全可以掌握\nAI coding这份技巧的"
+    }
+  ],
+  "video_id": "1R3sZ316GGk",
+  "yuzheng_stance_weight": "not-evidence"
+}

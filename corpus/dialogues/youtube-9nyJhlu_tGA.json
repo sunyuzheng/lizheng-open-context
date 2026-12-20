@@ -1,0 +1,405 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-9nyJhlu_tGA",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-20T01:19:13.755384+00:00",
+  "published_at": "2026-12-20",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "a7885bf15baad82d69cd5ccfe3616ff7735212ea8cc12a0d230c30293888902f",
+    "caption_units_sha256": "a91a401a200c7f518cf125ed940b0e5dce0a99e9b4612d46f1ab35a496384b64",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "a7885bf15baad82d69cd5ccfe3616ff7735212ea8cc12a0d230c30293888902f",
+    "shorts_receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+    "unresolved_count": 40
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 102,
+  "source_family": "https://www.youtube.com/watch?v=9nyJhlu_tGA",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=9nyJhlu_tGA",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "创业比打工风险更大？我看的是另一种风险",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 3.32,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.075,
+      "text": "很多人以为打工是低收益、低风险"
+    },
+    {
+      "end_seconds": 5.72,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.5949999999999998,
+      "text": "然后创业是高收益、高风险"
+    },
+    {
+      "end_seconds": 6.68,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.915,
+      "text": "其实不是"
+    },
+    {
+      "end_seconds": 11.682,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.035,
+      "text": "创业呢，它其实是中\n低收益，然后低风险"
+    },
+    {
+      "end_seconds": 15.842,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.702,
+      "text": "然后打工呢，\n其实是中收益，然后高风险"
+    },
+    {
+      "end_seconds": 16.867,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.862,
+      "text": "大概是这样的感觉"
+    },
+    {
+      "end_seconds": 20.187,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.167,
+      "text": "就是打工的风险，\n远远比大家想象的要高"
+    },
+    {
+      "end_seconds": 24.252,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.207,
+      "text": "因为你哪天不知道怎么情况，\n你工作就没了，对吧？"
+    },
+    {
+      "end_seconds": 27.372,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.447,
+      "text": "你可能辛辛苦苦构\n建的很多很多的知识"
+    },
+    {
+      "end_seconds": 28.652,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.567,
+      "text": "很多很多的能力"
+    },
+    {
+      "end_seconds": 30.732,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.847,
+      "text": "然后你离开这个工作呢，也不适用了"
+    },
+    {
+      "end_seconds": 32.732,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.927,
+      "text": "所以说，打工的风险其实是非常高的"
+    },
+    {
+      "end_seconds": 36.187,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.087,
+      "text": "创业的风险很低，因为所\n有的东西其实是你掌控的"
+    },
+    {
+      "end_seconds": 37.787,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.207,
+      "text": "就是你今天客户少了就少了"
+    },
+    {
+      "end_seconds": 39.401,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.807,
+      "text": "你大概能知道你为什么少了"
+    },
+    {
+      "end_seconds": 42.761,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.421,
+      "text": "然后你很多构建的东西呢，\n人脉啊、积累的这些事情呢"
+    },
+    {
+      "end_seconds": 44.361,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.781,
+      "text": "其实你还可以迁移到别的东西"
+    },
+    {
+      "end_seconds": 46.521,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.381,
+      "text": "就是你不能卖这个，\n你还可以卖下一个"
+    },
+    {
+      "end_seconds": 49.466,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.541,
+      "text": "所以说，创业的风险呢，\n比打工其实要小很多"
+    },
+    {
+      "end_seconds": 51.533,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.888,
+      "text": "而且创业的投入也小嘛"
+    },
+    {
+      "end_seconds": 54.787,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.862,
+      "text": "但是创业，它想要做大呢，不容易"
+    },
+    {
+      "end_seconds": 58.067,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 54.902,
+      "text": "所以说绝大多数人创业，\n他赚的钱应该是不如打工多的"
+    },
+    {
+      "end_seconds": 62.467,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 58.662,
+      "text": "但是当然了，如果说你\n在这里边真的能不断地学习"
+    },
+    {
+      "end_seconds": 64.867,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 62.742,
+      "text": "然后你能找到一个有复利的生意"
+    },
+    {
+      "end_seconds": 69.347,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 65.062,
+      "text": "你创业一年、两年、三年，\n可能你的收益都会比打工低"
+    },
+    {
+      "end_seconds": 71.602,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 69.542,
+      "text": "但是你五年、十年积累起来了"
+    },
+    {
+      "end_seconds": 74.082,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 71.622,
+      "text": "比如说你的人脉积累起\n来了，客户积累起来了"
+    },
+    {
+      "end_seconds": 76.067,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 74.102,
+      "text": "你的产品积累起来了，\n你的分发积累起来了"
+    },
+    {
+      "end_seconds": 79.267,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 76.342,
+      "text": "那它有一个复利效应的话，\n就一定会比你打工高"
+    },
+    {
+      "end_seconds": 82.786,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 80.406,
+      "text": "找到复利，并且坚持下去呢，\n它是一个非常朴素"
+    },
+    {
+      "end_seconds": 84.051,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 82.806,
+      "text": "但是并不简单的东西"
+    },
+    {
+      "end_seconds": 85.651,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 84.246,
+      "text": "所以说，如果大家感兴趣的话"
+    },
+    {
+      "end_seconds": 87.411,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 85.846,
+      "text": "就欢迎多来我们超线性学院"
+    },
+    {
+      "end_seconds": 88.706,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 87.686,
+      "text": "它就是超线性嘛"
+    },
+    {
+      "end_seconds": 91.731,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 88.726,
+      "text": "它就是一个复利所带\n来的这种超线性增长"
+    },
+    {
+      "end_seconds": 93.891,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 91.926,
+      "text": "我们学院也是被这个起名字的"
+    },
+    {
+      "end_seconds": 96.626,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 94.406,
+      "text": "大家在这里边就可以多\n多交流，然后多多学习"
+    },
+    {
+      "end_seconds": 98.771,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 96.646,
+      "text": "互相借鉴一下"
+    },
+    {
+      "end_seconds": 99.891,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 99.126,
+      "text": "大家都在干什么？"
+    },
+    {
+      "end_seconds": 102.211,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 100.086,
+      "text": "感兴趣的话，\n欢迎下载App来我们社区"
+    }
+  ],
+  "video_id": "9nyJhlu_tGA",
+  "yuzheng_stance_weight": "not-evidence"
+}

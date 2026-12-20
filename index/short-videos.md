@@ -2,7 +2,7 @@
 
 # 短视频
 
-已盘点 170 条 Shorts；135 条有文字，35 条保留视频目录与待补原因。以各条实际来源权限为准，栏目可见不代表视频免会员。
+已盘点 179 条 Shorts；144 条有文字，35 条保留视频目录与待补原因。以各条实际来源权限为准，栏目可见不代表视频免会员。
 
 保留短片自己的时间轴；有明确长片关联时共享来源关系，时间点仍定位到短片。字幕来源与逐字质量、说话人归属分别记录，嘉宾发言和转述不能直接当成立正的立场。
 
@@ -10,6 +10,15 @@
 
 | 日期 | 短视频 | 文字 | 状态 |
 | --- | --- | --- | --- |
+| 2026-12-20 | [创业比打工风险更大？我看的是另一种风险](https://www.youtube.com/watch?v=9nyJhlu_tGA) | [文字](../corpus/dialogues/youtube-9nyJhlu_tGA.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-19 | [别只问“程序员还有什么出路”，先放下这个身份](https://www.youtube.com/watch?v=sm9QlmP7wKA) | [文字](../corpus/dialogues/youtube-sm9QlmP7wKA.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-18 | [孩子还要学编程吗？先把写代码和软件工程分开](https://www.youtube.com/watch?v=1R3sZ316GGk) | [文字](../corpus/dialogues/youtube-1R3sZ316GGk.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-17 | [一操作就赔钱？先翻翻你过去20次操作](https://www.youtube.com/watch?v=iaik1GPDZno) | [文字](../corpus/dialogues/youtube-iaik1GPDZno.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-16 | [博主晒的AI工作台，录完视频第二天还会打开吗？](https://www.youtube.com/watch?v=rPF9CRxgNIU) | [文字](../corpus/dialogues/youtube-rPF9CRxgNIU.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-15 | [作为一个 OpenAI 股东，我为什么反而劝你别对 Skydive 大惊小怪？](https://www.youtube.com/watch?v=-kWUhJ26rBc) | [文字](../corpus/dialogues/youtube--kWUhJ26rBc.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-14 | [高手用的工具你也有，为什么还是学不会？](https://www.youtube.com/watch?v=FzALTuM1n5w) | [文字](../corpus/dialogues/youtube-FzALTuM1n5w.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-13 | [不要担心被AI蒸馏：写Skill是为你自己](https://www.youtube.com/watch?v=BI2nTwYptcE) | [文字](../corpus/dialogues/youtube-BI2nTwYptcE.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-12 | [AI生成一堆自己不看，却让别人替你判断？](https://www.youtube.com/watch?v=pq4MP6SGMsY) | [文字](../corpus/dialogues/youtube-pq4MP6SGMsY.json) | 已收录 · 发布字幕，未逐字听校 |
 | 2026-12-11 | [任务开到几百个，怎么找回三天前做的那个？｜Orca CEO津晶](https://www.youtube.com/watch?v=fCmNXNBwNnw) | [文字](../corpus/dialogues/youtube-fCmNXNBwNnw.json) | 已收录 · 归档字幕，未逐字听校 |
 | 2026-12-11 | [先写一篇你自己觉得值100美元的文章，再谈AI自动化](https://www.youtube.com/watch?v=5sSiWhpB1So) | — | 只有目录 |
 | 2026-12-10 | [什么人需要同时管400个AI任务？｜Orca CEO津晶](https://www.youtube.com/watch?v=q9k0io7tnvQ) | [文字](../corpus/dialogues/youtube-q9k0io7tnvQ.json) | 已收录 · 归档字幕，未逐字听校 |

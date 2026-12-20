@@ -1,0 +1,747 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube--kWUhJ26rBc",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-20T01:19:13.755384+00:00",
+  "published_at": "2026-12-15",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "724c252122159d93707e654514e44b74e66d2ae3262ee7a913ef5c58eb49e7f3",
+    "caption_units_sha256": "5b72407ba695a26ac091b9965891d334b60be7379b627a64476e9dde6dbe8473",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "724c252122159d93707e654514e44b74e66d2ae3262ee7a913ef5c58eb49e7f3",
+    "shorts_receipt_sha256": "b526aefb3205cfafcebdf5400340aa9d4336978fc85fe82e426948600b9b982f",
+    "unresolved_count": 78
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 118,
+  "source_family": "https://www.youtube.com/watch?v=-kWUhJ26rBc",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=-kWUhJ26rBc",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "作为一个 OpenAI 股东，我为什么反而劝你别对 Skydive 大惊小怪？",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 2.3,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.0,
+      "text": "今天 OpenAI 宣发了 Skydive"
+    },
+    {
+      "end_seconds": 3.933,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.3,
+      "text": "是你用 ChatGPT"
+    },
+    {
+      "end_seconds": 5.133,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.933,
+      "text": "可以超级快地"
+    },
+    {
+      "end_seconds": 6.633,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.133,
+      "text": "超级高效率地"
+    },
+    {
+      "end_seconds": 8.667,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.633,
+      "text": "去操作电脑的这么一个能力"
+    },
+    {
+      "end_seconds": 9.967,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.667,
+      "text": "然后大家会看到"
+    },
+    {
+      "end_seconds": 12.133,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.967,
+      "text": "中文互联网上一定会出现很多"
+    },
+    {
+      "end_seconds": 13.133,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.133,
+      "text": "「卧槽，怎么怎么样的」"
+    },
+    {
+      "end_seconds": 14.3,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.133,
+      "text": "然后「AGI 又来了」"
+    },
+    {
+      "end_seconds": 15.933,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.3,
+      "text": "这样的反应又来一遍"
+    },
+    {
+      "end_seconds": 17.3,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.933,
+      "text": "在 GPT-6.3 出来的时候呢"
+    },
+    {
+      "end_seconds": 18.133,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.3,
+      "text": "已经来了一次"
+    },
+    {
+      "end_seconds": 19.267,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.133,
+      "text": "GPT-6 出来的时候来了一次"
+    },
+    {
+      "end_seconds": 20.4,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.267,
+      "text": "然后 Fable 出来了"
+    },
+    {
+      "end_seconds": 21.7,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.4,
+      "text": "Opus 出来的时候"
+    },
+    {
+      "end_seconds": 23.933,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.7,
+      "text": "包括 Gemini Neon 出来的时候"
+    },
+    {
+      "end_seconds": 25.233,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.933,
+      "text": "全都来了这么一遍"
+    },
+    {
+      "end_seconds": 25.9,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.233,
+      "text": "然后这个东西"
+    },
+    {
+      "end_seconds": 27.367,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.9,
+      "text": "真的不值得那么大惊小怪的"
+    },
+    {
+      "end_seconds": 28.033,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.367,
+      "text": "为什么？"
+    },
+    {
+      "end_seconds": 29.3,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.033,
+      "text": "它虽然真的很惊艳"
+    },
+    {
+      "end_seconds": 30.033,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 29.3,
+      "text": "真的很厉害"
+    },
+    {
+      "end_seconds": 30.9,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.033,
+      "text": "真的就是我们理想中"
+    },
+    {
+      "end_seconds": 32.9,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.9,
+      "text": "想要的那种使用电脑的方式"
+    },
+    {
+      "end_seconds": 33.8,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.9,
+      "text": "但是这件事情"
+    },
+    {
+      "end_seconds": 35.467,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.8,
+      "text": "其实早在 2023 年的时候"
+    },
+    {
+      "end_seconds": 36.867,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.467,
+      "text": "就是注定要发生的"
+    },
+    {
+      "end_seconds": 38.0,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.867,
+      "text": "如果那个时候去看我"
+    },
+    {
+      "end_seconds": 39.6,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.0,
+      "text": "2023 年早期的那篇文章"
+    },
+    {
+      "end_seconds": 40.8,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.6,
+      "text": "我们就已经定义了"
+    },
+    {
+      "end_seconds": 43.7,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.8,
+      "text": "AI 是自然语言调度算力的"
+    },
+    {
+      "end_seconds": 44.9,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.7,
+      "text": "通用计算机"
+    },
+    {
+      "end_seconds": 46.8,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.9,
+      "text": "所以无论是用 AI"
+    },
+    {
+      "end_seconds": 49.167,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.8,
+      "text": "用自然语言去更好地编程"
+    },
+    {
+      "end_seconds": 50.667,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.167,
+      "text": "就是你可以写那么多的代码"
+    },
+    {
+      "end_seconds": 51.767,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 50.667,
+      "text": "或者说你用 AI"
+    },
+    {
+      "end_seconds": 52.667,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.767,
+      "text": "它可以操作电脑"
+    },
+    {
+      "end_seconds": 54.533,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.667,
+      "text": "其实在 2023 年的时候"
+    },
+    {
+      "end_seconds": 56.733,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 54.533,
+      "text": "当生成式 AI 的范式出现的时候"
+    },
+    {
+      "end_seconds": 57.9,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 56.733,
+      "text": "就已经出现了"
+    },
+    {
+      "end_seconds": 59.667,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 57.9,
+      "text": "只不过是在这个"
+    },
+    {
+      "end_seconds": 61.3,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 59.667,
+      "text": "预定的发展轨迹上"
+    },
+    {
+      "end_seconds": 63.9,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 61.3,
+      "text": "确实就做得更好了那么一步而已"
+    },
+    {
+      "end_seconds": 65.767,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 63.9,
+      "text": "包括模型你追我赶"
+    },
+    {
+      "end_seconds": 67.667,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 65.767,
+      "text": "Frontier 就是更加领先"
+    },
+    {
+      "end_seconds": 70.633,
+      "id": "cue-46",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 67.667,
+      "text": "这也是在正常的发展轨迹上"
+    },
+    {
+      "end_seconds": 72.867,
+      "id": "cue-47",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 70.633,
+      "text": "没有任何出乎意料的事情"
+    },
+    {
+      "end_seconds": 73.6,
+      "id": "cue-48",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 72.867,
+      "text": "而且啊"
+    },
+    {
+      "end_seconds": 75.6,
+      "id": "cue-49",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 73.6,
+      "text": "这其实就像当时 Intel 和 AMD"
+    },
+    {
+      "end_seconds": 77.533,
+      "id": "cue-50",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 75.6,
+      "text": "大家在那个 PC 的时候"
+    },
+    {
+      "end_seconds": 78.533,
+      "id": "cue-51",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 77.533,
+      "text": "你追我赶一样"
+    },
+    {
+      "end_seconds": 80.3,
+      "id": "cue-52",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 78.533,
+      "text": "一个模型的研发周期"
+    },
+    {
+      "end_seconds": 81.733,
+      "id": "cue-53",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 80.3,
+      "text": "可能是六个月吧，或者四个月"
+    },
+    {
+      "end_seconds": 83.733,
+      "id": "cue-54",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 81.733,
+      "text": "那它就会有两个月的领先"
+    },
+    {
+      "end_seconds": 84.833,
+      "id": "cue-55",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 83.733,
+      "text": "是吧？别人发了一个"
+    },
+    {
+      "end_seconds": 86.4,
+      "id": "cue-56",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 84.833,
+      "text": "然后你的下一代模型呢"
+    },
+    {
+      "end_seconds": 87.3,
+      "id": "cue-57",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 86.4,
+      "text": "又会更领先"
+    },
+    {
+      "end_seconds": 89.7,
+      "id": "cue-58",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 87.3,
+      "text": "只不过在 PC 或者 Xbox 上"
+    },
+    {
+      "end_seconds": 90.967,
+      "id": "cue-59",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 89.7,
+      "text": "索尼游戏机上"
+    },
+    {
+      "end_seconds": 92.033,
+      "id": "cue-60",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 90.967,
+      "text": "它的研发周期长"
+    },
+    {
+      "end_seconds": 93.3,
+      "id": "cue-61",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 92.033,
+      "text": "那个时候可能是几年"
+    },
+    {
+      "end_seconds": 94.3,
+      "id": "cue-62",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 93.3,
+      "text": "现在是几个月"
+    },
+    {
+      "end_seconds": 95.9,
+      "id": "cue-63",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 94.3,
+      "text": "但是会有很长时间"
+    },
+    {
+      "end_seconds": 97.4,
+      "id": "cue-64",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 95.9,
+      "text": "出现你比我领先"
+    },
+    {
+      "end_seconds": 99.267,
+      "id": "cue-65",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 97.4,
+      "text": "我比你领先的这样一个状态"
+    },
+    {
+      "end_seconds": 100.367,
+      "id": "cue-66",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 99.267,
+      "text": "而且每一代新模型"
+    },
+    {
+      "end_seconds": 100.967,
+      "id": "cue-67",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 100.367,
+      "text": "大家就会觉得"
+    },
+    {
+      "end_seconds": 102.233,
+      "id": "cue-68",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 100.967,
+      "text": "哇，好厉害，好厉害"
+    },
+    {
+      "end_seconds": 103.433,
+      "id": "cue-69",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 102.233,
+      "text": "其实 AGI"
+    },
+    {
+      "end_seconds": 105.7,
+      "id": "cue-70",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 103.433,
+      "text": "如果说是按这样定义的话"
+    },
+    {
+      "end_seconds": 107.6,
+      "id": "cue-71",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 105.7,
+      "text": "技术范式早在 2023 年"
+    },
+    {
+      "end_seconds": 108.433,
+      "id": "cue-72",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 107.6,
+      "text": "已经确认了"
+    },
+    {
+      "end_seconds": 109.433,
+      "id": "cue-73",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 108.433,
+      "text": "如果不相信我说的"
+    },
+    {
+      "end_seconds": 110.8,
+      "id": "cue-74",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 109.433,
+      "text": "直接去看我那篇文章"
+    },
+    {
+      "end_seconds": 112.633,
+      "id": "cue-75",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 110.8,
+      "text": "那篇文章里已经把背后的原理"
+    },
+    {
+      "end_seconds": 114.0,
+      "id": "cue-76",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 112.633,
+      "text": "讲得非常非常清楚了"
+    },
+    {
+      "end_seconds": 115.233,
+      "id": "cue-77",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 114.0,
+      "text": "这并不是一个马后炮"
+    },
+    {
+      "end_seconds": 117.133,
+      "id": "cue-78",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 115.233,
+      "text": "这是一个早就预测的事情"
+    }
+  ],
+  "video_id": "-kWUhJ26rBc",
+  "yuzheng_stance_weight": "not-evidence"
+}

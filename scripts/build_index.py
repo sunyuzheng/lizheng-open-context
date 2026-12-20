@@ -612,7 +612,7 @@ def dialogue_page(root: Path) -> str:
     for binding in policy["records"]:
         data = json.loads((root / binding["corpus_path"]).read_text())
         data = current_media_access(data, video_access)
-        rows.append({**data, "corpus_path": binding["corpus_path"], "participant_names": "；".join(participants.get(data["id"], []))})
+        rows.append({**data, "corpus_path": binding["corpus_path"], "participant_names": "；".join(participants.get(data["id"], participants.get(data["source_url"], [])))})
     out = [GENERATED, "", "# 对谈原文", "",
         "原文保留每句文字、时间码、发言归属和质量记录，直接参与检索。节目参与者来自共享嘉宾目录或独立的做客节目目录。",
         "[资料架构](../docs/conversation-architecture.md) · [来源字段](../docs/source-model.md) · [校对阶段](../docs/dialogue-ingestion.md)", "",
