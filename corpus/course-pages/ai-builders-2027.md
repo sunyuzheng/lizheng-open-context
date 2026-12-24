@@ -4,8 +4,8 @@ title: "AI Builders 2027课程页：三门课学什么、怎么学、价格、�
 author: "Yuzheng Sun"
 publisher: "Yuzheng Sun"
 original_author: "Yuzheng Sun"
-snapshot_at: "2026-12-21"
-published_at: "2026-12-21"
+snapshot_at: "2026-12-23"
+published_at: "2026-12-23"
 content_status: "current"
 rights_scope: "first-party"
 license: "CC-BY-4.0"
@@ -33,7 +33,7 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 # AI Builders 2027课程页：三门课学什么、怎么学、价格、两位老师和常见问题
 
-> 原页面：[https://ai-builders.com/](https://ai-builders.com/) · 本份文字取自 2026-12-21 的页面。
+> 原页面：[https://ai-builders.com/](https://ai-builders.com/) · 本份文字取自 2026-12-23 的页面。
 
 ### 同样的AI， 为什么有人用得更好？
 
@@ -121,7 +121,7 @@ AI每犯一次错，就拿这个错给它出一道题，你改好的那份就是
 
 02 · AI Builders · 成为AI Builder
 
-#### 从自己干，到带着AI干。
+#### 练成抄不走的判断，AI怎么变都能驾驭。
 
 有效管理AI，让自己的AI能靠谱完成复杂工作，持续迭代。
 
@@ -300,8 +300,8 @@ AI Builders 2027是本页的完整学习计划，包含AI Coding、AI Builders�
 
 查会员到期日刚交的年费能退吗？
 
-只付了$1或¥8，买课后请取消体验。
-否则体验第14天仍会扣年费。在这14天内买课并发邮件申请，可退体验费。
+用银行卡开了14天体验，买课后请取消。
+否则体验第14天仍会扣年费。在这14天内买课并发邮件申请，可退体验费。用微信或支付宝体验的不用取消，到期自动结束。
 
 到账单页取消体验邮件申请退体验费
 

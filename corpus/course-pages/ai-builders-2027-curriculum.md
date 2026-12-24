@@ -4,8 +4,8 @@ title: "AI Builders 2027三门课的细节：每门课练什么、学完能做�
 author: "Yuzheng Sun"
 publisher: "Yuzheng Sun"
 original_author: "Yuzheng Sun"
-snapshot_at: "2026-12-04"
-published_at: "2026-12-04"
+snapshot_at: "2026-12-23"
+published_at: "2026-12-23"
 content_status: "current"
 rights_scope: "first-party"
 license: "CC-BY-4.0"
@@ -33,7 +33,7 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 # AI Builders 2027三门课的细节：每门课练什么、学完能做到什么、全部课目
 
-> 原页面：[https://ai-builders.com/curriculum](https://ai-builders.com/curriculum) · 本份文字取自 2026-12-04 的页面。
+> 原页面：[https://ai-builders.com/curriculum](https://ai-builders.com/curriculum) · 本份文字取自 2026-12-23 的页面。
 
 01 · 上手课 · 一个晚上
 
@@ -93,7 +93,7 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 ## AI Builders
 
-从自己干，到带着AI干。
+练成抄不走的判断，AI怎么变都能驾驭。
 
 455页原创教材 · 导读视频 · 对照实验 · 练手项目 · 中文、英文
 
