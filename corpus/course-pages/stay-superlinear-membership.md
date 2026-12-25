@@ -4,8 +4,8 @@ title: "超线性学院年费会员页：会员这一年有什么、两位联合
 author: "Yuzheng Sun"
 publisher: "Yuzheng Sun"
 original_author: "Yuzheng Sun"
-snapshot_at: "2026-12-23"
-published_at: "2026-12-23"
+snapshot_at: "2026-12-24"
+published_at: "2026-12-24"
 content_status: "current"
 rights_scope: "first-party"
 license: "CC-BY-4.0"
@@ -33,7 +33,7 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 # 超线性学院年费会员页：会员这一年有什么、两位联合创始人、价格、适合谁
 
-> 原页面：[https://stay.superlinear.academy/](https://stay.superlinear.academy/) · 本份文字取自 2026-12-23 的页面。
+> 原页面：[https://stay.superlinear.academy/](https://stay.superlinear.academy/) · 本份文字取自 2026-12-24 的页面。
 
 超线性学院 · 立正和鸭哥的年费会员
 
