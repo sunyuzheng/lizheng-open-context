@@ -32,7 +32,7 @@
 
 | 资料 | 数量 | 目录页 | 机器可读 | 说明 |
 | --- | ---: | --- | --- | --- |
-| 视频目录 | 981 条 | [视频目录](index/videos.md) | [catalog/videos.jsonl](catalog/videos.jsonl) | 68 条只有目录、没有字幕 |
+| 视频目录 | 982 条 | [视频目录](index/videos.md) | [catalog/videos.jsonl](catalog/videos.jsonl) | 69 条只有目录、没有字幕 |
 | 其中：短视频 | 179 条 | [短视频目录](index/short-videos.md) | [catalog/videos.jsonl](catalog/videos.jsonl) | 分别列出文字与待补原因 |
 | Knowledge Bank | 181 篇 | [Knowledge Bank 目录](index/knowledge-bank.md) | [catalog/knowledge-bank.jsonl](catalog/knowledge-bank.jsonl) | 立正的 43 篇有全文，节选另标，其他作者只列标题和链接 |
 | 立正做客其他节目 | 36 期 | [做客记录](catalog/guest-appearances.jsonl) | [catalog/guest-appearances.jsonl](catalog/guest-appearances.jsonl) | 目录与各发布版本分开；已收录原稿的版本另见对谈目录 |

@@ -2,7 +2,7 @@
 
 # 视频目录
 
-立正 YouTube 频道「课代表立正」的 981 条视频，按发布时间从新到旧排列。其中 913 条有字幕全文或对谈原稿：
+立正 YouTube 频道「课代表立正」的 982 条视频，按发布时间从新到旧排列。其中 913 条有字幕全文或对谈原稿：
 
 | 类型 | 数量 | 字幕的许可 |
 | --- | ---: | --- |
@@ -11,16 +11,17 @@
 | 会员 · 对话 | 170 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；嘉宾的话归嘉宾本人 |
 | 公开 · 对话 | 9 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；嘉宾的话归嘉宾本人 |
 | 对谈原稿 | 474 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；逐句保留时间码，说话人待核，嘉宾的话归嘉宾本人 |
-| 只有目录 | 68 | 没有字幕全文；标题、日期和链接按[CC0 1.0](../LICENSES/CC0-1.0.txt)开放 |
+| 只有目录 | 69 | 没有字幕全文；标题、日期和链接按[CC0 1.0](../LICENSES/CC0-1.0.txt)开放 |
 
 会员视频需要频道会员才能观看，字幕文字已获授权开放。「会员 · 本人主讲」经人工核对只有立正一人讲述；「会员 · 对话」和「公开 · 对话」里嘉宾、主持人和提问者的话归他们本人。「公开 · 对话」是立正 2026-10-04 指定收录的、塑造他价值观的几场公开对话，这些对话里他本人的话另见[塑造价值观的对话](../index/values-conversations.md)。「对谈原稿」是结构化的公开对谈逐字稿，见[对谈原文目录](../index/dialogues.md)。「只有目录」是还没有收录文字的视频。
 
 机器可读：[catalog/videos.jsonl](../catalog/videos.jsonl)
 
-## 2026（288 条）
+## 2026（289 条）
 
 | 日期 | 视频 | 字幕 | 类型 |
 | --- | --- | --- | --- |
+| 2026-12-26 | [Orca CEO梁津晶现场演示，100个AI替她干活，她自己在忙什么？｜直播精编回放](https://www.youtube.com/watch?v=7Vp_IgXA4QU) | — | 只有目录 |
 | 2026-12-20 | [创业比打工风险更大？我看的是另一种风险](https://www.youtube.com/watch?v=9nyJhlu_tGA) | [原稿](../corpus/dialogues/youtube-9nyJhlu_tGA.json) | 对谈原稿 |
 | 2026-12-19 | [【直播】Orca CEO梁津晶现场演示：硅谷AI高手如何调度数百个AI为自己工作](https://www.youtube.com/watch?v=cNn7L4-tmKs) | — | 只有目录 |
 | 2026-12-19 | [别只问“程序员还有什么出路”，先放下这个身份](https://www.youtube.com/watch?v=sm9QlmP7wKA) | [原稿](../corpus/dialogues/youtube-sm9QlmP7wKA.json) | 对谈原稿 |
