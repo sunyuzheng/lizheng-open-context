@@ -8,3 +8,4 @@ Checked 2026-12-27. These forms of address supplement the names as listed in the
 | 田渊栋 | Yuandong Tian | [Researcher's personal site](https://yuandong-tian.com/) |
 | 俞舟 | Zhou Yu | [Columbia faculty page with both names](https://www.cs.columbia.edu/~zhouyu/?lang=zh-cn) |
 | 刘佳科 | Jiake Liu | [Outer co-founder profile](https://liveouter.com/pages/shark-tank) |
+| Reynold Xin | 辛湜 | [CSDN interview, republished by ChinaStor](https://www.chinastor.cn/spark/01201aO2016.html) · [科技早知道 S6E06](https://www.xiaoyuzhoufm.com/episode/624d6e51bfd2579bb23872cc) |
