@@ -443,18 +443,8 @@
       ]
     },
     {
-      "name": "Deb Liu",
-      "key": "debliu",
-      "entity_ids": [
-        "guest:deb-liu"
-      ],
-      "kinds": [
-        "display"
-      ]
-    },
-    {
-      "name": "Devin Dong",
-      "key": "devindong",
+      "name": "Davin Dong",
+      "key": "davindong",
       "entity_ids": [
         "guest:devin-dong"
       ],
@@ -463,10 +453,20 @@
       ]
     },
     {
-      "name": "Devin Dong 董有超",
-      "key": "devindong董有超",
+      "name": "Davin Dong 董有超",
+      "key": "davindong董有超",
       "entity_ids": [
         "guest:devin-dong"
+      ],
+      "kinds": [
+        "display"
+      ]
+    },
+    {
+      "name": "Deb Liu",
+      "key": "debliu",
+      "entity_ids": [
+        "guest:deb-liu"
       ],
       "kinds": [
         "display"

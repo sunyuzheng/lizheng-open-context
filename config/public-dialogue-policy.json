@@ -1,7 +1,7 @@
 {
   "audio_attribution_policy": {
     "path": "config/audio-speaker-policy.json",
-    "sha256": "2c2df40cb848c66c21fd621313fba99c9b5f35c4a0295fb355c38bf1914122d8"
+    "sha256": "82d700f0f357854931ad1e36b1cd382f95e3f2c98ab0910439cd6a8e51b5651c"
   },
   "authorization": "maintainer-request-2026-10-10-dialogue-transcripts",
   "authorization_scope": "Maintainer requested dialogue retrieval on 2026-10-10. Publication approval is recorded separately for the exact reviewed release; guests retain their own rights.",
@@ -243,7 +243,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-3YGv34WZhNI.json",
       "cue_count": 762,
-      "sha256": "873b4834802a8679fc7ffc4e640a2e3d0a3c2ab786cec28def8c0ebcbd2b7aee",
+      "sha256": "db78ed015cd6ea3dcb2e4a62bdcfb1811ad2ff609558463d5d4c73b097aeaa65",
       "video_id": "3YGv34WZhNI"
     },
     {
@@ -348,7 +348,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-4eYzTGxZazw.json",
       "cue_count": 1001,
-      "sha256": "3d04f48e5420b06e44fcb10eb99f6e2535519f58bef0da8b4e5a7f9a79e192ba",
+      "sha256": "28d3f4accfb75ac102797e8cbd7a83f91d0b2006f948f4d093556fdd5b13d6c7",
       "video_id": "4eYzTGxZazw"
     },
     {
@@ -498,7 +498,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-6puUPZA0wVs.json",
       "cue_count": 563,
-      "sha256": "6fb10d845ae262c193d9f1ea050733044626e50bf3ed59fa153a8ec759d28101",
+      "sha256": "75dd526e08c1ce682a99212fba2386f40edd09354645d585a7de562e7deba2a7",
       "video_id": "6puUPZA0wVs"
     },
     {
@@ -768,7 +768,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-A12Z_CHi7PE.json",
       "cue_count": 328,
-      "sha256": "1c3f22508a3304126adba6f17388283e28a24f1e289bf4e00c0c1d7cf2da6174",
+      "sha256": "24b66215b92a0b968c007ce86afcc0807f4a3db08dcc2223b3432c75b310b1b6",
       "video_id": "A12Z_CHi7PE"
     },
     {
@@ -1158,7 +1158,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-DW24krQCXM4.json",
       "cue_count": 632,
-      "sha256": "d8b569ff7ade77f3f62a04244e28b5fecceac88a83fd571da6375c469015a966",
+      "sha256": "3ace4309eb017b8afe8229dd8335a8472a34fb66507521ec9a9ec6105441abc6",
       "video_id": "DW24krQCXM4"
     },
     {
@@ -1233,7 +1233,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-EdZNyICyl0I.json",
       "cue_count": 653,
-      "sha256": "6dad05c9f1705605ad14ef4869a99bd1d2c2e812e2a1d961e40084c3dec6afce",
+      "sha256": "47110fd054d9c503b00c85cbf848cc08e48644b159349cf9bd35405c34b2abfc",
       "video_id": "EdZNyICyl0I"
     },
     {
@@ -1683,7 +1683,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-KYxw-9oWpVo.json",
       "cue_count": 479,
-      "sha256": "671a38dd6997535604d2d2c5be9df230072d9a03355970512335e6a7b9665176",
+      "sha256": "f9b52f0480923daa4594d38d547a6d017c6b2f84d55cffe91beb64c84ad02a2a",
       "video_id": "KYxw-9oWpVo"
     },
     {
@@ -2193,7 +2193,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-Qnqecz4Fw5g.json",
       "cue_count": 372,
-      "sha256": "6537cc74f2355834cb98de5b3eeaf9fdf471d0264f61426b4607872b06d5cf19",
+      "sha256": "fbb6f1bb5ed033dd9e48dc9f8a3affca497314ae0ff8f6c98d46a039b126777b",
       "video_id": "Qnqecz4Fw5g"
     },
     {
@@ -2448,7 +2448,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-TqC-zoGI9-A.json",
       "cue_count": 918,
-      "sha256": "d57ae3df4890eed250daf57f136aa8d27905397853c3bd9f2f7d07d1b2c1121f",
+      "sha256": "3405e809d4124724b6d6a2bb4bd602b2a32bd1b88e927250248d23f8cae2dabf",
       "video_id": "TqC-zoGI9-A"
     },
     {
@@ -2718,7 +2718,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-WDSPYtv8rXY.json",
       "cue_count": 689,
-      "sha256": "e998e9cdb51ea6d3d9e5dd70e9ea4c78ceb5951e763972dac42e74acf9dd289d",
+      "sha256": "0b725a968716b83b3493c517bc309cca729f203dfc82ad35d1a81965c6c40c96",
       "video_id": "WDSPYtv8rXY"
     },
     {
@@ -2853,7 +2853,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-YFYKMbYpcvI.json",
       "cue_count": 1299,
-      "sha256": "69207b36a057d0772611e2f3e664df1581fd3904efa63d6977d4905cd3dea58f",
+      "sha256": "ec044e9274e22cf786c9dd5e3f799db103392cb40795a47073dd56fd9ebb3805",
       "video_id": "YFYKMbYpcvI"
     },
     {
@@ -3648,7 +3648,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-hU1hr7KCyqk.json",
       "cue_count": 1124,
-      "sha256": "5231aceb9b8c2f94695fe983e8df14f005a69b664f9b7dbecaee563658c87854",
+      "sha256": "60283dbcac2404dcbf38c8de899e506b061554f80236ab6e8dcb05488d55b718",
       "video_id": "hU1hr7KCyqk"
     },
     {
@@ -3963,7 +3963,7 @@
       },
       "corpus_path": "corpus/dialogues/youtube-lhcQkrkTUhc.json",
       "cue_count": 697,
-      "sha256": "c3bb7ee56eb9162b54945c9f46340912861ed62f76190baac51998bea3f25706",
+      "sha256": "bf4b949b615aafe4091534117641aa58521e9d109748d9c4edf4e85e63128784",
       "video_id": "lhcQkrkTUhc"
     },
     {

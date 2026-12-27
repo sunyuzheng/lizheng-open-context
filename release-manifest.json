@@ -49,7 +49,7 @@
     "guest_entities": 161,
     "guest_sources": 434,
     "guest_appearances": 458,
-    "guest_slug_routes": 166,
+    "guest_slug_routes": 167,
     "guest_articles": 23,
     "guest_redirects": 3,
     "guest_public_raw_records": 516,
@@ -276,13 +276,13 @@
     {
       "path": "catalog/guest-names.json",
       "bytes": 86573,
-      "sha256": "b3ea43a08df97ebdc330e6b2c9c14ac63031fbf397b4e39429848a8cc3536970",
+      "sha256": "042d635a2bdde1580a77794a8a998d759357a95b66fc72c300c0cfcf93e5d456",
       "license": "CC0-1.0"
     },
     {
       "path": "catalog/guests.json",
-      "bytes": 1087599,
-      "sha256": "ee269b348d297d11aa393072e67a42810ccd9e6bf03bd18859ddfefbb5df889b",
+      "bytes": 1087621,
+      "sha256": "023a64e66a4c708004b8a1f88751b435dd470721a9950054c8bbbed0e080820f",
       "license": "CC0-1.0"
     },
     {
@@ -300,7 +300,7 @@
     {
       "path": "catalog/videos.jsonl",
       "bytes": 1456258,
-      "sha256": "b7b8ccd81d6560e1781d0d52d59699a699b372cf288a23f897b972a0fb67580d",
+      "sha256": "7a3eb0cc2f9118898451a6c44a187a0af470908d1f2a959e087f1b355bacaa13",
       "license": "CC0-1.0"
     },
     {
@@ -318,7 +318,7 @@
     {
       "path": "config/audio-speaker-policy.json",
       "bytes": 140356,
-      "sha256": "2c2df40cb848c66c21fd621313fba99c9b5f35c4a0295fb355c38bf1914122d8",
+      "sha256": "82d700f0f357854931ad1e36b1cd382f95e3f2c98ab0910439cd6a8e51b5651c",
       "license": "CC0-1.0"
     },
     {
@@ -378,7 +378,7 @@
     {
       "path": "config/member-video-policy.json",
       "bytes": 90468,
-      "sha256": "2f81acbf4310966b564c11d61e64920d99f74c01f5409878db882eb9e36703a2",
+      "sha256": "314af230285f7799c81116b73ea6562d9f8bbdd0568f3736fd0dae2dfd85ff4f",
       "license": "CC0-1.0"
     },
     {
@@ -396,7 +396,7 @@
     {
       "path": "config/public-dialogue-policy.json",
       "bytes": 6951316,
-      "sha256": "27d75121be7e2c17b0c8d4315a925b3682b3facc9c9eba214f4f63c890ac2c2b",
+      "sha256": "8a34d3ae80240347cfaee0d07d5909a65b52d08b36c5283cb1d547a31a0d5087",
       "license": "CC0-1.0"
     },
     {
@@ -5412,7 +5412,7 @@
     {
       "path": "corpus/dialogues/youtube-3YGv34WZhNI.json",
       "bytes": 235594,
-      "sha256": "873b4834802a8679fc7ffc4e640a2e3d0a3c2ab786cec28def8c0ebcbd2b7aee",
+      "sha256": "db78ed015cd6ea3dcb2e4a62bdcfb1811ad2ff609558463d5d4c73b097aeaa65",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -5472,7 +5472,7 @@
     {
       "path": "corpus/dialogues/youtube-4eYzTGxZazw.json",
       "bytes": 293823,
-      "sha256": "3d04f48e5420b06e44fcb10eb99f6e2535519f58bef0da8b4e5a7f9a79e192ba",
+      "sha256": "28d3f4accfb75ac102797e8cbd7a83f91d0b2006f948f4d093556fdd5b13d6c7",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -5550,7 +5550,7 @@
     {
       "path": "corpus/dialogues/youtube-6puUPZA0wVs.json",
       "bytes": 177764,
-      "sha256": "6fb10d845ae262c193d9f1ea050733044626e50bf3ed59fa153a8ec759d28101",
+      "sha256": "75dd526e08c1ce682a99212fba2386f40edd09354645d585a7de562e7deba2a7",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -5724,7 +5724,7 @@
     {
       "path": "corpus/dialogues/youtube-A12Z_CHi7PE.json",
       "bytes": 104757,
-      "sha256": "1c3f22508a3304126adba6f17388283e28a24f1e289bf4e00c0c1d7cf2da6174",
+      "sha256": "24b66215b92a0b968c007ce86afcc0807f4a3db08dcc2223b3432c75b310b1b6",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -5934,7 +5934,7 @@
     {
       "path": "corpus/dialogues/youtube-DW24krQCXM4.json",
       "bytes": 192051,
-      "sha256": "d8b569ff7ade77f3f62a04244e28b5fecceac88a83fd571da6375c469015a966",
+      "sha256": "3ace4309eb017b8afe8229dd8335a8472a34fb66507521ec9a9ec6105441abc6",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -5982,7 +5982,7 @@
     {
       "path": "corpus/dialogues/youtube-EdZNyICyl0I.json",
       "bytes": 193004,
-      "sha256": "6dad05c9f1705605ad14ef4869a99bd1d2c2e812e2a1d961e40084c3dec6afce",
+      "sha256": "47110fd054d9c503b00c85cbf848cc08e48644b159349cf9bd35405c34b2abfc",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -6228,7 +6228,7 @@
     {
       "path": "corpus/dialogues/youtube-KYxw-9oWpVo.json",
       "bytes": 143264,
-      "sha256": "671a38dd6997535604d2d2c5be9df230072d9a03355970512335e6a7b9665176",
+      "sha256": "f9b52f0480923daa4594d38d547a6d017c6b2f84d55cffe91beb64c84ad02a2a",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -6516,7 +6516,7 @@
     {
       "path": "corpus/dialogues/youtube-Qnqecz4Fw5g.json",
       "bytes": 116221,
-      "sha256": "6537cc74f2355834cb98de5b3eeaf9fdf471d0264f61426b4607872b06d5cf19",
+      "sha256": "fbb6f1bb5ed033dd9e48dc9f8a3affca497314ae0ff8f6c98d46a039b126777b",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -6642,7 +6642,7 @@
     {
       "path": "corpus/dialogues/youtube-TqC-zoGI9-A.json",
       "bytes": 286974,
-      "sha256": "d57ae3df4890eed250daf57f136aa8d27905397853c3bd9f2f7d07d1b2c1121f",
+      "sha256": "3405e809d4124724b6d6a2bb4bd602b2a32bd1b88e927250248d23f8cae2dabf",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -6774,7 +6774,7 @@
     {
       "path": "corpus/dialogues/youtube-WDSPYtv8rXY.json",
       "bytes": 208970,
-      "sha256": "e998e9cdb51ea6d3d9e5dd70e9ea4c78ceb5951e763972dac42e74acf9dd289d",
+      "sha256": "0b725a968716b83b3493c517bc309cca729f203dfc82ad35d1a81965c6c40c96",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -6846,7 +6846,7 @@
     {
       "path": "corpus/dialogues/youtube-YFYKMbYpcvI.json",
       "bytes": 411535,
-      "sha256": "69207b36a057d0772611e2f3e664df1581fd3904efa63d6977d4905cd3dea58f",
+      "sha256": "ec044e9274e22cf786c9dd5e3f799db103392cb40795a47073dd56fd9ebb3805",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -7284,7 +7284,7 @@
     {
       "path": "corpus/dialogues/youtube-hU1hr7KCyqk.json",
       "bytes": 359132,
-      "sha256": "5231aceb9b8c2f94695fe983e8df14f005a69b664f9b7dbecaee563658c87854",
+      "sha256": "60283dbcac2404dcbf38c8de899e506b061554f80236ab6e8dcb05488d55b718",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -7476,7 +7476,7 @@
     {
       "path": "corpus/dialogues/youtube-lhcQkrkTUhc.json",
       "bytes": 217919,
-      "sha256": "c3bb7ee56eb9162b54945c9f46340912861ed62f76190baac51998bea3f25706",
+      "sha256": "bf4b949b615aafe4091534117641aa58521e9d109748d9c4edf4e85e63128784",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -10242,7 +10242,7 @@
     {
       "path": "corpus/videos/20240619-aaDv8hq6cOc.md",
       "bytes": 76321,
-      "sha256": "c8e73c387e9d309fea406873b98f82fc0012933816b914f1a8f7b8ed71ab6938",
+      "sha256": "227b1c5db87fce23ee7f29b13e1500dfb531f3ee2ffbaf8e0d099d956f0694d8",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -10302,7 +10302,7 @@
     {
       "path": "corpus/videos/20240722--S1BZ_-hvlg.md",
       "bytes": 16180,
-      "sha256": "b6a6b8fc2b5ba32efcee8ecf7e3fd71d84e37a8585e412524ffadecd33b6c393",
+      "sha256": "ff5519b80187a6d5ea05c96ea4898687c443c087342fb0a465ee0dc444cf9456",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -10362,7 +10362,7 @@
     {
       "path": "corpus/videos/20240822-9213uFD30VM.md",
       "bytes": 127808,
-      "sha256": "0945bf35c0d83dda0fd876bc17d2a270a0a8a4bb0f5689035447250fe6d09a34",
+      "sha256": "79167a61ff29eda9acbd342278ffb0c38252e9c292b3d04d0e7b7a0dd4dc173f",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -10608,7 +10608,7 @@
     {
       "path": "corpus/videos/20250222-JaxI3B7bUhA.md",
       "bytes": 43439,
-      "sha256": "b49005ab493e88c53eebb45582a171354e7f8209c3a2545fe67071ea60f25af2",
+      "sha256": "ae25d3a483077041e06cdd07fa1ae2ccd34185bb4143ca3e3b36225b701822b5",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -10668,7 +10668,7 @@
     {
       "path": "corpus/videos/20250401-KvJjk6nn-c0.md",
       "bytes": 26023,
-      "sha256": "b0d13d44657c0291393e976f4c68a884a62ab48cc0ea3310054f3d1f9fb7f815",
+      "sha256": "1a3a75b64d3fd82daeca4051b0e57d61ff04674b44dbd9fc7daab5c02969b3e8",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -10896,7 +10896,7 @@
     {
       "path": "corpus/videos/20250919-xIxviFc8yxE.md",
       "bytes": 243116,
-      "sha256": "43edc564e942b50fc99a0dbeddb786c6e00111ec6757f8b8e5a1abc0517d7511",
+      "sha256": "87d9c2b5b5839e5419a9ae203679de9e469724cebbe1d1a4adc9cf702ffdf0c1",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -10926,7 +10926,7 @@
     {
       "path": "corpus/videos/20250927-yiZ_rs2Jbz0.md",
       "bytes": 265647,
-      "sha256": "65c6b9bb2ab6f0b484c584d3457dad548a664c9c1f631f6a9ee45ea19c4fe780",
+      "sha256": "47055c6073b4d7bedc0c0cc682f9fbaf77c7f36fea09c559f875b7e32c9adf09",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -11646,7 +11646,7 @@
     {
       "path": "index/dialogues.md",
       "bytes": 153355,
-      "sha256": "47fe153db6fa02d941cd5920c319819c4d291af0914524c1dde49037472b527a",
+      "sha256": "9c21bbdaf6ba596ef3d0b2534d1d6e428c27775880c319191e5ea5f6d5a3ff60",
       "license": "CC0-1.0"
     },
     {

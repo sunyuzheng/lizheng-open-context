@@ -1,9 +1,9 @@
 ---
 id: "youtube-xIxviFc8yxE"
 title: "YC创业了: 如何用AI构建品味？｜这idea能通过课代表的灵魂拷问吗？｜YC_上完整版"
-author: "Yuzheng Sun; Devin Dong 董有超"
+author: "Yuzheng Sun; Davin Dong 董有超"
 publisher: "Yuzheng Sun"
-original_author: "Yuzheng Sun; Devin Dong 董有超"
+original_author: "Yuzheng Sun; Davin Dong 董有超"
 source_type: "video-transcript"
 source_url: "https://www.youtube.com/watch?v=xIxviFc8yxE"
 published_at: "2025-09-19T17:14:56Z"
