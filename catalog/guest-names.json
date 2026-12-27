@@ -463,6 +463,16 @@
       ]
     },
     {
+      "name": "Davin YC Dong",
+      "key": "davinycdong",
+      "entity_ids": [
+        "guest:devin-dong"
+      ],
+      "kinds": [
+        "alias"
+      ]
+    },
+    {
       "name": "Deb Liu",
       "key": "debliu",
       "entity_ids": [
@@ -872,6 +882,16 @@
       ],
       "kinds": [
         "display"
+      ]
+    },
+    {
+      "name": "Jiake Liu",
+      "key": "jiakeliu",
+      "entity_ids": [
+        "guest:liu-jiake"
+      ],
+      "kinds": [
+        "alias"
       ]
     },
     {
@@ -2258,6 +2278,16 @@
       ]
     },
     {
+      "name": "Yuandong Tian",
+      "key": "yuandongtian",
+      "entity_ids": [
+        "guest:tian-yuandong"
+      ],
+      "kinds": [
+        "alias"
+      ]
+    },
+    {
       "name": "Yujian",
       "key": "yujian",
       "entity_ids": [
@@ -2374,6 +2404,7 @@
         "guest:yu-zhou"
       ],
       "kinds": [
+        "alias",
         "appearance-participant"
       ]
     },

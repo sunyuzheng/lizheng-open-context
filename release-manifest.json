@@ -101,7 +101,7 @@
     },
     "MIT": {
       "text": "LICENSES/MIT.txt",
-      "files": 74
+      "files": 75
     }
   },
   "files": [
@@ -275,14 +275,14 @@
     },
     {
       "path": "catalog/guest-names.json",
-      "bytes": 86573,
-      "sha256": "042d635a2bdde1580a77794a8a998d759357a95b66fc72c300c0cfcf93e5d456",
+      "bytes": 87099,
+      "sha256": "0e2b401285d9b7c24dbc88e00d7281054a19a2a1be717469db50862bd967720a",
       "license": "CC0-1.0"
     },
     {
       "path": "catalog/guests.json",
-      "bytes": 1087621,
-      "sha256": "023a64e66a4c708004b8a1f88751b435dd470721a9950054c8bbbed0e080820f",
+      "bytes": 1087769,
+      "sha256": "682de98694844ce1ff12c726e879dd17d9cc96ca6a3daf5a9330fd3370c84dec",
       "license": "CC0-1.0"
     },
     {
@@ -11581,6 +11581,12 @@
       "path": "docs/dialogue-ingestion.md",
       "bytes": 11495,
       "sha256": "755c10d6b777e8d0103ac5a5258dcc22cf4998d5b30bcd56ee2a4313548ca590",
+      "license": "MIT"
+    },
+    {
+      "path": "docs/guest-name-sources.md",
+      "bytes": 729,
+      "sha256": "83bbe27d7ac82762aaf2cb352d9d4e2170ad317c501ab75a5ac771e7b5e38294",
       "license": "MIT"
     },
     {
