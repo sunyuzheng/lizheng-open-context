@@ -4,8 +4,8 @@ title: "AI Builders 2027课程页：三门课学什么、怎么学、价格、�
 author: "Yuzheng Sun"
 publisher: "Yuzheng Sun"
 original_author: "Yuzheng Sun"
-snapshot_at: "2026-12-24"
-published_at: "2026-12-24"
+snapshot_at: "2026-12-30"
+published_at: "2026-12-30"
 content_status: "current"
 rights_scope: "first-party"
 license: "CC-BY-4.0"
@@ -33,7 +33,7 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 # AI Builders 2027课程页：三门课学什么、怎么学、价格、两位老师和常见问题
 
-> 原页面：[https://ai-builders.com/](https://ai-builders.com/) · 本份文字取自 2026-12-24 的页面。
+> 原页面：[https://ai-builders.com/](https://ai-builders.com/) · 本份文字取自 2026-12-30 的页面。
 
 ### 同样的AI， 为什么有人用得更好？
 
@@ -97,7 +97,7 @@ $1,048或¥6,999。14天无理由退款。
 
 立正在Amazon、Meta、腾讯、Statsig和几次创业里，积累了一手的增长实践，又和150多位一线嘉宾对话学习。 · 他会帮你融合技术本质和商业本质，不断迭代自己的判断力。
 
-想先体验一下？免费学习两节公开课
+想先体验一下？免费读一节教材 · 5分钟（https://ai-builders.com/context-engineering） · 登录看鸭哥两节公开课
 
 ## 三门课，到底学什么？
 
@@ -197,7 +197,7 @@ $1,048
 
 AI Builders教材和AI Coding主课，今年11月都重写了，现在买到的就是新版；AI Architect更新以后，也直接能学。
 
-还没想好？先看鸭哥两节免费公开课 · 先免费加入社区
+还没想好？先免费读一节教材（https://ai-builders.com/context-engineering） · 先免费加入社区
 
 - AI Coding · 上手课 · 一个晚上 · 中文
 

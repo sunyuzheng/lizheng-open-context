@@ -36,6 +36,9 @@
         "h2",
         "summary"
       ],
+      "link_targets": [
+        "https://ai-builders.com/context-engineering"
+      ],
       "must_contain": [
         "AI Coding",
         "AI Builders",
@@ -47,9 +50,9 @@
         "正在重刷中",
         "尊敬的[经理"
       ],
-      "snapshot_at": "2026-12-24",
-      "html_sha256": "1582f5900ab57bac03be178b9c493373b34fe9c8ce797e2a4047fa30eef380fa",
-      "text_sha256": "33945e75dde9ca1cdb0fe12e966606cb6479662b465afeb03fdf2b4910f33116"
+      "snapshot_at": "2026-12-30",
+      "html_sha256": "28861b5d9db2cfa64ec4ba89751ec46c508e32e0e33fb4115414b2d0cacb6b03",
+      "text_sha256": "d798186ad84bb89206571e882d27c80285db23a5e718b5a061b707b561b85e30"
     },
     {
       "key": "ai-builders-2027-curriculum",
@@ -81,11 +84,11 @@
       ],
       "must_not_contain": [
         "这一节下面，学员的留言",
-        "教材原文 · 1.1节"
+        "教材原文 · "
       ],
-      "snapshot_at": "2026-12-24",
-      "html_sha256": "670bed1f1fc71718524aec6867c9943b7308d72ec2157261b169d84b9c402618",
-      "text_sha256": "50f79f5c67c9a538e73edbf3d9f446d566e9f4b7eb0aec311f8b9a6d9717515c"
+      "snapshot_at": "2026-12-30",
+      "html_sha256": "cfbed2527d8a6a64fd8d513c4f66970086f47f73bc5f7715fef7c3ea9868cf91",
+      "text_sha256": "ea97acb931e5284c84baccfbd497996490167915e26cc4f57c0ed138f490572a"
     },
     {
       "key": "stay-superlinear-membership",
@@ -126,9 +129,9 @@
         "下一场",
         "已匿名并压缩整理"
       ],
-      "snapshot_at": "2026-12-24",
-      "html_sha256": "8b1aafb41c10001ddf9c5c792e5165e0efca5b7ef7ab9b4944f52f4bb4d2b67e",
-      "text_sha256": "f39abde35572d6abb18a74ee5f2ac4e3875a31531e6faab394ee6dffadbb1924"
+      "snapshot_at": "2026-12-30",
+      "html_sha256": "3929ac16d4fb15a11d00adde9fba38bd3a0653de48ef772958d1ceb7f15fb7cd",
+      "text_sha256": "73867c7f61db402736415d006ef2fc48cbd6ebf92a496b986c3c140db84b0bf1"
     }
   ]
 }

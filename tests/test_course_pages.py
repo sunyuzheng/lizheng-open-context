@@ -56,6 +56,11 @@ class CoursePageExtractionTests(unittest.TestCase):
         self.assertIn("一步一步，构建系统：有聪明的内核。", text)
         self.assertIn("天天写代码 · 决定水平的是架构。你当管理者。", text)
 
+    def test_a_listed_link_to_the_same_site_is_written_in_full(self):
+        html = """<html><body><section id="free"><p>还没想好？<a href="/reading">先免费读一节</a></p></section></body></html>"""
+        page = {"key": "own", "source_url": "https://example.org/", "sections": ["#free"], "link_targets": ["https://example.org/reading"]}
+        self.assertIn("先免费读一节（https://example.org/reading）", pages.extract(html, page))
+
     def test_a_listed_link_keeps_where_it_goes(self):
         # The membership page tells a reader where the free community is only by a link (「先逛免费社区」). While
         # links were kept as their words alone, no snapshot said where to join (2026-12-04).

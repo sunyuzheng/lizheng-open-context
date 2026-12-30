@@ -240,13 +240,13 @@
     {
       "path": "catalog/course-pages.jsonl",
       "bytes": 6039,
-      "sha256": "dff992bf18ef2243d7f3d540196e195b652f32cfecc6ba2d38fe9406cc2920d2",
+      "sha256": "938ef524ea02bbe5e06bf006a178fd03475083543c52c5088c773ed830ad0360",
       "license": "CC0-1.0"
     },
     {
       "path": "catalog/current-facts.json",
       "bytes": 16137,
-      "sha256": "bd16a1a570aa9132939099950de02f5583f0585cef8327823d3e584d5bfe14cc",
+      "sha256": "a7860874dfab3d87167bb932a19cf01644cd228f40a83fae3a66e8dab1e74d71",
       "license": "LicenseRef-Original-Rights-Retained"
     },
     {
@@ -347,8 +347,8 @@
     },
     {
       "path": "config/course-pages-policy.json",
-      "bytes": 4640,
-      "sha256": "6c7b09eda5b5779c49d7fea27bf8c82f0db8aef57912afa7c845183488d7fcd5",
+      "bytes": 4721,
+      "sha256": "a09616bc352fcf94cd8852ddc3e173332a51434f7f9282190f2c7e960df71cf2",
       "license": "CC0-1.0"
     },
     {
@@ -5051,20 +5051,20 @@
     },
     {
       "path": "corpus/course-pages/ai-builders-2027-curriculum.md",
-      "bytes": 16223,
-      "sha256": "867be0ed48fe051d53bdb8250012a8aa373b347773f3fc2abdf66fa8e97958eb",
+      "bytes": 16232,
+      "sha256": "e2f8660d7e22f55e6cac4c374baa5c475b936b6e267c491b7d37e14a99d41ce7",
       "license": "CC-BY-4.0"
     },
     {
       "path": "corpus/course-pages/ai-builders-2027.md",
-      "bytes": 19079,
-      "sha256": "ff4765adcb37922a395e0161f8a6195e57eecb7faff08d62341271939e7c8eee",
+      "bytes": 19207,
+      "sha256": "92c4305a3707ed4c26d3474ed64460530028911668a150f598b491f9c2424d72",
       "license": "CC-BY-4.0"
     },
     {
       "path": "corpus/course-pages/stay-superlinear-membership.md",
-      "bytes": 22798,
-      "sha256": "ff1d285c57eeb5190720df352d3ec6c46b97196ce93920e56267e9e5a2240bdd",
+      "bytes": 22848,
+      "sha256": "1c34e13c648dc5f7e586c8de80de862ca7d67f935fea723e8a8620d61fd1faea",
       "license": "CC-BY-4.0"
     },
     {
@@ -11640,7 +11640,7 @@
     {
       "path": "index/course-pages.md",
       "bytes": 2054,
-      "sha256": "113ce83cad4cf4dd509b4ce2ba943cdaf7d89519ac7211ca55fba318b368ddfc",
+      "sha256": "e0d332273d0b11173d62753dc190d77a57214191196d3e7f464fc0b8dfd42ffb",
       "license": "CC0-1.0"
     },
     {
@@ -11765,8 +11765,8 @@
     },
     {
       "path": "scripts/import_course_pages.py",
-      "bytes": 17426,
-      "sha256": "5b2e38692a1147db8411a6c16c2597a0ef57099e643052c75b9792759b661d73",
+      "bytes": 17837,
+      "sha256": "85bec6a416068103269ee66524d270abe8317ce251d0544bebbedc8ba2ab8c94",
       "license": "MIT"
     },
     {
@@ -11891,8 +11891,8 @@
     },
     {
       "path": "tests/test_course_pages.py",
-      "bytes": 7385,
-      "sha256": "1df25704eee673e052ae75693115632a42302871fc95eb5a3c71737742f29e9a",
+      "bytes": 7840,
+      "sha256": "ebf551ab28220afd405041923dd2d632cdbdd1bec9bbd012433e8bab7a43d8b2",
       "license": "MIT"
     },
     {

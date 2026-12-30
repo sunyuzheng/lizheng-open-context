@@ -118,7 +118,7 @@ def select(node: Node, selector: str) -> list[Node]:
     return found
 
 
-def render(node: Node, drop: list[str], sections: tuple[str, ...] = ("h2",), link_targets: tuple[str, ...] = ()) -> str:
+def render(node: Node, drop: list[str], sections: tuple[str, ...] = ("h2",), link_targets: dict[str, str] | None = None) -> str:
     """Readable Markdown of a page part: headings, paragraphs, list items and table rows, in page order.
 
     A link to one of link_targets is followed by that address in brackets: the page tells its reader where to go
@@ -128,6 +128,7 @@ def render(node: Node, drop: list[str], sections: tuple[str, ...] = ("h2",), lin
     the parser starts a retrievable chunk at each ##, so a question and its answer stay one unit titled by the
     question. Other headings are written one level lower than they would be."""
     out: list[str] = []
+    link_targets = link_targets or {}
 
     def inline(n: Node) -> str:
         parts, previous = [], None
@@ -148,7 +149,7 @@ def render(node: Node, drop: list[str], sections: tuple[str, ...] = ("h2",), lin
                 previous = child
         text = "".join(parts)
         if n.tag == "a" and n.attrs.get("href") in link_targets and text.strip():
-            return f"{text.rstrip()}（{n.attrs['href']}）"
+            return f"{text.rstrip()}（{link_targets[n.attrs['href']]}）"
         return text
 
     def skipped(n: Node) -> bool:
@@ -247,11 +248,16 @@ def extract(html: str, page: dict) -> str:
     tree = Tree()
     tree.feed(html)
     parts = []
+    # A page writes the links to its own site without the host ("/context-engineering"): match those too.
+    site = page.get("source_url", "").rstrip("/")
+    site = "/".join(site.split("/")[:3])
+    targets = {target: target for target in page.get("link_targets", [])}
+    targets |= {target[len(site):]: target for target in targets if site and target.startswith(site + "/")}
     for selector in page["sections"]:
         nodes = select(tree.root, selector)
         if len(nodes) != 1:
             raise ValueError(f"{page['key']}: {selector} matches {len(nodes)} parts; the page changed, review the policy")
-        parts.append(render(nodes[0], page.get("drop", []), tuple(page.get("chunk_at", ["h2"])), tuple(page.get("link_targets", []))))
+        parts.append(render(nodes[0], page.get("drop", []), tuple(page.get("chunk_at", ["h2"])), targets))
     text = "\n".join(parts)
     text = EMAIL.sub(EMAIL_NOTE, text)
     for target in page.get("link_targets", []):

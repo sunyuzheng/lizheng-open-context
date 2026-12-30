@@ -4,8 +4,8 @@ title: "超线性学院年费会员页：会员这一年有什么、两位联合
 author: "Yuzheng Sun"
 publisher: "Yuzheng Sun"
 original_author: "Yuzheng Sun"
-snapshot_at: "2026-12-24"
-published_at: "2026-12-24"
+snapshot_at: "2026-12-30"
+published_at: "2026-12-30"
 content_status: "current"
 rights_scope: "first-party"
 license: "CC-BY-4.0"
@@ -33,7 +33,7 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 # 超线性学院年费会员页：会员这一年有什么、两位联合创始人、价格、适合谁
 
-> 原页面：[https://stay.superlinear.academy/](https://stay.superlinear.academy/) · 本份文字取自 2026-12-24 的页面。
+> 原页面：[https://stay.superlinear.academy/](https://stay.superlinear.academy/) · 本份文字取自 2026-12-30 的页面。
 
 超线性学院 · 立正和鸭哥的年费会员
 
@@ -358,7 +358,7 @@ $299
 
 还不确定？先体验14天 · $1或¥8
 
-用微信或支付宝体验，到期自动结束。用银行卡体验，第14天会自动续一年，$1体验扣$149，¥8体验扣¥999，不想续，提前取消就行。体验期还用不了Skills和AI Builder Space，续了一年就能用。
+用微信或支付宝体验，到期自动结束。用银行卡体验，第14天会自动续一年，$1体验扣$149，¥8体验扣¥999，不想续，提前取消就行。体验期里，AI Builder Space有$5额度，能跟着课做练习，还不能发布上线。Skills续了一年才能用。
 
 前3,000位新年费会员成为Founding Member。只要连续续费，$149年费不变；名额用完后，新年费为$299。
 
