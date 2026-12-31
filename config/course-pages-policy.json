@@ -51,7 +51,7 @@
         "尊敬的[经理"
       ],
       "snapshot_at": "2026-12-30",
-      "html_sha256": "28861b5d9db2cfa64ec4ba89751ec46c508e32e0e33fb4115414b2d0cacb6b03",
+      "html_sha256": "9169ca4b43c20d36e2a849e07c0d60959d6ef7943cc51941f2ea998ae2987ce7",
       "text_sha256": "d798186ad84bb89206571e882d27c80285db23a5e718b5a061b707b561b85e30"
     },
     {
@@ -87,8 +87,12 @@
         "教材原文 · "
       ],
       "snapshot_at": "2026-12-30",
-      "html_sha256": "cfbed2527d8a6a64fd8d513c4f66970086f47f73bc5f7715fef7c3ea9868cf91",
-      "text_sha256": "ea97acb931e5284c84baccfbd497996490167915e26cc4f57c0ed138f490572a"
+      "html_sha256": "bcf5043dcfbe84e5e591159011be699388bb025452be053d118bb889700a402c",
+      "text_sha256": "f4f1724e2c1f848fb5eab23ecfcfb10caafdf904695de664b6716188f982efa2",
+      "link_targets": [
+        "https://ai-builders.com/acceptance-criteria",
+        "https://ai-builders.com/context-engineering"
+      ]
     },
     {
       "key": "stay-superlinear-membership",
