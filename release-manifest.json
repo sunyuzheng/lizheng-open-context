@@ -240,13 +240,13 @@
     {
       "path": "catalog/course-pages.jsonl",
       "bytes": 6039,
-      "sha256": "dacf284a14ecf26fa34d3e169c61ae0cc21786e662ccabc7c14d8d9bb4e694b9",
+      "sha256": "d7fab67f07777dee2a3c4d0384f24f0a073b5532bf3db5ebb00b972581bd935a",
       "license": "CC0-1.0"
     },
     {
       "path": "catalog/current-facts.json",
       "bytes": 16137,
-      "sha256": "a7860874dfab3d87167bb932a19cf01644cd228f40a83fae3a66e8dab1e74d71",
+      "sha256": "c467eb9ad30aab462c7d1901d0178fdd2cfc4b2faa701c0e5669619bba01d112",
       "license": "LicenseRef-Original-Rights-Retained"
     },
     {
@@ -281,8 +281,8 @@
     },
     {
       "path": "catalog/guests.json",
-      "bytes": 1092101,
-      "sha256": "9bd75e155b8f899d5497caf2ab28c3337b25f46c4137509d40e803061e578467",
+      "bytes": 1092051,
+      "sha256": "f6b6fc6d6d3797d5b55a4b764d523e5d0aafd8d8f70b72dbbab59e0d9b868174",
       "license": "CC0-1.0"
     },
     {
@@ -348,7 +348,7 @@
     {
       "path": "config/course-pages-policy.json",
       "bytes": 4863,
-      "sha256": "8906704e538ba9007d842bf4d9d839837ac6cde8d2e76cd14256f30c6283e509",
+      "sha256": "2463c2343cda7e7484c518f5c06d62b96e67735b0a80e4ad4379a7c779bef528",
       "license": "CC0-1.0"
     },
     {
@@ -653,8 +653,8 @@
     },
     {
       "path": "context/superlinear-courses-map.md",
-      "bytes": 38798,
-      "sha256": "d61368408655394de82c3f5f1623749f8feb541b8d96bb80ddec0497199dbdae",
+      "bytes": 38773,
+      "sha256": "d5e6e7fa04d354c37a972ed38a1090bbf4969a5e43a9a3932add271900272f3e",
       "license": "CC-BY-4.0"
     },
     {
@@ -5052,19 +5052,19 @@
     {
       "path": "corpus/course-pages/ai-builders-2027-curriculum.md",
       "bytes": 16639,
-      "sha256": "dfc79af5130f679c02a61dcbcde17fd00bbf9d04ad4d9ae82c34454be1f5fb1f",
+      "sha256": "39fc8e1384990ccf63604ec528fd15803282db62bcd761e072f9415ef7bf59fe",
       "license": "CC-BY-4.0"
     },
     {
       "path": "corpus/course-pages/ai-builders-2027.md",
-      "bytes": 19207,
-      "sha256": "92c4305a3707ed4c26d3474ed64460530028911668a150f598b491f9c2424d72",
+      "bytes": 19210,
+      "sha256": "fc25be2185b66528284a94da74232f657187f7d11256e30a7dcfd1e65ac1b425",
       "license": "CC-BY-4.0"
     },
     {
       "path": "corpus/course-pages/stay-superlinear-membership.md",
       "bytes": 22848,
-      "sha256": "1c34e13c648dc5f7e586c8de80de862ca7d67f935fea723e8a8620d61fd1faea",
+      "sha256": "2e0cbec961479bd92a2e2508af4c3409f771a9970839a5497e4ebf27304f890b",
       "license": "CC-BY-4.0"
     },
     {
@@ -11640,7 +11640,7 @@
     {
       "path": "index/course-pages.md",
       "bytes": 2054,
-      "sha256": "e0d332273d0b11173d62753dc190d77a57214191196d3e7f464fc0b8dfd42ffb",
+      "sha256": "bb8081cf65007ef76dc0952f7aaf524ffe56d9743e86084352ce209bd6055f48",
       "license": "CC0-1.0"
     },
     {

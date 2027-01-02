@@ -4,8 +4,8 @@ title: "AI Builders 2027课程页：三门课学什么、怎么学、价格、�
 author: "Yuzheng Sun"
 publisher: "Yuzheng Sun"
 original_author: "Yuzheng Sun"
-snapshot_at: "2026-12-30"
-published_at: "2026-12-30"
+snapshot_at: "2027-01-01"
+published_at: "2027-01-01"
 content_status: "current"
 rights_scope: "first-party"
 license: "CC-BY-4.0"
@@ -33,7 +33,7 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 # AI Builders 2027课程页：三门课学什么、怎么学、价格、两位老师和常见问题
 
-> 原页面：[https://ai-builders.com/](https://ai-builders.com/) · 本份文字取自 2026-12-30 的页面。
+> 原页面：[https://ai-builders.com/](https://ai-builders.com/) · 本份文字取自 2027-01-01 的页面。
 
 ### 同样的AI， 为什么有人用得更好？
 
@@ -171,7 +171,7 @@ $1,048或¥6,999。14天无理由退款。
 
 ## 一门不会过时的AI课？ 一次购买，终身迭代。
 
-今年11月，我们把AI Builders教材整本重写了，AI Coding主课也重写了。老学员打开原来的课，学的就是新版，不用另外付钱。
+2026年11月，我们把AI Builders教材整本重写了，AI Coding主课也重写了。老学员打开原来的课，学的就是新版，不用另外付钱。
 
 看这三年我们改了什么
 
@@ -193,9 +193,9 @@ $1,048
 
 购买后立即开通；14天内不合适，无理由退款。
 
-2027年1月1日起，美元价格调整为$1,299。
+2027年2月1日起，美元价格调整为$1,299。
 
-AI Builders教材和AI Coding主课，今年11月都重写了，现在买到的就是新版；AI Architect更新以后，也直接能学。
+AI Builders教材和AI Coding主课，2026年11月都重写了，现在买到的就是新版；AI Architect更新以后，也直接能学。
 
 还没想好？先免费读一节教材（https://ai-builders.com/context-engineering） · 先免费加入社区
 
@@ -329,7 +329,7 @@ AI Builders 2027提供英文和中文自学内容，适合按自己的时间推�
 
 ## 价格会调整吗？现在购买包含2027年的课程更新吗？
 
-美元价格目前为$1,048，2027年1月1日起调整为$1,299。我们希望先完成面向2027年的这一轮课程更新，再调整价格：AI Builders教材和AI Coding主课已在今年11月重写上线，AI Architect的更新还在计划中。现在购买，也包含这轮及后续课程更新，无需为更新另行付费。已购学员的既有权益继续按原承诺执行；如有个别问题，可以联系客服核对。
+美元价格目前为$1,048，2027年2月1日起调整为$1,299。我们希望先完成面向2027年的这一轮课程更新，再调整价格：AI Builders教材和AI Coding主课已在2026年11月重写上线，AI Architect的更新还在计划中。现在购买，也包含这轮及后续课程更新，无需为更新另行付费。已购学员的既有权益继续按原承诺执行；如有个别问题，可以联系客服核对。
 
 ## 公司有培训预算，可以提供报销材料或付款前的invoice吗？
 
